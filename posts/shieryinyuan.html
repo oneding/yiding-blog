@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十二因缘 · 一丁的文字簿</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="../index.html">一丁的文字簿<span class="dot">.</span></a><nav><a href="../index.html" class="on">文 章</a><a href="../books.html">书 架</a><a href="../about.html">关 于</a></nav></div></header>
+<style>
+:root{
+  --paper:#faf7f0; --paper2:#f3ecdd; --paper3:#f7f1e4;
+  --ink:#23201c; --ink2:#4b443b; --ink3:#7d7466;
+  --zhu:#9c3a2a; --zhu-l:#bf5a44; --gold:#a8894f; --line:#dcd2be;
+}
+*{box-sizing:border-box;}
+html{background:#e6e0d4;}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Noto Serif SC","Source Han Serif SC","STSong","SimSun",serif;
+  font-size:10.5pt; line-height:1.95;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  -webkit-font-smoothing:antialiased;
+}
+.doc{max-width:190mm; margin:0 auto; padding:0 0 40mm;}
+
+/* ---------- 通用 ---------- */
+p{margin:0 0 .72em; text-align:justify; text-justify:inter-ideograph; orphans:2; widows:2;}
+p.ind{text-indent:2em;}
+h2,h3,h4{margin:0; font-weight:700; line-height:1.5;}
+.sec{
+  margin:2.1em 0 .9em; font-size:13.5pt; letter-spacing:.04em; color:var(--ink);
+  padding-bottom:.3em; border-bottom:1px solid var(--line);
+}
+.sub{margin:1.6em 0 .6em; font-size:11.5pt; color:var(--zhu); letter-spacing:.03em;}
+.sub2{margin:1.3em 0 .5em; font-size:10.8pt; color:var(--ink); font-weight:700;}
+.hr{height:1px; background:var(--line); margin:2em 0;}
+.hr-short{width:52px; height:2px; background:var(--zhu); margin:1.6em 0;}
+.lead{font-size:11pt; color:var(--ink2); line-height:2.05;}
+
+/* 引文 */
+blockquote{
+  margin:1.3em 0; padding:.1em 0 .1em 1.15em;
+  border-left:2px solid var(--zhu);
+  font-family:"STKaiti","KaiTi",serif; font-size:10.8pt; line-height:1.95;
+  color:#3a342c; background:linear-gradient(90deg,rgba(156,58,42,.045),transparent 70%);
+  break-inside:avoid;
+}
+blockquote p{margin:.25em 0; text-indent:0;}
+blockquote cite{display:block; margin-top:.5em; font-style:normal; font-size:9pt; color:var(--ink3); font-family:"Noto Sans SC",sans-serif; letter-spacing:.02em;}
+cite.ic{font-style:normal; font-size:9pt; color:var(--ink3);}
+
+/* 提示框 */
+.note{
+  margin:1.4em 0; padding:.85em 1.1em; background:var(--paper2);
+  border:1px solid var(--line); border-left:3px solid var(--gold);
+  font-size:9.8pt; line-height:1.85; color:var(--ink2); break-inside:avoid;
+}
+.note b{color:var(--zhu);}
+.note .nt{display:block; font-size:9pt; letter-spacing:.14em; color:var(--gold); margin-bottom:.35em; font-family:"Noto Sans SC",sans-serif;}
+
+/* 支目卡片 */
+.zhang{
+  margin:1.6em 0 1em; padding:1.1em 0 .2em;
+  border-top:2px solid var(--ink); break-inside:avoid;
+}
+.zhang .no{
+  display:inline-block; font-family:"Noto Sans SC",sans-serif; font-size:8.6pt;
+  letter-spacing:.22em; color:var(--zhu); margin-bottom:.45em;
+}
+.zhang .nm{font-size:16pt; font-weight:700; letter-spacing:.06em;}
+.zhang .sa{display:block; font-family:"Noto Sans SC",sans-serif; font-size:8.8pt; color:var(--ink3); letter-spacing:.04em; margin-top:.35em;}
+.zhang .tag{
+  float:right; font-family:"Noto Sans SC",sans-serif; font-size:8.2pt;
+  color:var(--zhu); border:1px solid var(--zhu); padding:.05em .5em; margin-top:.3em; letter-spacing:.08em;
+}
+
+/* 表格 */
+table{width:100%; border-collapse:collapse; margin:1.3em 0; font-size:9.2pt; line-height:1.65; break-inside:avoid;}
+th,td{border-bottom:1px solid var(--line); padding:.5em .55em; text-align:left; vertical-align:top;}
+th{background:var(--paper3); font-weight:700; color:var(--ink); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); font-size:9pt; letter-spacing:.03em;}
+td.c,th.c{text-align:center;}
+table.tight td{padding:.36em .5em;}
+tr.sum td{background:rgba(168,137,79,.09); font-weight:700;}
+.tcap{font-family:"Noto Sans SC",sans-serif; font-size:8.6pt; color:var(--ink3); margin:.1em 0 .5em; letter-spacing:.03em;}
+
+/* 图 */
+figure{margin:1.6em 0; break-inside:avoid;}
+figure svg{display:block; width:100%; height:auto;}
+figcaption{font-family:"Noto Sans SC",sans-serif; font-size:8.6pt; color:var(--ink3); text-align:center; margin-top:.55em; letter-spacing:.03em;}
+
+/* ---------- 封面 ---------- */
+.cover{
+  position:relative; width:210mm; height:297mm; margin:-0mm 0 0 -10mm;
+  padding:26mm 22mm; background:var(--paper); overflow:hidden;
+  break-after:page;
+}
+.cover .frame{position:absolute; inset:12mm; border:1px solid var(--line);}
+.cover .frame2{position:absolute; inset:14.5mm; border:3px double rgba(156,58,42,.28);}
+.cover .inner{position:relative; text-align:center; padding-top:14mm;}
+.cover .pre{font-family:"STKaiti","KaiTi",serif; font-size:10.5pt; letter-spacing:.55em; color:var(--zhu); text-indent:.55em;}
+.cover h1{
+  font-size:48pt; letter-spacing:.26em; text-indent:.26em; margin:22mm 0 0; font-weight:700; line-height:1.25;
+}
+.cover .sub1{margin-top:9mm; font-size:12pt; letter-spacing:.3em; text-indent:.3em; color:var(--ink2);}
+.cover .sub2{margin-top:3mm; font-size:9.4pt; letter-spacing:.16em; color:var(--ink3); font-family:"Noto Sans SC",sans-serif;}
+.cover .chain{margin:20mm auto 0; font-family:"STKaiti","KaiTi",serif; font-size:11pt; letter-spacing:.24em; color:var(--ink2); line-height:2.5; max-width:130mm;}
+.cover .chain span{color:var(--zhu);}
+.cover .seal{
+  position:absolute; right:26mm; bottom:30mm; width:21mm; height:21mm;
+  border:2px solid var(--zhu); color:var(--zhu); font-family:"STKaiti","KaiTi",serif;
+  font-size:7.4pt; line-height:1.35; display:flex; align-items:center; justify-content:center;
+  text-align:center; letter-spacing:.06em; opacity:.86; padding:2mm;
+}
+.cover .foot{position:absolute; left:0; right:0; bottom:22mm; text-align:center; font-family:"Noto Sans SC",sans-serif; font-size:8.4pt; letter-spacing:.28em; color:var(--ink3);}
+
+/* ---------- 目录 ---------- */
+.toc{padding-top:6mm; break-after:page;}
+.toc h2{font-size:19pt; letter-spacing:.3em; text-indent:.3em; text-align:center; margin-bottom:2mm;}
+.toc .zh{text-align:center; font-family:"STKaiti","KaiTi",serif; color:var(--zhu); letter-spacing:.4em; font-size:9pt; margin-bottom:9mm;}
+.toc .item{display:flex; gap:3mm; padding:.55em 0; border-bottom:1px dotted var(--line); align-items:baseline;}
+.toc .item .n{font-family:"Noto Sans SC",sans-serif; font-size:8.4pt; color:var(--zhu); width:15mm; flex:none; letter-spacing:.1em;}
+.toc .item .t{font-size:10.6pt; font-weight:700;}
+.toc .item .s{font-size:9pt; color:var(--ink3); margin-left:auto; text-align:right; font-family:"Noto Sans SC",sans-serif; letter-spacing:.02em;}
+
+/* ---------- 章 ---------- */
+.chap{break-before:page; padding-top:2mm;}
+.chap-head{margin-bottom:8mm;}
+.chap-head .cn{font-family:"Noto Sans SC",sans-serif; font-size:8.6pt; letter-spacing:.3em; color:var(--zhu);}
+.chap-head h2{font-size:23pt; letter-spacing:.09em; margin:.35em 0 .3em; line-height:1.35;}
+.chap-head .en{font-family:"Noto Sans SC",sans-serif; font-size:8.6pt; color:var(--ink3); letter-spacing:.1em;}
+.chap-head .rule{margin-top:6mm; height:3px; background:var(--ink); width:100%;}
+.chap-head .rule::after{content:""; display:block; height:1px; background:var(--line); margin-top:3px;}
+
+.endmark{text-align:center; color:var(--zhu); letter-spacing:1em; margin:2.4em 0 0; font-size:9pt;}
+
+@page{size:A4; margin:20mm 18mm 20mm;}
+@media print{
+  html,body{background:#fff;}
+  .doc{max-width:none; padding:0;}
+  .cover{margin:0; width:auto; height:auto; min-height:246mm;}
+  .sheetbreak{break-after:page;}
+}
+</style><main class="article"><div class="head"><div class="meta">2026-10-26 · 随笔札记</div><h1>十二因缘</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+<div class="doc">
+
+<!-- ================= 封面 ================= -->
+<div class="cover">
+  <div class="frame"></div>
+  <div class="frame2"></div>
+  <div class="inner">
+    <div class="pre">缘 起 之 学</div>
+    <h1>十二因缘</h1>
+    <div class="sub1">从无明到老死的一条链</div>
+    <div class="sub2">PRATĪTYASAMUTPĀDA · 十二支缘起系统疏解</div>
+    <div class="chain">
+      无明 <span>→</span> 行 <span>→</span> 识 <span>→</span> 名色 <span>→</span> 六入 <span>→</span> 触 <br>
+      受 <span>→</span> 爱 <span>→</span> 取 <span>→</span> 有 <span>→</span> 生 <span>→</span> 老死
+    </div>
+  </div>
+  <div class="seal">依<br>经<br>论<br>疏</div>
+  <div class="foot">阿含 · 毗昙 · 唯识 · 中观 · 天台 · 贤首 · 禅 · 南传 · 藏传</div>
+</div>
+
+<!-- ================= 目录 ================= -->
+<div class="toc">
+  <h2>目次</h2>
+  <div class="zh">十二因缘 · 全篇结构</div>
+
+  <div class="item"><div class="n">导论</div><div class="t">为什么是一条链</div><div class="s">缘起为佛法之总纲</div></div>
+  <div class="item"><div class="n">第一章</div><div class="t">缘起在佛法中的位置</div><div class="s">见缘起即见法 · 此有故彼有 · 甚深</div></div>
+  <div class="item"><div class="n">第二章</div><div class="t">名相与源流</div><div class="s">语源 · 异译 · 支数异说 · 文献</div></div>
+  <div class="item"><div class="n">第三章</div><div class="t">十二支逐支疏解</div><div class="s">经说 · 释义 · 异解 · 观修</div></div>
+  <div class="item"><div class="n">第四章</div><div class="t">四种读法</div><div class="s">顺观 · 逆观 · 三世两重 · 一念</div></div>
+  <div class="item"><div class="n">第五章</div><div class="t">图释</div><div class="s">环链 · 三世 · 惑业苦 · 双观</div></div>
+  <div class="item"><div class="n">第六章</div><div class="t">解释的谱系</div><div class="s">有部 · 经部 · 唯识 · 中观 · 如来藏 · 天台 · 华严 · 禅 · 南传 · 藏传</div></div>
+  <div class="item"><div class="n">第七章</div><div class="t">与其他教法的关系</div><div class="s">四谛 · 无我 · 蕴处界 · 业报 · 佛性</div></div>
+  <div class="item"><div class="n">第八章</div><div class="t">如何观</div><div class="s">念处 · 清净道论 · 止观 · 日常三处切口</div></div>
+  <div class="item"><div class="n">第九章</div><div class="t">七种常见误解</div><div class="s">灵魂说 · 第一因 · 宿命论 · 线性因果</div></div>
+  <div class="item"><div class="n">第十章</div><div class="t">现代的读法</div><div class="s">心理学 · 相即 · 结构化诠释</div></div>
+  <div class="item"><div class="n">附录</div><div class="t">对照表与文献</div><div class="s">梵巴汉对照 · 经论一览 · 术语</div></div>
+</div>
+
+<!-- ================= 导论 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">导 论</div>
+    <h2>为什么是一条链</h2>
+    <div class="en">INTRODUCTION · WHY A CHAIN</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">一切佛法，可以「缘起」二字尽之；而缘起最完整、最具操作性的展开，就是十二因缘。</p>
+
+  <p class="ind">「因缘」这个词在汉语日常里已经磨损得厉害，常被理解为「原因」或「关系」。但佛陀所说的缘起，讲的根本不是「谁造成了谁」，而是一件更细、更难、也更贴身的事：<b>一样东西要成立，需要多少条件同时在场；条件一变，它还能不能站住。</b></p>
+
+  <p class="ind">十二因缘就是把这个问法，用到「苦」这件最切身的事上。它不问「是谁让我苦」，而问「苦要成立，需要哪些条件一环扣一环地凑齐」。答案被拆成十二支：无明、行、识、名色、六入、触、受、爱、取、有、生、老死。前前为缘，后后得生；前前若灭，后后即灭。</p>
+
+  <p class="ind">这条链之所以难，在于它同时是三样东西：它是一份<b>生命发生学</b>（一期生命如何从过去世流转到未来世），是一份<b>认知心理学</b>（一念之间如何从「不知道」走到「非要不可」），也是一份<b>解脱技术手册</b>（在哪一环下手，链子会断）。汉传、南传、藏传对它的解释重心各不相同，但都把这条链当成修行的地图，而不是一套 cosmology。</p>
+
+  <div class="note">
+    <span class="nt">体 例</span>
+    一、引文依《大正新修大藏经》及巴利圣典协会（PTS）校本，为便阅读一律转写为简体，异体字、通假字一仍其旧；不能确指原文的长段教说，标以「大意」。<br>
+    二、梵文作转写（IAST），巴利文随文注明。汉译异名在同一支下并列，不合并。<br>
+    三、部派与宗派的异解分列而不调和。凡涉判教之争，只陈述立场与依据，不代读者裁决。
+  </div>
+
+  <div class="hr-short"></div>
+
+  <p class="ind">读这条链，最忌讳两件事。一是把它读成「十二个名词」，于是背得滚瓜烂熟，遇到境界仍然一步没错地走完——知道链子的名字，不等于看见链子。二是把它读成「一套已经过去的事」，仿佛无明只属于过去世，老死只属于未来世，而此刻的自己站在链外。恰恰相反：链子每一刻都在你身上走完一整圈，只是太快。</p>
+
+  <p class="ind">下面十二章，先立框架（第一、二章），再逐支疏解（第三章），再看它怎么被读（第四、五、六章），然后看它与别的教法如何咬合（第七章），最后谈怎么观、错在哪、今天怎么讲（第八至十章）。愿意先看结论的读者，可以从第四章「四种读法」读起——那是全篇的枢纽。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第一章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 一 章</div>
+    <h2>缘起在佛法中的位置</h2>
+    <div class="en">THE PLACE OF DEPENDENT ORIGINATION</div>
+    <div class="rule"></div>
+  </div>
+
+  <h3 class="sec">一、见缘起即见法</h3>
+
+  <blockquote>
+    <p>若见因缘，即见法；若见法，即见佛。</p>
+    <cite>《佛说稻秆经》</cite>
+  </blockquote>
+
+  <p class="ind">这十二个字，把缘起从「一种理论」抬到了「佛法的全部」。它不是赞叹语，而是一个判准：你懂不懂佛法，不看你持多少名相，看你有没有在当下看见条件性。</p>
+
+  <p class="ind">佛传的叙事也是这个结构。诸家本起经讲佛陀成道，都用「顺观、逆观」来表述那一夜：初夜观四谛，中夜顺观十二因缘的流转，后夜逆观其还灭，明星出时豁然大悟。这个叙事本身在说：<b>十二因缘不是众多教理中的一门，它就是觉悟的内容本身。</b></p>
+
+  <p class="ind">在阿含的教法体系里，佛陀对机说法，或说五蕴、或说六处、或说十八界、或说四谛、或说十二因缘。这些不是彼此无关的平行教条，而是同一实相的不同切面：五蕴是<b>构成的分析</b>，六处是<b>认识门户的分析</b>，十二因缘是<b>生起次序的分析</b>。前两者偏静态解剖，后者是动态的发生学。所以《杂阿含经》把十二因缘分「法说」与「义说」两层——「法说」是总公式，「义说」是逐支代入。这是读懂它的第一把钥匙：<b>先记公式，再看代入。</b></p>
+
+  <h3 class="sec">二、「此有故彼有」不是因果律</h3>
+
+  <blockquote>
+    <p>云何缘起法法说？谓此有故彼有，此起故彼起，谓缘无明行，乃至纯大苦聚集，是名缘起法法说。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">汉地读者最容易把缘起等同于「因果律」，再等同于「善有善报」。这是极大的窄化。「此有故彼有」（imasmiṃ sati idaṃ hoti）说的是<b>存在论上的条件性</b>，不是「A 产生 B」的力学式因果。区别在哪？</p>
+
+  <p class="ind">若 A 产生 B，则 A 与 B 是两个东西，中间有一次「产生」的动作，且 A 可以不在场而先有。缘起说的却是：B 的成立，就<b>依赖</b>于 A 的在场；没有独立的 B，也没有一个先于关系的 A。「缘」（pratītya）的本义是「依待、观待」——不是「推动」。</p>
+
+  <div class="note">
+    <span class="nt">四 句 简 别</span>
+    龙树《中论·观因缘品》以四句否定成立缘起：「诸法不自生，亦不从他生，不共不无因，是故知无生。」四句所破，正是四种对「生」的误解——<br>
+    <b>自生</b>：从自身生出（数论「自性生」）；<b>他生</b>：由独立的第一因造出（大自在天、无因论之反）；<b>共生</b>：两个独立实体相加（极微和合说）；<b>无因生</b>：偶然、无理由（顺世论一支）。<br>
+    四句俱破，剩下的不是「什么都没有」，而是「唯缘而有、无自性而有」。
+  </div>
+
+  <p class="ind">玄奘译 pratītya 为「缘」，取的是「依待」义；旧译鸠摩罗什（经录中常省称「罗什」，又作什公）则作「因缘」，偏向「因」的一面，容易被读成因果。藏译作 rten cing 'brel bar 'byung ba，直译是「依而相连而生起」——「相连」二字，比「因」准确得多。同一个词，三种译法，三种理解的重心。</p>
+
+  <div class="note">
+    <span class="nt">译 名 小 考</span>
+    以「因缘」译此词，并非罗什一人之创——支谦、竺法护等早期译家已多用「因缘」，罗什是其中的代表，故后世径称「罗什旧译」。<br>
+    罗什译《中论》首品即题「<b>观因缘品</b>」，〈观四谛品〉名句「因缘所生法，我说即是空」，用的都是「因缘」。至玄奘译《缘起经》《分别缘起初胜法门经》《俱舍论》，方一律定为「<b>缘起</b>」，并严分「缘起」（法则）与「缘生」（现象）。玄奘之后，「缘起」遂为定译。
+  </div>
+
+  <h3 class="sec">三、为什么说「甚深」</h3>
+
+  <blockquote>
+    <p>缘起甚深，难见难知。众生不解此法，如织机之缕交横，如乱草之丛纠结，流转生死，不得解脱。（大意）</p>
+    <cite>《长阿含经·大缘方便经》（对应巴利《大因经》Mahānidāna-sutta）</cite>
+  </blockquote>
+
+  <p class="ind">经中阿难自认为「此法甚浅易」，佛陀立刻喝止。一个已经跟在佛身边的人尚且如此，可见「甚深」不是修辞。究竟深在哪？三处：</p>
+
+  <p class="ind"><b>其一，它讲「无作者而有作用」。</b>链上十二支，每一支都在动，没有一支是「我」。造业的不是「我」，受报的也不是「我」，然而业与报一次也没落空。这比「有个灵魂在轮回」难懂得多，因为它要求你在承认因果不虚的同时，否认有任何承受因果的实体。</p>
+
+  <p class="ind"><b>其二，它讲「缘亦是缘所生」。</b>追问「无明从哪来」，没有一个最初的起点；这不是无穷倒退的尴尬，而是「无始」（anādi）——链没有第一环，正如圆没有起点。凡夫的思维一定要找一个开端，此处正好被截断。</p>
+
+  <p class="ind"><b>其三，它讲「同时互缘」而非「先后串联」。</b>《大因经》特重一处：识与名色<b>互相为缘</b>。「识缘名色，名色缘识」，不是识先名色后。若只作线性读，这一支必然讲不通。这一句是全链的技术难关，第三章会详说。</p>
+
+  <div class="hr"></div>
+
+  <h3 class="sec">四、一个提醒：链不是「命运」</h3>
+  <p class="ind">十二因缘常被讲成一张宿命的图：过去世造了业，今生只能受；今生又造，来世再受。若真是这样，佛陀何必说法？链的意义恰恰在于它<b>可断</b>——「此灭故彼灭」。凡是条件凑成的，就必随条件的散而散；这是缘起给人唯一的、也是全部的希望。</p>
+  <p class="ind">所以经中讲十二因缘，从来是「顺逆双观」并说：顺观是「苦如何集」，逆观是「苦如何灭」。只讲顺观，是把佛法讲成了宿命论；只讲逆观，是把佛法讲成了空谈。两者必须同观，才叫缘起。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第二章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 二 章</div>
+    <h2>名相与源流</h2>
+    <div class="en">TERMINOLOGY AND SOURCES</div>
+    <div class="rule"></div>
+  </div>
+
+  <h3 class="sec">一、语源：依待而共起</h3>
+
+  <p class="ind">梵语 <b>pratītyasamutpāda</b>，巴利语 <b>paṭiccasamuppāda</b>，是由两个词复合而成：</p>
+
+  <table class="tight">
+    <tr><th style="width:26%">成分</th><th style="width:22%">语义</th><th>说明</th></tr>
+    <tr><td><b>pratītya</b> / paṭicca</td><td>依待、观待、缘于</td><td>由 prati（向、对）+ i（去）的绝对分词；意为「依于……而」「观待……故」。不是「推动」，是「不独立」。</td></tr>
+    <tr><td><b>samutpāda</b></td><td>共同生起</td><td>sam（共同、和合）+ utpāda（生起）。强调「多缘和合而现起」，非一因独生。</td></tr>
+  </table>
+
+  <p class="ind">合起来：<b>依待诸缘而共同生起</b>。藏译 rten cing 'brel bar 'byung ba 更直白——「依托而相连地生起」。汉译「缘起」二字，其实相当精炼：「缘」是条件，「起」是现起，条件具则现起，条件缺则不现起。旧译「因缘」偏重「因」，容易被误读为一因生果，这是汉地误解的主要来源之一。</p>
+
+  <h3 class="sec">二、异名与两个必须分清的概念</h3>
+
+  <table class="tight">
+    <tr><th style="width:30%">汉译名</th><th style="width:26%">对应原语</th><th>用法与侧重</th></tr>
+    <tr><td>缘起</td><td>pratītyasamutpāda</td><td>玄奘后定译。指<b>法则</b>本身。</td></tr>
+    <tr><td>缘生</td><td>pratītyasamutpanna</td><td>指<b>依缘已生之法</b>，即现象、果。与「缘起」相对时，一为法体，一为法相。</td></tr>
+    <tr><td>因缘</td><td>idem（旧译）</td><td>鸠摩罗什（罗什）一系旧译，《中论》「因缘所生法」即此。偏「因」义。</td></tr>
+    <tr><td>十二有支</td><td>dvādaśāṅga</td><td>「有」指三有，「支」指分位。侧重「生命存在的十二个环节」。</td></tr>
+    <tr><td>十二牵连</td><td>—</td><td>《大般涅槃经》用语，形象地指「互相牵连」。晋宋旧译常作「十二因缘经」。</td></tr>
+  </table>
+
+  <div class="note">
+    <span class="nt">关 键 分 辨</span>
+    <b>缘起 ≠ 缘生。</b>说一切有部对此分辨极严：缘起是「法」，是恒常的理则——「若佛出世，若不出世，此法常住，法住法界」；缘生是「事」，是刹那生灭的现象。前者不因佛陀出世才有，佛陀只是「自觉、现证、为人宣说」。<br>
+    这个区分极重要：它意味着缘起不是佛教发明的教义，而是<b>被发现的实相</b>。佛教与其他宗教的根本差别，正落在这里——不是「信受一个说法」，而是「如实验证一个结构」。
+  </div>
+
+  <h3 class="sec">三、支数并非只有十二</h3>
+
+  <p class="ind">十二支是定型的说法，但经典中支数并不固定。这恰恰说明：十二支不是一份「神圣清单」，而是一套<b>可缩放的分析框架</b>——视听众与场合，可详可略。</p>
+
+  <table class="tight">
+    <tr><th style="width:22%">支数</th><th style="width:34%">出处</th><th>缺失与侧重</th></tr>
+    <tr><td class="c">九支</td><td>《长阿含·大缘方便经》/《中阿含·大因经》</td><td>从「识」起，至「老死」止，略去无明与行；以「识↔名色互缘」为核心，专论「有」的成立与「七识住」。</td></tr>
+    <tr><td class="c">十支</td><td>《大毗婆沙论》所举略说</td><td>合「无明、行」为一，或合「生、老死」为一，毗昙师有专门讨论。</td></tr>
+    <tr><td class="c">五支 / 四支</td><td>《相应部》「触→受→爱→取」等</td><td>截取一段作为观照对象，最常见于「受」处的观修教授。</td></tr>
+    <tr><td class="c">十二支</td><td>《杂阿含》298 经等，定型说</td><td>完整两重因果，含过去因与未来果，为大乘、部派共依。</td></tr>
+  </table>
+
+  <p class="ind">九支与十二支的关系值得注意：九支说以「识」为始，不作「无明缘行」的追溯，重点在<b>「识与名色互为缘」这一处的循环结构</b>。这正是全链最难、也最容易被线性化读错的地方。可以说，十二支是在九支的基础上向前补足了「惑」与「业」两个源头。</p>
+
+  <h3 class="sec">四、主要文献</h3>
+
+  <div class="tcap">经　部</div>
+  <table class="tight">
+    <tr><th style="width:38%">经名</th><th style="width:18%">译者 / 对应</th><th>要点</th></tr>
+    <tr><td>《杂阿含经》卷二九八</td><td>求那跋陀罗译</td><td>「法说 / 义说」分判，十二支的经典定义源头。本书引文主要依据。</td></tr>
+    <tr><td>《杂阿含经》卷二九三、二九六</td><td>同上</td><td>「空相应缘起随顺法」；「若佛出世若不出世，法住法界」。</td></tr>
+    <tr><td>《长阿含·大缘方便经》</td><td>佛陀耶舍共竺佛念</td><td>对应巴利《大因经》。九支说、识名色互缘、七识住。</td></tr>
+    <tr><td>《缘起经》</td><td>玄奘译（T2 no.124）</td><td>专释十二支名义，定义简练，毗昙入门首选。</td></tr>
+    <tr><td>《分别缘起初胜法门经》</td><td>玄奘译（T2 no.717）</td><td>唯识系系统整理，「缘起十一种甚深」义。</td></tr>
+    <tr><td>《佛说稻秆经》</td><td>多译（Śālistamba）</td><td>「见因缘即见法，见法即见佛」；以稻秆为喻，讲「法性常住」。</td></tr>
+    <tr><td>《大集经》</td><td>昙无谶等</td><td>二世十二因缘之依据，天台所本。</td></tr>
+    <tr><td>巴利《相应部》12 相应</td><td>Nidāna-saṃyutta</td><td>南传最根本的缘起集，含「七十七智」等观法。</td></tr>
+    <tr><td>巴利《中部》28《象迹喻大经》</td><td>Mahāhatthipadopama</td><td>以「触」为枢纽说缘起，舍利弗说。</td></tr>
+  </table>
+
+  <div class="tcap">论　部　与　注　疏</div>
+  <table class="tight">
+    <tr><th style="width:38%">论名</th><th style="width:18%">作者 / 译者</th><th>立场与贡献</th></tr>
+    <tr><td>《大毗婆沙论》卷二三～二四</td><td>迦湿弥罗师，玄奘译</td><td>说一切有部正统，三世两重因果的定型化。</td></tr>
+    <tr><td>《阿毗达磨俱舍论》卷九</td><td>世亲造，玄奘译</td><td>〈分别世品〉，以「惑业苦」三道统摄十二支，最清晰的结构图。</td></tr>
+    <tr><td>《瑜伽师地论》卷九～十</td><td>弥勒说，玄奘译</td><td>以「缘起初、缘起差别、缘起次第」分门，唯识缘起观的底本。</td></tr>
+    <tr><td>《摄大乘论》</td><td>无著造，玄奘译</td><td>三种缘起（自性、爱非爱、受用），把缘起收入「识」的构造。</td></tr>
+    <tr><td>《成唯识论》卷八</td><td>护法等造，玄奘译</td><td>「识支通本识」，能引／所引、能生／所生的两重因果判释。</td></tr>
+    <tr><td>《中论》</td><td>龙树造，鸠摩罗什译</td><td>〈观因缘品〉〈观四谛品〉，缘起即性空的中观正义。</td></tr>
+    <tr><td>《大智度论》</td><td>龙树造，罗什译</td><td>以「三假」「四缘」广释缘起，汉传中观的根本依据。</td></tr>
+    <tr><td>《清净道论》第十七品</td><td>觉音造</td><td>南传最详尽的缘起注疏：三时、二十行相、三轮。</td></tr>
+    <tr><td>《大乘起信论》</td><td>马鸣造（传），真谛译</td><td>无明不觉生三细，境界为缘长六粗。</td></tr>
+    <tr><td>《法华玄义》《摩诃止观》《四教义》</td><td>智顗说，灌顶记</td><td>四种十二因缘判教；三世／二世／一念三种观法。</td></tr>
+    <tr><td>《菩提道次第广论》</td><td>宗喀巴造，法尊译</td><td>〈共中士道〉详辨分位、刹那、相续诸说，藏传标准诠释。</td></tr>
+  </table>
+
+  <p class="endmark">·　·　·</p>
+</div>
+<!-- ================= 第三章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 三 章</div>
+    <h2>十二支逐支疏解</h2>
+    <div class="en">THE TWELVE LINKS, ONE BY ONE</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">以下十二支，每支分四层：<b>经说</b>（依《杂阿含》298 经的定义，必要时参校他经）、<b>释义</b>（义理与疑难）、<b>异解</b>（部派与宗派差异）、<b>观修</b>（下手处）。右上小字标出其「惑 / 业 / 苦」三道归属，此判依《俱舍论》卷九。</p>
+
+  <div class="note">
+    <span class="nt">先 看 总 公 式</span>
+    十二支不是十二个名词的排列，而是<b>同一个结构的十二个切面</b>。读每一支时，都要问三个问题：它由什么条件成立？它成立后必然引生什么？它若不成，后面哪几支一起倒？三个问题答得出来，这一支才算读懂。
+  </div>
+
+  <!-- 1 无明 -->
+  <div class="zhang">
+    <span class="tag">惑</span>
+    <div class="no">第 一 支</div>
+    <div class="nm">无明</div>
+    <span class="sa">avidyā / avijjā　　「明」之反。非无知，乃不如实知。</span>
+  </div>
+
+  <blockquote>
+    <p>彼云何无明？若不知前际、不知后际、不知前后际，不知于内、不知于外、不知内外，不知业、不知报、不知业报，不知佛、不知法、不知僧，不知苦、不知集、不知灭、不知道，不知因、不知因所起法，不知善不善、有罪无罪、习不习、若劣若胜、染污清净，分别缘起，皆悉不知；于六触入处，不如实觉知，于彼彼不知、不见、无无间等、痴暗、无明、大冥，是名无明。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">这段定义极长，但结构清楚，是<b>由远及近、由粗到细</b>的五层不知：<b>一</b>不知时间（前际、后际）；<b>二</b>不知内外（主体与境）；<b>三</b>不知业报（因果）；<b>四</b>不知三宝与四谛（价值与道路）；<b>五</b>不知善恶染净（伦理判别）。五层之后，笔锋一收，落到一句最要紧的话上——<b>「于六触入处，不如实觉知」</b>。</p>
+
+  <p class="ind">这最后一句是全段的关键。它把无明从形而上学的云端拽回六根对境的当下：无明的现场，不在「宇宙的起源」，而在你眼睛碰到颜色、耳朵碰到声音、心碰到念头的那一瞬——你<b>没有如实看见</b>它是缘起的、无常的、非我的。所谓「痴暗、无明、大冥」，形容的不是知识的空白，而是<b>看见的能力被遮住了</b>。</p>
+
+  <p class="ind">所以「无明」不能译成「ignorance = 无知」。一个博通三藏的人可以满腹经论而无明未减，一个不识字的老人可以在一次如实观照中「明」生。差别不在信息量，在<b>是否如实</b>。巴利用 avijjā，字面就是「无明」（a- 无 + vijjā 明），汉译保留了这个否定式，是准确的。</p>
+
+  <div class="sub">异解：三种无明的精细分层</div>
+
+  <p class="ind"><b>说一切有部</b>把无明定为「大烦恼地法」之一，体性是「于诸谛理不了」，并主张它是<b>一切烦恼的根本</b>——贪、嗔、慢、疑皆以无明为所依，如草木依地。这个判摄后来成为毗昙学的定论。</p>
+
+  <p class="ind"><b>瑜伽行派</b>的分判更细，分「相应无明」与「不共无明」。相应无明，指与贪嗔等烦恼同时俱起、同所缘的无明；不共无明，则指它独行而不与其余根本烦恼相应——其中最深的一层「恒行不共无明」，唯与第七末那识相应，其相是<b>恒审思量、执第八识见分为「我」</b>。也就是说：即使你此刻没有贪、没有嗔，那个「我在」的底噪仍在，它是无明最细的一层。这个分析，是《成唯识论》对缘起学最独特的贡献之一。</p>
+
+  <div class="note">
+    <span class="nt">无 明 不 是 第 一 因</span>
+    十二支以无明为首，极易被读成「无明是第一因，生出了后面一切」。这是一个必须当场打掉的误解。经中明说<b>无明无始</b>（anādi）：若问「无明之前是什么」，答案不是「无明之前无物」，而是「无明之前还是无明」——如轮之转，无有始终。<br>
+    《大般涅槃经》以「无明」与「明」相对而说「无明无始、明乃有始」——因为「明」的生起有待于闻思修，而「无明」是从来如此的状态。这一句，把佛教的缘起论与一切「第一因」的创世说彻底分开了。
+  </div>
+
+  <p class="ind"><b>观修：</b>无明本身不可直接断——你无法「努力去不糊涂」。它只在「明」生起的地方被消解：如实观照五蕴的生灭，明生一分，无明减一分。所以八正道的「正见」居首，不是伦理排序，而是因果排序。</p>
+
+  <!-- 2 行 -->
+  <div class="zhang">
+    <span class="tag">业</span>
+    <div class="no">第 二 支</div>
+    <div class="nm">行</div>
+    <span class="sa">saṃskāra / saṅkhāra　　造作、聚合、潜形成力。即「业」的蓄积。</span>
+  </div>
+
+  <blockquote>
+    <p>缘无明行者，云何为行？行有三种——身行、口行、意行。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">saṃskāra 是佛教最难译的词之一。旧译「行」，取「迁流造作」义；它同时指「造作的动作」与「造作所留下的形成力」。所以它既是动词也是名词：<b>一边在造，一边在把自己造进去</b>。</p>
+
+  <p class="ind">经只列三种：身、口、意。这是按造业门径分。毗昙学另有一套更能说明「去向」的分法：<b>福行</b>（能感可爱果的善业）、<b>非福行</b>（能感不可爱果的不善业）、<b>不动行</b>（色界、无色界的定业，以其「不动」故）。三行与三界的对应，使「行」不再只是「行为」，而是<b>决定下一期存在楼层的力量</b>。</p>
+
+  <p class="ind">这里有个极易被讲反的地方。常见说法是：「因为无明，所以造业；因为造业，所以有识。」仿佛先有一团叫无明的雾，雾里走出一个叫行的动作。但《俱舍论》的讲法不同：<b>行之所以成为「行」，正因为它是在无明状态下造的。</b>无明不是行的前项，而是行的<b>性质</b>。同样一件事，以如实知而行，则是「明行」，不成为流转之支；以不如实知而行，才成为「无明缘行」。</p>
+
+  <p class="ind">在唯识的框架里，行即「思」心所（cetanā）的造作，其结果是<b>业种子熏入阿赖耶识</b>。种子无形无相，不失不坏，遇缘则起现行。这样，「行」就不是一段过去了的历史，而是一份仍在库房里、随时可以兑现的势能。</p>
+
+  <p class="ind"><b>观修：</b>观行，不是观「我做过什么」，而是观「此刻这个动作，是在什么心态下做的」。语气、眼神、点开一个页面的手指——都在造业，都在写下一次的条件。</p>
+
+  <!-- 3 识 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 三 支</div>
+    <div class="nm">识</div>
+    <span class="sa">vijñāna / viññāṇa　　了别。经指六识身；唯识以本识（阿赖耶）为体。</span>
+  </div>
+
+  <blockquote>
+    <p>缘行识者，云何为识？谓六识身——眼识身、耳识身、鼻识身、舌识身、身识身、意识身。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">经的定义极朴素：识就是六种「了别」的功能。眼对色而了别，耳对声而了别，乃至意对法而了别。这里没有「灵魂」，没有「神识实体」，只有一个<b>依根境而起的认识事件</b>，刹那生、刹那灭。</p>
+
+  <p class="ind">那么轮回的是谁？这正是全链最难的一问。若是六识，则死时六识随根坏而灭，何以来世？故毗昙师于此立<b>「结生识」</b>——一期寿终、下一期初起的那一刹那识，前后相续而不常不断。而唯识家的处理更为彻底：《成唯识论》卷八判「<b>识支通本识</b>」，即此「识」不只是前六识，而应以<b>阿赖耶识（异熟识）</b>为体——因为它含藏无量业种、能持身、能结生相续，是「行」的势能得以跨越生死而不断的那条线。</p>
+
+  <div class="note">
+    <span class="nt">束 芦 相 依</span>
+    《大因经》有一句必须与「识」合看的话：<b>「识缘名色，名色缘识。」</b>——注意，这里不是单向的「识→名色」，而是<b>互为缘</b>。<br>
+    经中喻如「束芦相依而立于地」：两束芦苇互相依靠才站得住，抽掉一束，另一束立刻倒。识依名色而住，名色依识而立；没有一个先，也没有一个后。这一处若读成线性，则不但违经，且必导出「识可离身独存」的灵魂说——那正是缘起所要破的。
+  </div>
+
+  <p class="ind"><b>观修：</b>观识，是观「知道」这件事本身。此刻你正在读这些字——那个「知道在读」的，是常住的吗？它前一念在读，后一念在想别的事，它随境而迁，无一刻停住。若它是「我」，则「我」早已换过千万次。</p>
+
+  <!-- 4 名色 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 四 支</div>
+    <div class="nm">名色</div>
+    <span class="sa">nāmarūpa　　名＝受想行识四无色阴；色＝四大及所造色。即「身心」的整体。</span>
+  </div>
+
+  <blockquote>
+    <p>缘识名色者，云何名？谓四无色阴——受阴、想阴、行阴、识阴。云何色？谓四大、四大所造色，是名为色。此色及前所说名，是为名色。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">「名色」是整个佛教人类学最精简的表达：<b>名</b>是四蕴（受、想、行、识），<b>色</b>是四大及四大所造。合起来就是「心」与「身」——但分法很讲究：佛教不把「心」笼统归为一个，而拆为受（情感）、想（表象）、行（意志造作）、识（了别）四项功能；也不把「身」看作一个整体，而拆为地水火风四种质素及其所造。</p>
+
+  <p class="ind">「名」为什么叫「名」？毗昙的解释取「趣向」义：心法能趣向境界，如名之指物，故总称为「名」。这个解释把「名」与「语言」暗暗系在一起——心法总是在「命名」中运作的：这是好、这是坏、这是我、这是他。名色之「名」，已经含着后来的「取」的种子。</p>
+
+  <p class="ind">就一期生命说，名色指胎中身心初成之位。毗昙有五位的分法：<b>羯剌蓝</b>（凝滑）→<b>頞部昙</b>（疱）→<b>闭尸</b>（血肉）→<b>键南</b>（坚肉）→<b>钵罗奢佉</b>（支节）。名色位约当于前四位，六入位则当支节已开之后。这是「分位缘起」的具体内容，第四章详说。</p>
+
+  <p class="ind">在观修上，「名色」是南传内观的第一道关口：<b>名色分别智</b>（nāmarūpa-pariccheda-ñāṇa）——把当下这一团经验，如实分成「能知的心」与「所知的境」，不再混杂成一个「我在感受」。这一步看似简单，实际极难，因为凡夫的经验天生是「整体打包」的。</p>
+
+  <!-- 5 六入 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 五 支</div>
+    <div class="nm">六入</div>
+    <span class="sa">ṣaḍāyatana / saḷāyatana　　六内处。「入」＝生长之门、心与境相会之处。</span>
+  </div>
+
+  <blockquote>
+    <p>缘名色六入处者，云何为六入处？谓六内入处——眼入处、耳入处、鼻入处、舌入处、身入处、意入处。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">āyatana 译「入处」，也有译「处」。这个字兼含两义：<b>一</b>是「生长门」——心心所法在此门中生长；<b>二</b>是「入」——境界从此进入，苦乐从此进入。汉译取「入」，是有深意的：<b>苦不是从外面砸到你身上的，它是从这六个门「进来」的。</b></p>
+
+  <p class="ind">要注意「意入处」也在其中。前五是色法（净色根），第六是心法。这意味着：六入不只是「五个感官加一个大脑」，而是「六条完整的感知通道」，其中意门所对的「法」，包括一切念头、记忆、概念、情绪。今天刷手机刷到心慌，多半不是眼门的错，是意门在自动播放。</p>
+
+  <p class="ind">六入这一支，在链上的位置很特别：它本身<b>不苦</b>，但它使「触」成为必然。眼睛一张开，就一定要碰到色；意门一开，念头就一定要冒出来。所以六入是「苦的可能性」被装好的一刻——装置完成，只等境界来。</p>
+
+  <p class="ind"><b>观修：</b>此处的法门叫<b>守护根门</b>（indriyasaṃvara）——不是闭眼塞耳，而是「见只是见，闻只是闻」，不让它在根门处就长成「我的」。这是链上第一道、也是最容易操作的防线。它位于「触」之前，比在「爱」处拦截更早，但也更难，因为需要极细的觉知。</p>
+
+  <!-- 6 触 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 六 支</div>
+    <div class="nm">触</div>
+    <span class="sa">sparśa / phassa　　根、境、识三事和合。认识发生的刹那。</span>
+  </div>
+
+  <blockquote>
+    <p>缘六入处触者，云何为触？谓六触身——眼触身、耳触身、鼻触身、舌触身、身触身、意触身。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">「触」不是「摸到」的意思。经中定义是<b>「三事和合」</b>：根、境、识三者同时和合，名为触。所以它是<b>认识事件发生的那个刹那</b>——不是先看见，再接触，再认识；而是三者一和合，「看见」这件事就成立了。</p>
+
+  <p class="ind">这个地方极细。触已经在「分别」之前：眼触发生时，尚不知那是花还是蛇；等到知道，已在「想」与「受」之后。所以触是链上<b>最快、最难观</b>的一支。南传的观法不从触下手，而从触的下游（受）反推，正因为触太速疾，凡夫无从把捉。</p>
+
+  <p class="ind">巴利《中部》第二八《象迹喻大经》中，舍利弗以「触」为枢纽说缘起：一切受依触而起，一切想依触而起，一切思依触而起。象迹喻的意思是：如同林中最大的象迹，能容一切小兽之迹；缘起一法，能容一切法。而象迹的「中心点」，就在触。</p>
+
+  <p class="ind">此处有一个常被忽略的要点：<b>触是「中性的」。</b>三事和合本身不带苦乐判断，苦乐是在「受」支才生起的。这意味着：<b>境界本身不判你有罪，判你的是受之后的反应。</b>把过错推给外境，在缘起学上是站不住的。</p>
+
+  <!-- 7 受 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 七 支</div>
+    <div class="nm">受</div>
+    <span class="sa">vedanā　　领纳。苦受、乐受、不苦不乐受。</span>
+  </div>
+
+  <blockquote>
+    <p>缘触受者，云何为受？谓三受——苦受、乐受、不苦不乐受。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">受是「领纳」——把境界的味道领进来。三种：苦、乐、舍（不苦不乐）。看起来简单，但佛教对「苦」的分析全在此处展开：<b>苦受</b>是「苦苦」，<b>乐受</b>因其必坏而是「坏苦」，<b>舍受</b>因其刹那迁流不停而是「行苦」。三受即三苦，无一例外。</p>
+
+  <p class="ind">这一支在链上的地位，被历代注家反复强调，理由有二。</p>
+
+  <p class="ind"><b>第一，受是「果」，不是「因」。</b>受由触决定，触由六入决定——受这一支上，你几乎没有选择权。所以「你不要苦」这句话在受支上是无效的、也是残忍的。苦已经现起，你只能看着它。这一点定了修行的基调：<b>不是消灭苦受，而是不在苦受上再添第二支箭。</b>《杂阿含》「二箭喻」正说此事：第一箭是身受，第二箭是心受（因抗拒而生的苦）。凡夫中两箭，圣者只中一箭。</p>
+
+  <p class="ind"><b>第二，受是链上最关键的分岔口。</b>因为「受→爱」之间，是全链唯一还有空隙的地方。触太快，爱已成势，取已成习；唯有受，苦乐分明地现起，而「要不要它」尚未决定。一行禅师（Thích Nhất Hạnh）在讲十二因缘时特别强调这一点：<b>受是转折点</b>——在受与爱之间，正念可以插入，链子可以在此转向。</p>
+
+  <p class="ind"><b>观修：</b>受念处（vedanānupassanā），四念处之一。方法极简：苦受起时，知「苦受起」；乐受起时，知「乐受起」；舍受起时，知「舍受起」。不加「我不要」，不加「我要」，只是知。这一「只是知」，就是链子第一次被看见。</p>
+
+  <!-- 8 爱 -->
+  <div class="zhang">
+    <span class="tag">惑</span>
+    <div class="no">第 八 支</div>
+    <div class="nm">爱</div>
+    <span class="sa">tṛṣṇā / taṇhā　　渴。于乐受起贪欲，于苦受起背离欲。</span>
+  </div>
+
+  <blockquote>
+    <p>缘受爱者，彼云何为爱？谓三爱——欲爱、色爱、无色爱。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">tṛṣṇā 的词根是「渴」。这个字选得极狠：爱不是「喜欢」，是<b>渴</b>——一种不喝就活不下去的逼迫感。喜欢可以放下，渴放不下。</p>
+
+  <p class="ind">此处有一个值得注意的异说。汉译《杂阿含》298 经的「三爱」是<b>欲爱、色爱、无色爱</b>——按三界分，指对欲界五欲、色界禅悦、无色界定境的渴求。而巴利经中常见的三分则是 <b>kāmataṇhā（欲爱）、bhavataṇhā（有爱）、vibhavataṇhā（无有爱）</b>——按「渴求的方向」分：要五欲、要存在、要不存在。两种分法各有所长：前者标出「渴求的楼层」，后者标出「渴求的三种姿态」。</p>
+
+  <p class="ind">第二种分法尤其深刻：<b>「无有爱」也是爱。</b>想消失、想解脱、想「什么都不要」，若其底里仍是「渴」，则依然是爱。这一点极重要——许多修行人把「厌离」修成了「无有爱」，厌世求死、厌身求空，仍在链上，只是换了一个方向的渴。《杂阿含》讲「爱尽则涅槃」，说的是「渴」的止息，不是「欲」的压抑，也不是「有」的消灭。</p>
+
+  <p class="ind">四谛的「集谛」，主要就指这一支。《大念处经》定义集谛：「此爱能引后有，与喜贪俱行，处处欣悦。」——三个特征：能引后有（导向下一期存在）、与喜贪俱行（自动带着情绪）、处处欣悦（在每个境界上都要找一点乐子）。这三句，几乎是一份完整的诊断书。</p>
+
+  <div class="sub">为什么「爱」是最好的下手处</div>
+
+  <p class="ind">断链有三个可能入口：无明（最根本，但最难）、爱（最粗显，最容易）、受（最细，需要定力）。历代祖师几乎一致推荐从「爱」入手。理由有三：</p>
+
+  <p class="ind"><b>可辨识</b>——爱的生起有明显的身体感：胸口一紧、喉咙一干、心跳一快。它不像无明那样无形。<b>可暂停</b>——爱尚未成为取，尚在「想要」而未到「一定要」，此时刹车还有余地。<b>可转化</b>——爱是对乐的渴求，而这份「求乐」的动能本身不必消灭，只需把对象从「五欲」换成「法」；四如意足、五根五力，用的都是同一股劲。</p>
+
+  <!-- 9 取 -->
+  <div class="zhang">
+    <span class="tag">惑</span>
+    <div class="no">第 九 支</div>
+    <div class="nm">取</div>
+    <span class="sa">upādāna　　执取、抓取；亦作「燃料」。爱之强化与固化。</span>
+  </div>
+
+  <blockquote>
+    <p>缘爱取者，云何为取？四取——欲取、见取、戒取、我取。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">upādāna 有一个双关：它既是「执取」，也是<b>「燃料」</b>——火以薪为 upādāna，薪尽则火灭。这个双关不是巧合，而是义理的核心：<b>取是让爱继续燃烧的柴。</b>爱是火苗，取是添柴；柴不断，火不熄。后来「五取蕴」（pañcupādānakkhandhā）一词，正用此义：不是「五种蕴」，而是「五种被执取作燃料的蕴」。</p>
+
+  <p class="ind">四取的分判极精，值得逐条看清：</p>
+
+  <table class="tight">
+    <tr><th style="width:22%">四取</th><th style="width:26%">所执</th><th>相状</th></tr>
+    <tr><td><b>欲取</b>（kāmupādāna）</td><td>五欲境界</td><td>把「享受」当作人生的正当内容。最粗，也最普遍。</td></tr>
+    <tr><td><b>见取</b>（diṭṭhupādāna）</td><td>自己的见解</td><td>不只持有观点，且执「唯有此见为最胜」。一切争论、宗派、意识形态之根。</td></tr>
+    <tr><td><b>戒取</b>（sīlabbatupādāna，戒禁取）</td><td>仪轨、戒条、苦行</td><td>执某种形式能致解脱：牛戒、狗戒、沐浴净罪、诵咒消业。形式取代了实质。</td></tr>
+    <tr><td><b>我取</b>（attavādupādāna，我语取）</td><td>「我」的言说与叙事</td><td>执着「我」这个说法所指的东西。最深，也最隐蔽——连「我在修行」也是它。</td></tr>
+  </table>
+
+  <p class="ind">「见取」与「戒取」被列在四取之中，是佛教一个极不客气的自我批判：<b>连「正确的见解」与「清净的戒行」，一旦被执取，就仍是取。</b>《金刚经》「法尚应舍，何况非法」，说的就是这个位置。这不是否定正见与戒律——正见是船，取是抱着船不肯上岸。</p>
+
+  <p class="ind">「我取」最深。它不是「相信有一个我」这么粗糙，而是<b>把「我」当作一个需要持续维护的叙事</b>：我的过去、我的立场、我的委屈、我要成为的人。每一次维护，都在为「有」添柴。</p>
+
+  <p class="ind">爱 → 取的转变，是「想要」变成「一定要，并为之建立理由」。这一步一过，链子就锁死了：因为取已经在为「有」铸造形态。</p>
+
+  <!-- 10 有 -->
+  <div class="zhang">
+    <span class="tag">业</span>
+    <div class="no">第 十 支</div>
+    <div class="nm">有</div>
+    <span class="sa">bhava　　存在、成为。业力已成形，能感后有。</span>
+  </div>
+
+  <blockquote>
+    <p>缘取有者，云何为有？三有——欲有、色有、无色有。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">「有」这个译名容易误导。它不是「现在这个存在」，而是<b>「下一期存在的势能已经成形」</b>——业已决定，只待兑现。南传注疏把它分为两层：<b>业有</b>（kamma-bhava，造下的业）与<b>生有</b>（uppatti-bhava，已成的果报位）。前者是因，后者是果；十二支的「有」，主要指前者。</p>
+
+  <p class="ind">三有即三界：欲有、色有、无色有。这个列表说明：<b>「有」不限于人间。</b>修成深定而未断爱取，所成的「有」是色界、无色界的有——依然在链上，只是换了一个更高的楼层。这是佛教对「修行」最冷静的提醒：定力可以把你送到很高的地方，但送不出这条链。</p>
+
+  <p class="ind">链行至此，已无回头。前面九支还有余地：无明可以明，行可以止，爱可以不随，取可以放。而「有」是<b>箭已离弦</b>——业的形态已定，剩下的只是等它落地。所以经中讲修行，重点全在「有」之前，尤其「爱、取」二支。</p>
+
+  <!-- 11 生 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 十一 支</div>
+    <div class="nm">生</div>
+    <span class="sa">jāti　　受生。得蕴、得界、得入处、得命根。</span>
+  </div>
+
+  <blockquote>
+    <p>缘有生者，云何为生？若彼彼众生，彼彼身种类生，超越和合出生，得阴、得界、得入处、得命根，是名为生。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">「生」在此不是日常语义的「出生」，而是<b>五蕴的一次全新现起</b>：得蕴（构成）、得界（要素）、得入处（感知通道）、得命根（寿暖识相续的维系力）。四者具足，名为一期生命的开始。</p>
+
+  <p class="ind">注意「得」字。生不是「被创造」，而是「被获得」——条件凑齐，五蕴就现起了，没有人发一张出生证。这个表述极准确地避开了「谁造的」这个问题：<b>没有造物者，只有条件。</b></p>
+
+  <p class="ind">若作「刹那一念」读（第四章详说），则「生」就是<b>每一个念头的生起</b>。你此刻读到这一行，一个念头生了；它依前面诸缘而起，不是凭空；它有它的老死，就在下一刻。一期生死与一念生灭，是同一个结构的两种尺度——这是十二因缘最耐人寻味的地方。</p>
+
+  <!-- 12 老死 -->
+  <div class="zhang">
+    <span class="tag">苦</span>
+    <div class="no">第 十二 支</div>
+    <div class="nm">老死</div>
+    <span class="sa">jarā-maraṇa　　衰坏与断灭。经中并附「忧、悲、恼、苦」。</span>
+  </div>
+
+  <blockquote>
+    <p>缘生老死者，云何为老？若发白露顶，皮缓根熟，支弱背偻，垂头呻吟，短气前输，拄杖而行，身体黧黑，四体斑驳，暗钝垂熟，造行艰难羸劣，是名为老。云何为死？彼彼众生，彼彼种类没、迁移、身坏、寿尽、火离、命灭，舍阴时到，是名为死。此死及前说老，是名老死。</p>
+    <cite>《杂阿含经》卷二九八</cite>
+  </blockquote>
+
+  <p class="ind">这是全部佛典中最不浪漫的一段文字，也是最诚实的一段。它不写「夕阳无限好」，只写：头发白了、头皮露了、皮肤松了、腿软了、背驼了、垂着头呻吟、气短、拄着杖走、身上发黑、四肢花斑、昏钝、动作艰难。<b>一个字都不肯替你美化。</b></p>
+
+  <p class="ind">佛陀为什么要把老相写得这么细？因为在一切苦中，老是<b>唯一无法被否认、无法被推迟、也无法被消费安抚</b>的那一个。青年可以用娱乐遮蔽它，中年可以用忙碌遮蔽它，而它每天都在你身上推进一寸。这一段的作用不是吓人，而是<b>让你无法转头不看</b>。</p>
+
+  <p class="ind">「死」的七个词下得极准：<b>没</b>（沉没）、<b>迁移</b>（移位）、<b>身坏</b>（四大解体）、<b>寿尽</b>（命数竭）、<b>火离</b>（暖识离去）、<b>命灭</b>（命根断）、<b>舍阴时到</b>（五蕴被舍）。七个词，从七个角度描述同一件事，没有一句提到「灵魂去了哪里」——因为缘起学里没有那个东西可去。去的只是<b>条件的延续</b>。</p>
+
+  <p class="ind">经中在「老死」之后还接了一句：<b>「缘生老死，忧、悲、恼、苦，纯大苦聚集。」</b>这五个字（忧悲恼苦）不属于十二支，却必须附在这里，因为它们是老死的「心理后果」——身老是一件事，为老而忧又是另一件事。前者是果，后者是新的因。链子不在老死处结束，它在这里又接到下一轮的「无明」上。</p>
+
+  <p class="ind"><b>观修：</b>死随念（maraṇānussati）。《大念处经》教「此身必死，死法，不能免死」；不是恐吓，而是校准——把「我会一直在」这个默认假设拆掉，人才可能认真活。</p>
+
+  <!-- 总表 -->
+  <h3 class="sec">十二支的三重归类</h3>
+
+  <p class="ind">同一组十二支，从三个角度看，会得到三张不同的地图。三张都要会看，才不至于把链读死。</p>
+
+  <table>
+    <tr>
+      <th class="c" style="width:6%">序</th>
+      <th style="width:12%">支名</th>
+      <th style="width:16%">原语</th>
+      <th style="width:22%">三道（俱舍）</th>
+      <th style="width:20%">三世（有部）</th>
+      <th>一念（天台）</th>
+    </tr>
+    <tr><td class="c">1</td><td>无明</td><td>avidyā</td><td>惑</td><td>过去二因</td><td>一念于境不了</td></tr>
+    <tr><td class="c">2</td><td>行</td><td>saṃskāra</td><td>业</td><td>过去二因</td><td>动而趣境</td></tr>
+    <tr><td class="c">3</td><td>识</td><td>vijñāna</td><td>苦</td><td>现在五果</td><td>了别</td></tr>
+    <tr><td class="c">4</td><td>名色</td><td>nāmarūpa</td><td>苦</td><td>现在五果</td><td>随所了别有名有色</td></tr>
+    <tr><td class="c">5</td><td>六入</td><td>ṣaḍāyatana</td><td>苦</td><td>现在五果</td><td>六根门头齐用</td></tr>
+    <tr><td class="c">6</td><td>触</td><td>sparśa</td><td>苦</td><td>现在五果</td><td>根尘相到</td></tr>
+    <tr><td class="c">7</td><td>受</td><td>vedanā</td><td>苦</td><td>现在五果</td><td>领纳违顺</td></tr>
+    <tr><td class="c">8</td><td>爱</td><td>tṛṣṇā</td><td>惑</td><td>现在三因</td><td>于顺生染</td></tr>
+    <tr><td class="c">9</td><td>取</td><td>upādāna</td><td>惑</td><td>现在三因</td><td>追逐不舍</td></tr>
+    <tr><td class="c">10</td><td>有</td><td>bhava</td><td>业</td><td>现在三因</td><td>业成不失</td></tr>
+    <tr><td class="c">11</td><td>生</td><td>jāti</td><td>苦</td><td>未来二果</td><td>念念相似而起</td></tr>
+    <tr><td class="c">12</td><td>老死</td><td>jarā-maraṇa</td><td>苦</td><td>未来二果</td><td>前念谢灭</td></tr>
+  </table>
+  <div class="tcap">表 1　十二支的三重归类。「三世」依《俱舍论》卷九；「一念」依天台《摩诃止观》及《四教义》所传，义取其可与现行对照者。</div>
+
+  <p class="ind">看这张表，有一个结论会自己浮出来：<b>三道之中，惑与业只有五支，苦有七支。</b>也就是说，众生所承受的苦，比他所造的因要多——这不是不公平，而是因为「苦」这一栏里，包含了识、名色、六入、触、受这五支「果报的结构」。结构本身不苦，但结构一旦成立，苦就有了落脚处。</p>
+
+  <p class="ind">另一件事更值得注意：<b>「惑」全在两端。</b>无明在首，爱取在中。这意味着链子在「惑」处有两个入口——最细的一个（无明），最容易的一个（爱取）。修行从易处入，向细处破，这是通途。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+<!-- ================= 第四章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 四 章</div>
+    <h2>四种读法</h2>
+    <div class="en">FOUR WAYS OF READING THE CHAIN</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">同一组十二支，被读成四种样子。它们不是四种互相竞争的理论，而是四种<b>尺度</b>——如同一张地图可以有全国图、城市图、街区图，比例不同，所指为一。</p>
+
+  <h3 class="sec">一、顺观：苦如何集</h3>
+
+  <blockquote>
+    <p>所谓缘无明行，缘行识，缘识名色，缘名色六入处，缘六入处触，缘触受，缘受爱，缘爱取，缘取有，缘有生，缘生老、死、忧、悲、恼、苦。如是如是纯大苦聚集。</p>
+    <cite>《杂阿含经》卷二九三</cite>
+  </blockquote>
+
+  <p class="ind">顺观（anuloma，顺次观）是照链条的方向走一遍：从无明出发，一支一支推到最后，落在「纯大苦聚集」五个字上。注意「纯」字——<b>纯粹</b>，毫无例外，毫无掺杂。这不是说人生只有苦，而是说：只要这条链完整地转，产出的必然是苦，不会有第二种结果。</p>
+
+  <p class="ind">顺观的目的不是让人绝望，恰恰相反：<b>看清苦是怎么被造出来的，苦才不再是「命」。</b>凡夫对苦的态度通常是两种——怨（为什么是我）或逃（找点乐子）。顺观提供第三种：看它的配方。看清配方的人，不会再问「为什么是我」，因为答案是「条件如此」；也不会再逃，因为他知道往哪逃都在链上。</p>
+
+  <p class="ind">南传对顺观有一套极细的修法，称<b>「七十七智」</b>：对十二支中的每一支（除无明与老死），依「此有故彼有、此生故彼生」等七个角度反复观察，十一支乘七，得七十七。这套修法的用意是把「缘起」从一句口号，变成一一支上可验证的现量。</p>
+
+  <h3 class="sec">二、逆观：苦如何灭</h3>
+
+  <blockquote>
+    <p>无明灭则行灭，行灭则识灭，识灭则名色灭，名色灭则六入处灭，六入处灭则触灭，触灭则受灭，受灭则爱灭，爱灭则取灭，取灭则有灭，有灭则生灭，生灭则老、死、忧、悲、恼、苦灭。如是纯大苦聚灭。</p>
+    <cite>《杂阿含经》卷十二（大意，定型句式）</cite>
+  </blockquote>
+
+  <p class="ind">逆观（paṭiloma）不是把顺观倒着念，而是<b>换一个方向看同一件事</b>。顺观问「这个苦靠什么成立」，逆观问「抽掉什么，它就成立不了」。</p>
+
+  <p class="ind">这里有个极重要的义理细节：<b>「灭」不是「消灭」，而是「不再以那样的条件成立」。</b>无明灭，不是把无明打碎丢掉了，而是「明」现起时，无明无处安立——如灯起则暗去，暗不是被搬走的，是没有位置了。《中论》讲「不生亦不灭」，正是怕人把「灭」读成一个动作、一个结果。</p>
+
+  <p class="ind">还有一层：十二支的还灭，是<b>连锁的、同时的</b>，不是「先灭无明，等下再灭行」。经中这样排列，是为言说的次第；实际上一处透脱，全链同时松脱——如抽出束芦之一束，另一束当下即倒。</p>
+
+  <h3 class="sec">三、分位缘起：三世两重因果</h3>
+
+  <p class="ind">这是汉传与藏传最通行、最有体系的读法，由说一切有部奠定，经《俱舍论》定型。它把十二支分配到<b>过去、现在、未来</b>三世，成为两重因果：</p>
+
+  <table>
+    <tr><th style="width:18%">世</th><th style="width:12%">性质</th><th style="width:34%">支</th><th>说明</th></tr>
+    <tr><td><b>过去世</b></td><td>二因</td><td>无明、行</td><td>过去生中的惑与业，是今生苦果的远因。</td></tr>
+    <tr><td><b>现在世</b></td><td>五果</td><td>识、名色、六入、触、受</td><td>今生托胎、成形、出生、对境、领受，全是果报，非今生的选择。</td></tr>
+    <tr><td><b>现在世</b></td><td>三因</td><td>爱、取、有</td><td>今生在果报上又起惑、造业，为来世种因。</td></tr>
+    <tr><td><b>未来世</b></td><td>二果</td><td>生、老死</td><td>来世受生与衰亡，是今生所造之业的果。</td></tr>
+  </table>
+  <div class="tcap">表 2　三世两重因果（依《俱舍论》卷九〈分别世品〉）。</div>
+
+  <p class="ind">这个结构的力量在于它同时回答了两个问题：<b>「我现在的苦是哪来的」</b>——过去惑业；<b>「我现在的行为会去哪」</b>——未来生死。中间用「现在五果」与「现在三因」剖开，说明一件极冷酷的事：<b>果报与造业，在同一生中并行。</b>你在承受旧业的同时，也在制造新业，两者互不相干，从不抵消。</p>
+
+  <p class="ind">但它有一个技术上极难处理的点：<b>「识」支。</b>若识是六识，则死时六识随根而灭，何以结生相续？毗昙师的解法是立「结生识」；唯识家的解法是把识支扩大到阿赖耶识。这一处，是部派与大乘分道的地方，第六章详说。</p>
+
+  <h3 class="sec">四、分位说的具体内容：胎中五位</h3>
+
+  <p class="ind">「分位」（avayava / avatthā）的意思是：十二支不是十二个刹那，而是<b>一期生命被切成的十二个段落</b>。既然是段落，就要有实际的对应物。毗昙学给了它一套极具体的胎相说，见于《俱舍论》《瑜伽师地论》等：</p>
+
+  <table class="tight">
+    <tr><th style="width:22%">胎中五位</th><th style="width:22%">相状</th><th>对应支</th></tr>
+    <tr><td>羯剌蓝（凝滑）</td><td>父母精血初和合，如凝酥</td><td rowspan="4" style="vertical-align:middle">名色位（身心初成，未分六根）</td></tr>
+    <tr><td>頞部昙（疱）</td><td>渐成疱状</td></tr>
+    <tr><td>闭尸（血肉）</td><td>成血肉团</td></tr>
+    <tr><td>键南（坚肉）</td><td>渐坚实</td></tr>
+    <tr><td>钵罗奢佉（支节）</td><td>四肢六根渐开</td><td>六入位（六根成就）</td></tr>
+  </table>
+
+  <p class="ind">这套说法今天读者容易起疑，但要点不在胚胎学的准确度，而在<b>「分位」这个方法论</b>：把抽象的「缘」落到可指认的阶段上，使人知道「我现在站在链的哪一段」。这正是分位缘起最大的实用价值——它把形而上学的链条，变成了一张时间表。</p>
+
+  <h3 class="sec">五、刹那缘起与一念十二因缘</h3>
+
+  <p class="ind">分位说讲一期生死，刹那就讲当下一念。二者并不冲突，因为「生」这个字，本来就通两个尺度。</p>
+
+  <p class="ind">南传注疏把缘起分为四种解释：<b>刹那缘起</b>（khaṇika，一念之中十二支俱起）、<b>相续缘起</b>（santati，前后相续不断）、<b>长时缘起</b>（addhāna，经多生多劫）、<b>分位缘起</b>（avayava，一期生命的分段）。四者并存，视所观之境而取。</p>
+
+  <p class="ind">汉地讲「一念十二因缘」最力的是天台。智者大师在《四教义》中明列三种十二因缘，其中第三种即「一世十二因缘」：「此但约现在，随一念心起，即具足十二因缘。」并指出其出自《大集经》，为求辟支佛者说。</p>
+
+  <p class="ind">天台对这三种观法的判语极精炼，值得逐字读：</p>
+
+  <blockquote>
+    <p>三世破断常，二世破我，一念破性。</p>
+    <cite>《摩诃止观》卷七上（灌顶记）</cite>
+  </blockquote>
+
+  <p class="ind"><b>三世破断常</b>——观十二支贯三世：过去有因，故非断（不是人死如灯灭）；因果迁变、支支不同，故非常（不是有个不变的灵魂在搬家）。<b>因果相续故不断，前后异相故不常</b>，八个字破尽外道二见。</p>
+
+  <p class="ind"><b>二世破我</b>——把十二支收为两世看：造业时只是无明、行在动，受报时只是识、名色、触、受在现；因中无果，果中无因，唯有业与报次第酬答，中间并没有一个「我」在搬运。如以印印泥，印是印，文是文，没有一个东西从印跑进泥里。</p>
+
+  <p class="ind"><b>一念破性</b>——直就现前一念观：一念于境不了即是无明，动而趣境即是行，了别即是识，随所了别有名有色即是名色，六根门头齐用即是六入，根尘相到即是触，领纳违顺即是受，于顺生染即是爱，追逐不舍即是取，业成不失即是有，念念相似而起即是生，前念谢灭即是老死。一念之中十二支宛然具足——<b>既是一念所成，则十二支各无实体</b>，这就是「破性」。</p>
+
+  <div class="note">
+    <span class="nt">三 重 并 观</span>
+    天台说这三重不必等到教理精熟才用，坐中一念起时即可三重俱转：<br>
+    此念从何而来？——宿习所熏，非无因而有，<b>断见破</b>。<br>
+    它可曾是那个「我」？——觅之了不可得，<b>我见破</b>。<br>
+    它有自体否？——起处无起，灭处无灭，<b>性执破</b>。<br>
+    一念之中三重俱转，因缘观便不只是对治愚痴的初门，已通到理观门口。
+  </div>
+
+  <h3 class="sec">六、四种读法的对照</h3>
+
+  <table>
+    <tr><th style="width:16%">读法</th><th style="width:16%">尺度</th><th style="width:20%">所对治</th><th style="width:22%">主要依据</th><th>局限</th></tr>
+    <tr><td><b>分位（三世）</b></td><td>一期生死</td><td>断见、常见</td><td>《俱舍论》《大毗婆沙论》</td><td>易被读成宿命；识支难安立</td></tr>
+    <tr><td><b>二世</b></td><td>两世</td><td>我见</td><td>《大集经》，天台引</td><td>略去过去因，因果不完整</td></tr>
+    <tr><td><b>刹那（一念）</b></td><td>当下一念</td><td>自性执</td><td>南传注疏；天台《四教义》</td><td>易被读成「心里想想就好」</td></tr>
+    <tr><td><b>相续 / 长时</b></td><td>多生相续</td><td>断见</td><td>《清净道论》等</td><td>与分位说易混</td></tr>
+  </table>
+
+  <p class="ind">最后要说一句要紧话：<b>这四种读法不是「哪个才对」的问题，而是「你在哪个尺度上看得见」的问题。</b>一个人若在「爱」支上从未看清过一次，跟他讲三世两重，只会得到一套知识；反过来，若他已在受与爱之间看清过多少次，则三世两重会忽然变得极具体——因为他知道那一念的延长线有多长。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第五章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 五 章</div>
+    <h2>图释</h2>
+    <div class="en">FOUR DIAGRAMS</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">四张图，各对应一个读法。图不是装饰，是把关系从文字里抽出来，让它一眼可见——看见之后，再回去读文字，会读出不同的东西。</p>
+
+  <h3 class="sec">图一　十二支环链</h3>
+
+  <figure>
+    <svg viewBox="0 0 680 540" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC, sans-serif">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#b09468"/>
+        </marker>
+        <path id="arc" d="M 520.95 308.46 A 185 185 0 0 1 515.95 327.17" fill="none" stroke="#c4b393" stroke-width="1.3" marker-end="url(#ah)"/>
+      </defs>
+
+      <circle cx="340" cy="270" r="185" fill="none" stroke="#e8dfcd" stroke-width="1"/>
+
+      <g>
+        <use href="#arc" transform="rotate(0 340 270)"/>
+        <use href="#arc" transform="rotate(30 340 270)"/>
+        <use href="#arc" transform="rotate(60 340 270)"/>
+        <use href="#arc" transform="rotate(90 340 270)"/>
+        <use href="#arc" transform="rotate(120 340 270)"/>
+        <use href="#arc" transform="rotate(150 340 270)"/>
+        <use href="#arc" transform="rotate(180 340 270)"/>
+        <use href="#arc" transform="rotate(210 340 270)"/>
+        <use href="#arc" transform="rotate(240 340 270)"/>
+        <use href="#arc" transform="rotate(270 340 270)"/>
+        <use href="#arc" transform="rotate(300 340 270)"/>
+        <use href="#arc" transform="rotate(330 340 270)"/>
+      </g>
+
+      <!-- 节点 -->
+      <g stroke-width="1.5" font-size="15" text-anchor="middle" dominant-baseline="central">
+        <circle cx="340"  cy="85"  r="34" fill="#f7ece8" stroke="#9c3a2a"/><text x="340"  y="86"  fill="#9c3a2a">无明</text>
+        <circle cx="432"  cy="110" r="34" fill="#f8f2e2" stroke="#a8894f"/><text x="432"  y="111" fill="#8a6c33">行</text>
+        <circle cx="500"  cy="177" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="500"  y="178" fill="#23201c">识</text>
+        <circle cx="525"  cy="270" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="525"  y="271" fill="#23201c">名色</text>
+        <circle cx="500"  cy="362" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="500"  y="363" fill="#23201c">六入</text>
+        <circle cx="432"  cy="430" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="432"  y="431" fill="#23201c">触</text>
+        <circle cx="340"  cy="455" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="340"  y="456" fill="#23201c">受</text>
+        <circle cx="248"  cy="430" r="34" fill="#f7ece8" stroke="#9c3a2a"/><text x="248"  y="431" fill="#9c3a2a">爱</text>
+        <circle cx="180"  cy="362" r="34" fill="#f7ece8" stroke="#9c3a2a"/><text x="180"  y="363" fill="#9c3a2a">取</text>
+        <circle cx="155"  cy="270" r="34" fill="#f8f2e2" stroke="#a8894f"/><text x="155"  y="271" fill="#8a6c33">有</text>
+        <circle cx="180"  cy="177" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="180"  y="178" fill="#23201c">生</text>
+        <circle cx="248"  cy="110" r="34" fill="#f4f1ea" stroke="#4b443b"/><text x="248"  y="111" fill="#23201c">老死</text>
+      </g>
+
+      <text x="340" y="256" text-anchor="middle" font-size="25" fill="#23201c" letter-spacing="7" font-family="Noto Serif SC, serif">缘起</text>
+      <text x="340" y="290" text-anchor="middle" font-size="9.5" fill="#7d7466">此有故彼有　此起故彼起</text>
+      <text x="340" y="308" text-anchor="middle" font-size="9.5" fill="#9c3a2a">此无故彼无　此灭故彼灭</text>
+
+      <!-- 图例 -->
+      <g font-size="9.5" fill="#4b443b">
+        <circle cx="168" cy="512" r="5" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.4"/>
+        <text x="180" y="516">惑（无明·爱·取）</text>
+        <circle cx="308" cy="512" r="5" fill="#f8f2e2" stroke="#a8894f" stroke-width="1.4"/>
+        <text x="320" y="516">业（行·有）</text>
+        <circle cx="418" cy="512" r="5" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.4"/>
+        <text x="430" y="516">苦（余七支）</text>
+      </g>
+    </svg>
+    <figcaption>图 1　十二支环链。箭头的方向即顺观流转；环无起止，故曰「无始」。</figcaption>
+  </figure>
+
+  <p class="ind">这张图有两处要特别看。其一，<b>它是环，不是线。</b>环上没有第一环，问「从哪开始」在图上找不到答案——这就是「无始」的图示。其二，<b>朱色（惑）与赭色（业）只占五支</b>，其余七支是苦。修行只能在朱色与赭色上着力，因为苦是果，果不能改，只能不再种因。</p>
+
+  <h3 class="sec">图二　三世两重因果</h3>
+
+  <figure>
+    <svg viewBox="0 0 680 320" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC, sans-serif">
+      <defs>
+        <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#9c3a2a"/>
+        </marker>
+        <marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#a8894f"/>
+        </marker>
+      </defs>
+
+      <!-- 行一 -->
+      <rect x="20" y="48" width="168" height="76" fill="none" stroke="#d8cdb8" stroke-dasharray="4 3"/>
+      <text x="30" y="66" font-size="9" fill="#7d7466" letter-spacing="1">过去世 · 二因</text>
+      <g font-size="12" text-anchor="middle">
+        <rect x="32" y="76" width="68" height="32" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.2"/><text x="66" y="97" fill="#9c3a2a">无明</text>
+        <rect x="108" y="76" width="68" height="32" fill="#f8f2e2" stroke="#a8894f" stroke-width="1.2"/><text x="142" y="97" fill="#8a6c33">行</text>
+      </g>
+
+      <line x1="192" y1="92" x2="270" y2="92" stroke="#9c3a2a" stroke-width="1.4" marker-end="url(#ah2)"/>
+      <text x="231" y="84" font-size="8.5" fill="#9c3a2a" text-anchor="middle">① 因感果</text>
+
+      <rect x="276" y="48" width="384" height="76" fill="none" stroke="#d8cdb8" stroke-dasharray="4 3"/>
+      <text x="286" y="66" font-size="9" fill="#7d7466" letter-spacing="1">现在世 · 五果</text>
+      <g font-size="11.5" text-anchor="middle">
+        <rect x="288" y="76" width="66" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="321" y="97">识</text>
+        <rect x="362" y="76" width="66" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="395" y="97">名色</text>
+        <rect x="436" y="76" width="66" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="469" y="97">六入</text>
+        <rect x="510" y="76" width="66" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="543" y="97">触</text>
+        <rect x="584" y="76" width="66" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="617" y="97">受</text>
+      </g>
+
+      <!-- 由果起惑 -->
+      <path d="M 300 126 C 300 168, 262 172, 250 204" fill="none" stroke="#a8894f" stroke-width="1.2" stroke-dasharray="3 2.5" marker-end="url(#ah3)"/>
+      <text x="308" y="152" font-size="8.5" fill="#8a6c33">于五果上，复起惑业</text>
+
+      <!-- 行二 -->
+      <rect x="20" y="200" width="248" height="76" fill="none" stroke="#d8cdb8" stroke-dasharray="4 3"/>
+      <text x="30" y="218" font-size="9" fill="#7d7466" letter-spacing="1">现在世 · 三因</text>
+      <g font-size="12" text-anchor="middle">
+        <rect x="32" y="228" width="68" height="32" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.2"/><text x="66" y="249" fill="#9c3a2a">爱</text>
+        <rect x="108" y="228" width="68" height="32" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.2"/><text x="142" y="249" fill="#9c3a2a">取</text>
+        <rect x="184" y="228" width="68" height="32" fill="#f8f2e2" stroke="#a8894f" stroke-width="1.2"/><text x="218" y="249" fill="#8a6c33">有</text>
+      </g>
+
+      <line x1="272" y1="244" x2="350" y2="244" stroke="#9c3a2a" stroke-width="1.4" marker-end="url(#ah2)"/>
+      <text x="311" y="236" font-size="8.5" fill="#9c3a2a" text-anchor="middle">② 因感果</text>
+
+      <rect x="356" y="200" width="304" height="76" fill="none" stroke="#d8cdb8" stroke-dasharray="4 3"/>
+      <text x="366" y="218" font-size="9" fill="#7d7466" letter-spacing="1">未来世 · 二果</text>
+      <g font-size="12" text-anchor="middle">
+        <rect x="368" y="228" width="120" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="428" y="249">生</text>
+        <rect x="504" y="228" width="120" height="32" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.2"/><text x="564" y="249">老死</text>
+      </g>
+    </svg>
+    <figcaption>图 2　三世两重因果。两重因果之间，靠「现在世」这一生贯穿：既是果，又是因。</figcaption>
+  </figure>
+
+  <p class="ind">图上最容易被忽略的是那根虚线箭头——<b>「于五果上，复起惑业」</b>。它是全图的枢纽：若没有这一根，十二支就成了一条从过去直通未来的直线，人只好被动受报；正因为苦果之上还能起惑造业，链子才既不断，也不定。同时它也说明：<b>现在世既是果，又是因</b>，两者在同一生、同一念中并行。</p>
+
+  <h3 class="sec">图三　惑、业、苦三道轮转</h3>
+
+  <figure>
+    <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC, sans-serif">
+      <defs>
+        <marker id="ah4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#7d7466"/>
+        </marker>
+      </defs>
+
+      <line x1="311" y1="118" x2="267" y2="187" stroke="#7d7466" stroke-width="1.3" marker-end="url(#ah4)"/>
+      <line x1="292" y1="232" x2="388" y2="232" stroke="#7d7466" stroke-width="1.3" marker-end="url(#ah4)"/>
+      <line x1="413" y1="187" x2="369" y2="118" stroke="#7d7466" stroke-width="1.3" marker-end="url(#ah4)"/>
+
+      <g text-anchor="middle">
+        <circle cx="340" cy="72" r="54" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.6"/>
+        <text x="340" y="68" font-size="21" fill="#9c3a2a" font-family="Noto Serif SC, serif">惑</text>
+        <text x="340" y="90" font-size="8.5" fill="#9c3a2a">无明 · 爱 · 取</text>
+
+        <circle cx="238" cy="232" r="54" fill="#f8f2e2" stroke="#a8894f" stroke-width="1.6"/>
+        <text x="238" y="228" font-size="21" fill="#8a6c33" font-family="Noto Serif SC, serif">业</text>
+        <text x="238" y="250" font-size="8.5" fill="#8a6c33">行 · 有</text>
+
+        <circle cx="442" cy="232" r="54" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.6"/>
+        <text x="442" y="228" font-size="21" fill="#23201c" font-family="Noto Serif SC, serif">苦</text>
+        <text x="442" y="250" font-size="8.5" fill="#4b443b">识乃至老死（七支）</text>
+      </g>
+
+      <text x="340" y="176" font-size="9.5" fill="#7d7466" text-anchor="middle">惑造业</text>
+      <text x="340" y="192" font-size="9.5" fill="#7d7466" text-anchor="middle">业感苦</text>
+      <text x="340" y="208" font-size="9.5" fill="#7d7466" text-anchor="middle">苦起惑</text>
+
+      <text x="340" y="316" font-size="9" fill="#7d7466" text-anchor="middle">此三，如轮之转，无有始终；亦如环之无端，不可指其起处。</text>
+    </svg>
+    <figcaption>图 3　三道轮转。十二支归为三类，循环无端，故称「三轮」。</figcaption>
+  </figure>
+
+  <p class="ind">《俱舍论》把十二支收为三道，是全部缘起学最经济的一笔：<b>惑（烦恼）→ 业 → 苦 → 惑</b>。三者的关系不是「一个接一个」，而是<b>互相喂养</b>——惑造业，业感苦，苦又起惑。所以论中说「三轮」。看清这张图，就知道为什么单靠「受报」不能出离：苦本身就是下一轮惑的原料。<b>要断，只能在「惑」上断。</b></p>
+
+  <h3 class="sec">图四　受与爱之间</h3>
+
+  <figure>
+    <svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans SC, sans-serif">
+      <defs>
+        <marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b443b"/>
+        </marker>
+      </defs>
+
+      <line x1="140" y1="120" x2="232" y2="120" stroke="#4b443b" stroke-width="1.3" marker-end="url(#ah5)"/>
+      <line x1="300" y1="120" x2="392" y2="120" stroke="#d8cdb8" stroke-width="1.3" stroke-dasharray="3 3"/>
+      <line x1="460" y1="120" x2="552" y2="120" stroke="#4b443b" stroke-width="1.3" marker-end="url(#ah5)"/>
+
+      <!-- 空隙高亮 -->
+      <rect x="336" y="60" width="44" height="120" fill="rgba(156,58,42,0.06)"/>
+      <line x1="358" y1="66" x2="358" y2="176" stroke="#9c3a2a" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="358" y="50" font-size="10" fill="#9c3a2a" text-anchor="middle" font-family="Noto Serif SC, serif">此处可转</text>
+
+      <g text-anchor="middle" font-family="Noto Serif SC, serif">
+        <circle cx="110" cy="120" r="30" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.5"/><text x="110" y="127" font-size="17">触</text>
+        <circle cx="270" cy="120" r="30" fill="#f4f1ea" stroke="#4b443b" stroke-width="1.5"/><text x="270" y="127" font-size="17">受</text>
+        <circle cx="430" cy="120" r="30" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.5"/><text x="430" y="127" font-size="17" fill="#9c3a2a">爱</text>
+        <circle cx="590" cy="120" r="30" fill="#f7ece8" stroke="#9c3a2a" stroke-width="1.5"/><text x="590" y="127" font-size="17" fill="#9c3a2a">取</text>
+      </g>
+
+      <g font-size="8.5" fill="#7d7466" text-anchor="middle">
+        <text x="110" y="168">三事和合</text>
+        <text x="270" y="168">领纳苦乐舍</text>
+        <text x="430" y="168">渴求</text>
+        <text x="590" y="168">执取·成业</text>
+      </g>
+
+      <g font-size="8.5" text-anchor="middle">
+        <text x="270" y="200" fill="#4b443b">果　（已定，不可选）</text>
+        <text x="490" y="200" fill="#9c3a2a">因　（未成，尚可转）</text>
+      </g>
+      <line x1="336" y1="206" x2="336" y2="216" stroke="#d8cdb8"/>
+      <text x="358" y="228" font-size="9" fill="#7d7466" text-anchor="middle">受是果，爱是因。链子在这里，第一次可以由你决定。</text>
+    </svg>
+    <figcaption>图 4　受与爱之间的空隙。全链唯一「尚未决定」的位置。</figcaption>
+  </figure>
+
+  <p class="ind">这张图是前四张里最实用的一张。触太快，取已成势，只有「受」这一处，苦乐分明地现起，而「要不要它」还未落定。所以四念处中「受念处」被格外重视，不是因为它最高深，而是因为它<b>刚刚好</b>——粗到能看见，细到还来得及。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+<!-- ================= 第六章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 六 章</div>
+    <h2>解释的谱系</h2>
+    <div class="en">A GENEALOGY OF INTERPRETATIONS</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">十二支是共法，解释却不是。同一组支，在十家手里长出十种样子。以下按宗派梳理，只陈述立场与依据，不代读者裁决。</p>
+
+  <h3 class="sec">一、说一切有部：三世实有，两重因果</h3>
+
+  <p class="ind">有部是十二支体系的第一位系统建构者。《大毗婆沙论》与《俱舍论》确立了「三世两重因果」的标准图式，并贡献了「惑业苦三道」这一极具统摄力的判摄。</p>
+
+  <p class="ind">其哲学根基是「<b>三世实有，法体恒有</b>」：过去、未来与现在一样实有，只是「作用」未起、正起、已息的差别。因此十二支可以实在地分配到三世——过去二支并未消失，它们以「法体」的方式仍在。这个立场使因果成立得极为牢固，但也招来了最猛烈的批评：<b>若三世皆实，与「常见」何异？</b>经量部与中观都以此攻之。</p>
+
+  <p class="ind">有部的另一个贡献是「<b>结生识</b>」：为解决「六识死后即灭，何以往来」的难题，立一期寿终、次期初起那一刹那的识为结生识，前后相续而非常一。这是把「相续」与「常」分开的关键一步。</p>
+
+  <h3 class="sec">二、经量部与《成实论》：现在就实，刹那缘起</h3>
+
+  <p class="ind">经量部反对三世实有，主张「<b>现在实有，过去未来无体</b>」。若过去已无，则十二支不能分派三世，只能就<b>当下的相续</b>说。于是有了「刹那缘起」与「相续缘起」的雏形。</p>
+
+  <p class="ind">《成实论》一系承此倾向，强调十二支是「相续假立」——不是十二个实法，而是一段流被分析的十二个点。它还提出一个后来被唯识吸收的关键概念：<b>「种子」</b>。业如何跨越生死而不失？不是靠一个实有的「业体」，而是靠一种功能性的熏习。这一步，为阿赖耶识缘起铺好了路。</p>
+
+  <h3 class="sec">三、瑜伽行派：识为所依，三種缘起</h3>
+
+  <p class="ind">唯识家对十二支的处理，有两个决定性的推进。</p>
+
+  <p class="ind"><b>其一，把「识」支扩大到本识。</b>《成唯识论》卷八判「识支通本识」——十二支中的「识」，若只作前六识解，则无法承担「持种受生」的功能；必须以阿赖耶识（异熟识）为体。这一改动，使十二支从「一期生命的分段」转为「<b>种子与现行互熏</b>」的完整结构：行熏成种（识），种子起现行（名色乃至受），现行复熏成种（爱取有），如是循环。</p>
+
+  <p class="ind"><b>其二，以两重因果统摄。</b>《成唯识论》以「<b>能引</b>」（无明、行）与「<b>所引</b>」（识、名色、六入、触、受）、「<b>能生</b>」（爱、取、有）与「<b>所生</b>」（生、老死）两重因果来整理十二支。这个判摄比「三世」更精确，因为它讲的是<b>功能关系</b>，不依赖时间分派。</p>
+
+  <p class="ind">《摄大乘论》另有「三种缘起」的分判，把缘起从「十二支」扩展到一切法的成立方式：<b>分别自性缘起</b>（阿赖耶识为一切法之自性因，即赖耶缘起）、<b>分别爱非爱缘起</b>（即十二支，感可爱与非可爱果）、<b>受用缘起</b>（六识受用境界）。三者的关系是：前者为体，中者为相，后者为用。至此，十二因缘不再是缘起的全部，而只是「三种缘起」之一——这是一次极大的扩容。</p>
+
+  <h3 class="sec">四、中观：缘起即性空</h3>
+
+  <blockquote>
+    <p>因缘所生法，我说即是空，亦为是假名，亦是中道义。</p>
+    <cite>《中论》卷四〈观四谛品〉</cite>
+  </blockquote>
+
+  <p class="ind">中观对十二支的贡献不是「重新排列」，而是<b>釜底抽薪</b>：它问，这十二支，有没有「自性」？</p>
+
+  <p class="ind">若每一支都有自性，则无明不能生行——因为自性各自独立，互不相待；若每一支都无自性，则缘起恰恰成立——正因为它要依待，才谈得上「缘起」。所以《中论》说「<b>以有空义故，一切法得成；若无空义者，一切则不成</b>」。空不是缘起的反面，是缘起得以可能的前提。</p>
+
+  <p class="ind">由此，中观对「三世实有」的批评是：<b>把十二支实体化，等于把缘起杀死。</b>若过去法实有，则它未曾灭，何须再生？若未来法实有，则它已在，何须缘生？有部的因果论在此处确实吃紧。</p>
+
+  <p class="ind">月称一系（应成派）更进一步：不但十二支无自性，连「缘起」这个说法也只是<b>唯名言安立</b>。这不是虚无，而是说：一切作用宛然，但找不到一丝「自有」的实体。<b>因果不虚，而因果无体</b>——这两句同时成立，才是中观。</p>
+
+  <h3 class="sec">五、如来藏与《大乘起信论》：不觉生三细</h3>
+
+  <p class="ind">《大乘起信论》走的是另一条路：它不问「十二支如何排列」，而问「<b>无明最初如何从一心分出</b>」。</p>
+
+  <p class="ind">论中以「一心二门」为纲：心真如门（不变）与心生灭门（随缘）。在生灭门中，依「不觉」而立三细相——<b>无明业相</b>（最初一动）、<b>能见相</b>（能知的功能）、<b>境界相</b>（所知的境）；再以境界为缘，生六粗相——<b>智相、相续相、执取相、计名字相、起业相、业系苦相</b>。法藏《起信论义记》总结为两句名偈：「<b>无明不觉生三细，境界为缘长六粗。</b>」</p>
+
+  <p class="ind">这套结构与十二支可以互看：业相略当「行」，能见相当「识」，境界相当「名色」，执取、计名字相当「爱、取」，起业相当「有」，业系苦相当「生、老死」。但《起信论》的本意不在配支，而在指出一件十二支未明说的事：<b>「境」与「心」的分裂，本身就是无明的产物。</b>这比「六入—触」的说明更深一层，因为它追问：为什么会有「境」这回事？</p>
+
+  <p class="ind">汉传的「真如缘起」（或称如来藏缘起）由此成立。它与唯识的「赖耶缘起」长期争论：无明是「真如之不觉」（真如自性受熏），还是「异熟识中的种子」？这个争论在唐初极为激烈，直接影响华严与法相二宗的分途。</p>
+
+  <h3 class="sec">六、天台：四种十二因缘，三种观法</h3>
+
+  <p class="ind">天台的处理最为繁复，也最系统。它先把十二因缘按四教分判（《法华玄义》）：<b>思议生灭十二因缘</b>（藏教）、<b>思议不生不灭十二因缘</b>（通教）、<b>不思议生灭十二因缘</b>（别教）、<b>不思议不生不灭十二因缘</b>（圆教）。同一件事，四教所见不同：藏教见支支实有而生灭；通教见缘生如幻而不生不灭；别教见次第而不可思议；圆教则于一念中见十二支即空即假即中。</p>
+
+  <p class="ind">再就观法分三种（《四教义》《摩诃止观》）：<b>三世十二因缘</b>（过去二因、现在五果、现在三因、未来二果）、<b>二世十二因缘</b>（出《大集经》，现在十支因、未来二支果）、<b>一念十二因缘</b>（随一念心起，即具十二支）。三者对治三病：「<b>三世破断常，二世破我，一念破性。</b>」</p>
+
+  <p class="ind">天台最独特的一手，是把十二因缘接入「一念三千」。既然一念之中十二支具足，则十二支不是「心里的比喻」，而是<b>实相的构造</b>：十法界、十如是、三世间的全部，都在这十二支的当念缘起中成立。所以天台说「<b>十二因缘即是一心</b>」——不是把缘起收归唯心，而是说缘起的每一支，都是「即空即假即中」。</p>
+
+  <h3 class="sec">七、华严：从「业感缘起」到「法界缘起」</h3>
+
+  <p class="ind">华严不满足于「十二支说明一期的苦」，它要说明<b>整个法界如何成立</b>。于是「缘起」被扩容为「法界缘起」：四法界（事、理、理事无碍、事事无碍）、十玄门、六相圆融。</p>
+
+  <p class="ind">在这一框架里，十二支不再是「一条时间的链」，而是「<b>事事无碍</b>的一个例证」：无明不在行之外，行不在识之外；一支即一切支，一切支即一支。所谓「一即一切，一切即一」，用在十二支上，就是：<b>看透一支，即看透十二支</b>。这解释了为什么历代祖师说「一处的透脱，全链的松脱」——不是修辞，是华严的理路。</p>
+
+  <p class="ind">《华严经》「<b>心如工画师，能画诸世间</b>」，常被引来与十二支并读：十二支所画的，正是这个世间；而画师与画，都不出—心。</p>
+
+  <h3 class="sec">八、禅宗：不昧因果</h3>
+
+  <p class="ind">禅门不讲十二支的次第，但有一个公案，把十二支的精髓说尽了。</p>
+
+  <blockquote>
+    <p>百丈怀海禅师上堂，有一老人随众听法。众散，老人不去。百丈问：「立者何人？」老人曰：「我于过去迦叶佛时，曾住此山。因学人问：『大修行人还落因果也无？』某甲对云：『不落因果。』遂五百生堕野狐身。今请和尚代一转语。」百丈曰：「汝但问。」老人遂问：「大修行人还落因果也无？」百丈曰：「<b>不昧因果。</b>」老人言下大悟。</p>
+    <cite>《五灯会元》卷三（大意）</cite>
+  </blockquote>
+
+  <p class="ind">「不落」与「不昧」，一字之差，天地悬隔。<b>「不落因果」是断见</b>——以为修行可以跳出因果之外，这等于否定缘起，故堕野狐；<b>「不昧因果」是不迷于因果</b>——在因果之中，而清清楚楚地知其然、知其所以然。</p>
+
+  <p class="ind">这与十二支的关系极深：十二支讲的就是「落」的方式，而修行讲的不是「跳出」，是「<b>在链上而不被链骗</b>」。禅门所以说「终日吃饭未曾嚼着一粒米」，说的正是这个位置——不是不吃，是不昧。</p>
+
+  <h3 class="sec">九、南传上座部：三时、二十行相、三轮</h3>
+
+  <p class="ind">觉音《清净道论》第十七品〈慧地品〉是南传缘起学的总汇，其精密程度超过任何汉传注疏。</p>
+
+  <p class="ind"><b>三时</b>：过去、现在、未来。<b>二十行相</b>：把十二支重新分配到三世，每世五支——过去五因（无明、行、爱、取、有）、现在五果（识、名色、六入、触、受）、现在五因（爱、取、有、行、无明）、未来五果（识、名色、六入、触、受）。这个安排看似重复，实则点出一件要事：<b>「爱、取、有」不只现在有，过去世造业时也有；「识、名色」不只现在有，未来世受生时也有。</b>十二支的名字只有十二个，实际作用却是三轮循环。</p>
+
+  <p class="ind"><b>三轮</b>：烦恼轮（无明、爱、取）、业轮（行、有）、异熟轮（识、名色、六入、触、受、生、老死）。与《俱舍论》的三道判摄同构，但南传更强调：<b>三轮之中，烦恼轮与业轮是「因」，异熟轮是「果」；因可断，果不可断。</b></p>
+
+  <p class="ind">南传还有一个汉传少讲的判分：缘起有<b>四种解释</b>——刹那、相续、长时、分位。近世论师（如菩提比丘 Bhikkhu Bodhi）特别强调：<b>缘起不是线性的因果链，而是「条件性的结构」</b>（conditionality），十二支只是把这个结构在时间轴上铺开的一种叙述方式。若执为线性，则必生「无明之前是什么」的伪问题。</p>
+
+  <h3 class="sec">十、藏传中观：分位与刹那并许</h3>
+
+  <p class="ind">宗喀巴《菩提道次第广论》在〈共中士道〉中，以极大篇幅清理十二缘起，先列诸家解释（分位、刹那、相续等），再定取舍。其基本立场是：<b>以分位缘起为安立三世两重的正依，以刹那缘起为通达「一座之上即可还灭」的依凭</b>，二者不违。</p>
+
+  <p class="ind">在见解上，格鲁派依应成中观：十二支<b>唯分别假立</b>，无丝毫自性；然而「此有故彼有」的作用丝毫不乱。所以《广论》讲缘起，最终归到「<b>缘起性空</b>」——不是「因为缘起，所以空」的单向推论，而是「缘起」与「空」互为定义：正因为空，才能缘起；正因为缘起，才证明空。</p>
+
+  <p class="ind">《稻秆经》在藏地被格外重视，因为其中有一句可为总纲：<b>「若见缘起，即见法；若见法，即见佛。」</b>藏地注家多以此句统摄全部缘起学——十二支不是知识，是「见法」的门。</p>
+
+  <div class="note">
+    <span class="nt">十 家 一 句 话</span>
+    有部：<b>三世实有，两重因果</b>　·　经部：<b>现在就实，相续假立</b>　·　唯识：<b>识为所依，种子熏习</b>　·　中观：<b>缘起即空，唯名安立</b><br>
+    起信：<b>不觉生三细，境界长六粗</b>　·　天台：<b>一念具足，即空即假即中</b>　·　华严：<b>一即一切，事事无碍</b>　·　禅：<b>不昧因果</b><br>
+    南传：<b>三时二十行相，三轮相续</b>　·　藏传：<b>分位刹那并许，缘起性空</b>
+  </div>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第七章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 七 章</div>
+    <h2>与其他教法的关系</h2>
+    <div class="en">THE CHAIN AND THE REST OF THE DHARMA</div>
+    <div class="rule"></div>
+  </div>
+
+  <h3 class="sec">一、与四谛：一张纸的两面</h3>
+
+  <p class="ind">四谛是佛法的总纲，十二因缘是它的展开。二者不是两套教法，而是同一套的详略：</p>
+
+  <table class="tight">
+    <tr><th style="width:16%">四谛</th><th style="width:34%">在十二支中的位置</th><th>说明</th></tr>
+    <tr><td><b>苦谛</b></td><td>识、名色、六入、触、受、生、老死</td><td>七支果报，即「苦」的具体内容与结构。</td></tr>
+    <tr><td><b>集谛</b></td><td>无明、行、爱、取、有</td><td>五支惑业，即「苦」的成因。核心是「爱」。</td></tr>
+    <tr><td><b>灭谛</b></td><td>十二支的还灭</td><td>「此灭故彼灭」，非另有涅槃可得。</td></tr>
+    <tr><td><b>道谛</b></td><td>正见等八正道</td><td>对治无明（正见）、对治爱取（正思惟、正念等）。</td></tr>
+  </table>
+
+  <p class="ind">有一句话最能说明二者的关系：「<b>十二因缘是四谛的展开，四谛是十二因缘的收摄。</b>」把十二支的七支苦收为一谛，把五支惑业收为一谛，就是四谛的前二谛；加上还灭与对治，就是后二谛。反过来，把「苦」铺开成七支，把「集」铺开成五支，就是十二因缘。</p>
+
+  <h3 class="sec">二、与无我：无作者而有业报</h3>
+
+  <p class="ind">十二支最深的一处，是它同时说成了两件看似矛盾的事：<b>业报丝毫不爽，而没有一个人在其中。</b></p>
+
+  <p class="ind">凡夫的默认设定是「有人才有业报」：我造业，我受报。若说「无我」，则业报无所依——这是断见。若说「有我」，则我又落在无常之外——这是常见。十二支的解法是：<b>业报依「相续」而立，不依「实体」而立。</b>如灯焰相续，前焰非后焰，而光不断；如流水相续，前波非后波，而流不止。十二支就是这条相续的十二个断面。</p>
+
+  <p class="ind">《那先比丘经》以「车」为喻：轴、辐、辕、轭具足，名之为车；离此诸分，车不可得。人亦如是：五蕴和合，假名为人；离五蕴，人不可得。十二支则是这个「假名」在时间上的展开——它不是「谁」的传记，是「相续」的解剖。</p>
+
+  <p class="ind">所以十二支所破的「我」，有三种：<b>即蕴我</b>（五蕴就是我）、<b>离蕴我</b>（五蕴之外有个我）、<b>不可说我</b>（既非即蕴亦非离蕴的暧昧实体）。三者在十二支中一一落空：既然每一支都是缘起的，则无一支是「我」；既然十二支全体是相续，则无一个「我」贯穿其间。</p>
+
+  <h3 class="sec">三、与蕴、处、界：三张解剖图</h3>
+
+  <table class="tight">
+    <tr><th style="width:16%">教法</th><th style="width:22%">分析角度</th><th>与十二支的对应</th></tr>
+    <tr><td><b>五蕴</b></td><td>构成（横的解剖）</td><td>名色支中的「名」＝受想行识四蕴，「色」＝色蕴。十二支是五蕴在时间中的流转。</td></tr>
+    <tr><td><b>十二处</b></td><td>认识（横的解剖）</td><td>六入支即六内处，加六外处即成十二处。触支＝根境识三和合。</td></tr>
+    <tr><td><b>十八界</b></td><td>构成＋认识（最细）</td><td>六入＋六境＋六识＝十八界。识支即六识身。</td></tr>
+  </table>
+
+  <p class="ind">三张图的关系：五蕴偏重「人是什么」，十二处偏重「人如何知」，十二因缘偏重「人如何流转」。前两者是静态的横切，后者是动态的纵切。<b>横切看结构，纵切看因果；两切都过，才不落两边。</b></p>
+
+  <h3 class="sec">四、与业报：不失坏，无受者</h3>
+
+  <p class="ind">业如何跨越死亡而保存在？这是十二支必须回答的技术问题，历代给出三个答案：</p>
+
+  <p class="ind"><b>有部的「无表色」</b>：业造作后，留下一种看不见的物质性残余（无表色），相续不失，直至感果。这个解法保住了「业不失坏」，但「色法」的性质难以解释心的连续性。</p>
+
+  <p class="ind"><b>经部的「种子」</b>：业如种子，熏在相续中，遇缘则发。不再需要物质载体。</p>
+
+  <p class="ind"><b>唯识的「阿赖耶识受熏持种」</b>：种子熏在第八识中，第八识持种、受熏、结生相续。这是最完整的解法，也是十二支「识」支被扩大的根本原因。</p>
+
+  <p class="ind">三种解法的共同点是：<b>业不需要「受者」也能相续。</b>如录音，声已过去，而录音带上的痕迹能令声再现——没有人「保存」它，条件如此。</p>
+
+  <h3 class="sec">五、与佛性：从「苦的链」到「法身」</h3>
+
+  <p class="ind">这是汉传佛教最独特的一步。十二因缘本来说的是「苦的生起」，但《大般涅槃经》一系把它与「佛性」「第一义空」贯通：<b>十二因缘不只是苦的链条，也是实相的另一个名字。</b>因为「缘起」是「法性常住」的，不因佛出世与否而改；既然如此，它就不只是「应断的苦因」，也是「本然的法界」。</p>
+
+  <p class="ind">这个转向，使十二因缘从「声闻的观法」升为「菩萨的行境」。天台讲「十二因缘即是一心」，华严讲「一即一切」，都是这一转向的展开。用一句最简的话说：<b>在声闻的眼里，十二支是要断的；在圆教的眼里，十二支是要观的。</b>断则出离，观则圆证。</p>
+
+  <h3 class="sec">六、缘起偈：一段被刻在塔上的话</h3>
+
+  <blockquote>
+    <p>诸法从缘起，如来说是因；彼法因缘尽，是大沙门说。</p>
+    <cite>缘起偈（梵 ye dharmā hetu-prabhavā…），汉译见《大智度论》《佛说造塔功德经》等</cite>
+  </blockquote>
+
+  <p class="ind">这四句在印度被称为「法身舍利偈」，刻于佛塔、佛像之中，装藏时必用。它的地位极高——<b>见偈如见佛</b>。理由不难懂：佛的肉身会坏，而这四句所说的法不坏。所以「法身」不是一具神秘的身体，是这四句所表的缘起。</p>
+
+  <p class="ind">偈中四句，正好是十二支的两半：「诸法从缘起」是总纲，「如来说是因」是顺观，「彼法因缘尽」是逆观，「是大沙门说」是印可。十二支的全副骨架，四句尽之。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第八章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 八 章</div>
+    <h2>如何观</h2>
+    <div class="en">HOW TO CONTEMPLATE</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">十二因缘若只作知识，读一遍即可；要作观法，则有具体的次第。以下四门，依经、依论、依止观、依日常，各给一条可走的路。</p>
+
+  <h3 class="sec">一、《大念处经》：法念处中的顺逆观</h3>
+
+  <p class="ind">巴利《大念处经》（Mahāsatipaṭṭhāna-sutta）在「法念处」中，专列「观十二缘起」一门：如实知「此有故彼有，此起故彼起」——缘无明行，乃至纯大苦聚集；又如实知「此无故彼无，此灭故彼灭」——无明灭则行灭，乃至纯大苦聚灭。</p>
+
+  <p class="ind">要点在「<b>如实知</b>」三字。它不是「思考一遍十二支」,而是<b>在当下看见某支正在发生</b>。经中不说「忆念十二支」，说「知」——知是现量的，忆是比量的。所以这门观法的门槛不在记诵，在<b>当下的觉察力</b>。</p>
+
+  <p class="ind">实操上，初学者不可能一次观十二支。经教的通途是<b>截取一段</b>：今日只观「受→爱」。苦受起时，看它是否立刻带出「不要」；乐受起时，看它是否立刻带出「还要」。看见那一下，就算观到了。</p>
+
+  <h3 class="sec">二、《清净道论》：三时与二十行相</h3>
+
+  <p class="ind">觉音的观法更为结构化，分两步：先以「<b>三时</b>」理清因果的骨架（过去五因→现在五果→现在五因→未来五果），再以「<b>二十行相</b>」逐支确认「此是因、此是果、此非我」。</p>
+
+  <p class="ind">其核心操作是<b>「推因」</b>：从当下的果，逆推它的因；从因，顺推它的果；在每一支上反复确认「唯有此缘，无有作者」。推到无明，再问「无明何以为因」，答「无明以不正作意为因」——仍是一缘，仍无作者。这样一路推到底，<b>「我」在每一处都找不到落脚点</b>，这就是「度疑」（kaṅkhā-vitaraṇa）。</p>
+
+  <p class="ind">南传特别强调：这一观法必须在<b>定力支撑</b>下进行，否则只是「想」。所以它的次第是先戒、后定、再观，不可躐等。</p>
+
+  <h3 class="sec">三、天台止观：三重破执</h3>
+
+  <p class="ind">天台把十二因缘观纳入「五门禅」之一（因缘观），并给出三重深浅不同的观法：</p>
+
+  <p class="ind"><b>第一重，三世破断常。</b>静坐中推：我此身从何来？由过去惑业。过去惑业若断灭，则今生不应有；今生既有，故知过去非断。然过去之惑业，非今日之我；今日之我，亦非明日之我。故知非常。如是于三世中，断常二见俱寂。</p>
+
+  <p class="ind"><b>第二重，二世破我。</b>进一步推：造业时，只是无明与行在动，觅「作者」了不可得；受报时，只是识、名色、触、受在现，觅「受者」了不可得。因中无果，果中无因，唯有业报次第酬答。如印印泥，印是印，文是文，无物从印入泥。如是观熟，我见自薄。</p>
+
+  <p class="ind"><b>第三重，一念破性。</b>不待推三世二世，直就现前一念：此念未起时在何处？正起时是何相貌？已灭时向何处去？——起处无起，灭处无灭。一念之中十二支宛然，而十二支各无实体。这就是「破性」，也是天台因缘观最终归向理观的地方。</p>
+
+  <div class="note">
+    <span class="nt">天 台 的 提 醒</span>
+    智者大师特别说一句：这三重不必等教理精熟才用，坐中一念起时即可三重俱转。又说：因缘观本是「事观」，用以对治愚痴；但事观熟了，自然与理观相应——「<b>如车行，理观是车，事定是油</b>」。没有这个「助」，门虽在眼前也推不开。
+  </div>
+
+  <h3 class="sec">四、日常三处切口</h3>
+
+  <p class="ind">以上三门都需要时间与定力。若在家人事繁忙，可取三处最实用的切口，日常可修：</p>
+
+  <p class="ind"><b>切口一：受。</b>最容易。一切情绪起来时，先分辨它是苦受、乐受、还是舍受。只做这一件事，不做第二件。三五秒即可。日久，你会发现在「受」与「反应」之间，出现了一道极细的空隙——那就是链子第一次松动的地方。</p>
+
+  <p class="ind"><b>切口二：取。</b>最有效。当你发现自己「非如此不可」时——非要说完这句话、非要他认错、非要这个结果——那一刻就是「取」。此时问一句：<b>我在拿什么当燃料？</b>看清那个「非要」，往往它就松了一半。</p>
+
+  <p class="ind"><b>切口三：触。</b>最细。见只是见，闻只是闻。不添加「这是好的」「这是针对我的」。这一门最难，因为它要求在「触」的当下就醒着，而触的速度快到几乎无法介入。但正因为它难，一旦得力，效用最大——链子在最早处被截断，后面十一支都无从生起。</p>
+
+  <table class="tight">
+    <tr><th style="width:14%">切口</th><th style="width:16%">难度</th><th style="width:16%">效力</th><th>适用</th></tr>
+    <tr><td>触</td><td>极难（需定力）</td><td>最大（断于最早）</td><td>有禅修基础者</td></tr>
+    <tr><td>受</td><td>易</td><td>中（断于分岔）</td><td>一切人，尤其是初学</td></tr>
+    <tr><td>取</td><td>中</td><td>大（断于未成）</td><td>烦恼炽盛、习气深重者</td></tr>
+  </table>
+
+  <p class="ind">最后一句提醒：<b>不要试图一次观完十二支。</b>那是知识的路，不是观的路。观的路只有一条：<b>在一支上，看清一次。</b>看清一次，胜过背熟十二遍。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第九章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 九 章</div>
+    <h2>七种常见误解</h2>
+    <div class="en">SEVEN MISREADINGS</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">十二因缘是被误解得最厉害的一门教法。以下七条，几乎每一条都流传极广。</p>
+
+  <h3 class="sec">误解一：这是一张「灵魂转世图」</h3>
+  <p class="ind"><b>正：</b>十二支中没有一个「识」是灵魂。识是「了别」的功能，刹那生灭，依缘而起。若识是灵魂，则「识缘名色、名色缘识」的互缘关系无法成立——灵魂何须依赖身体？恰因为识不是灵魂，它才必须依名色而住。这个误解的根源，是把「相续」误认为「实体」。</p>
+
+  <h3 class="sec">误解二：「无明」就是「无知」</h3>
+  <p class="ind"><b>正：</b>无明是「不如实知」，不是「知道得少」。一个博士可以无明深重，一个农夫可以当下明生。差别不在信息量，在是否如实——是否看见无常、苦、无我。把无明当知识问题，就会去「多读点书」；而它其实是<b>看的方式</b>的问题。</p>
+
+  <h3 class="sec">误解三：无明是「第一因」</h3>
+  <p class="ind"><b>正：</b>经说明言无明无始。若无明有始，则佛法与「第一因」的创世说无异——必有一个「无明之前」的状态，而那个状态如何变成无明，又要另找原因。所以「无始」不是搪塞，是逻辑上的必然：<b>凡是缘起的，必无第一环。</b></p>
+
+  <h3 class="sec">误解四：十二支是一条「直线时间轴」</h3>
+  <p class="ind"><b>正：</b>它至少有三个尺度（一期、两世、一念），而且「识↔名色」是互缘而非单向。「此有故彼有」说的是条件性，不是先后性。把十二支读成直线，会导出两个荒谬结论：一是「无明只属于过去」，二是「老死只属于未来」——而此刻你身上，十二支正在同时运转。</p>
+
+  <h3 class="sec">误解五：「还灭」就是毁灭、断灭、甚至求死</h3>
+  <p class="ind"><b>正：</b>「灭」是「不再以那样的条件成立」，不是「消灭」。如灯灭，不是灯被搬走，是油尽缘散。更须警惕：把「还灭」理解为「什么都不要」，正是四取中的「无有爱」（vibhava-taṇhā）——仍是爱，仍在链上。经中说的「爱尽」，是「渴」的止息，不是「有」的消灭。</p>
+
+  <h3 class="sec">误解六：业报是宿命，修行无用</h3>
+  <p class="ind"><b>正：</b>若业报是宿命，佛陀不必说法。十二支的关键正在于它<b>可断</b>——「此灭故彼灭」。而且「受」与「爱」之间有一道空隙，那是全链唯一「尚未决定」的位置。宿命论把「果」当成了「因」，而缘起学恰恰说：果已定，因未成。</p>
+
+  <h3 class="sec">误解七：这是小乘的观法，与大乘无关</h3>
+  <p class="ind"><b>正：</b>大乘不但没有舍弃十二支，反而把它推到极致：中观以「缘起性空」为全部教义的基石，唯识以「赖耶缘起」重构它，天台以「一念三千」收摄它，华严以「法界缘起」扩容它，禅宗以「不昧因果」点化它。《大般涅槃经》甚至以十二因缘与佛性、第一义空相贯通。说它「小乘」，是不知大乘的底子就在此处。</p>
+
+  <div class="note">
+    <span class="nt">一 句 总 结</span>
+    七种误解有一个共同的根：<b>把「缘起」读成了「东西」。</b>一旦十二支变成十二个「东西」，就必然要问「第一个是什么」「它去哪了」「谁在搬它」。而十二支从来不是东西，是<b>关系</b>；关系没有第一项，也没有搬运者。
+  </div>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 第十章 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">第 十 章</div>
+    <h2>现代的读法</h2>
+    <div class="en">MODERN READINGS</div>
+    <div class="rule"></div>
+  </div>
+
+  <p class="lead">这一章不给结论，只列几种当代的读法，并标出各自的边界。凡把十二支讲成「宇宙真理」「吸引力法则」的，都不在此列。</p>
+
+  <h3 class="sec">一、成瘾模型：最贴切的现代类比</h3>
+
+  <p class="ind">触 → 受 → 爱 → 取 → 有，这一段的动力学，与当代对「成瘾」的描述几乎逐字对应：刺激（触）→ 快感或不适（受）→ 渴求（爱）→ 执取并为之建立理由（取）→ 固化为习惯与身份（有）→ 下一轮（生、老死）。</p>
+
+  <p class="ind">尤其值得注意的是 upādāna 的双关——它既是「执取」，也是「<b>燃料</b>」。当代成瘾研究也发现：成瘾不是「快感太多」，而是「渴求被反复喂养」。柴不断，火不熄。这个类比的价值在于：它让「取」这一支从抽象名词，变成一个可以指认的动作——刷下一个视频的那一下，就是取。</p>
+
+  <p class="ind"><b>边界：</b>十二支的旨趣不是「戒断」，而是「如实见」。把它完全心理化，会丢掉「三世」「业报」这两个维度；而若只剩心理学，则「出离」变成「自我管理」，那不是佛法。</p>
+
+  <h3 class="sec">二、一行禅师：相即与「受是转折点」</h3>
+
+  <p class="ind">一行禅师（Thích Nhất Hạnh）讲十二因缘，有两个特别之处。其一，他强调「<b>相即</b>」（interbeing）：十二支不是十二个阶段，而是互相含摄——无明中有行，行中有识；看一支，即见十二支。这与华严的「一即一切」同调，但用现代语言说出。</p>
+
+  <p class="ind">其二，他明确指出：<b>链子的转折点在「受」</b>。因为受是果，爱是因；果已定，因未成。在受与爱之间，正念可以插入，链子可以在此转向。这个提示极其具体，也是本书第四章、第八章反复强调同一处的原因。</p>
+
+  <p class="ind">他还提醒：十二支常被讲成「从无明开始」的倒推，但在实际观照中，<b>人是从「受」进入的</b>——你无法从无明开始观，因为无明无形；你只能从苦乐开始观，因为那是最明显的。</p>
+
+  <h3 class="sec">三、菩提比丘：条件性，而非线性因果</h3>
+
+  <p class="ind">菩提比丘（Bhikkhu Bodhi）在整理巴利文献时反复指出：paṭicca-samuppāda 的核心是 <b>conditionality</b>（条件性），而非 causality（因果律）。十二支是一种「<b>结构性描述</b>」，不是「事件序列」。他据此反对两种读法：一是把十二支看作「两世之间的传送带」，二是把它看作「必须按顺序发生的十二个步骤」。</p>
+
+  <p class="ind">他并指出，南传注疏早有四种解释（刹那、相续、长时、分位），本就是为了防止单一化。这一点在汉传常被忽略，因为汉传主要承《俱舍论》的分位说。</p>
+
+  <h3 class="sec">四、哲学读法：缘起与「关系性存在」</h3>
+
+  <p class="ind">二十世纪以来，不少哲学家把缘起与过程哲学、关系性本体论并读：怀特海的过程哲学、马赫的关系论、乃至当代的「关系性物理学」。这些类比有启发，但须标出边界：<b>缘起不是「万物互相联系」这种泛泛之谈</b>，它的锋芒在于「无自性」——不只是「互相影响」，而是「各自无体」。少了这一层，缘起就被稀释成一句鸡汤。</p>
+
+  <h3 class="sec">五、一个提醒</h3>
+
+  <p class="ind">当代最流行的误读，是把缘起讲成「<b>心想事成</b>」：因为一切唯心所现，所以多想好事就得好报。这与十二支所说的，几乎相反。十二支讲的是：<b>只要无明在，想好事也是行，也行不出链外。</b>《中论》说「以有空义故，一切法得成」，说的是「无自性故可转变」，不是「想一想就成真」。</p>
+
+  <p class="ind">缘起给人唯一的、也是全部的自由，只有一句：<b>条件可以改。</b>而条件要真改，得在因上改，不在愿望上改。</p>
+
+  <p class="endmark">·　·　·</p>
+</div>
+
+<!-- ================= 附录 ================= -->
+<div class="chap">
+  <div class="chap-head">
+    <div class="cn">附 录</div>
+    <h2>对照表与文献</h2>
+    <div class="en">APPENDIX</div>
+    <div class="rule"></div>
+  </div>
+
+  <h3 class="sec">附录一　十二支梵、巴、藏、汉对照</h3>
+
+  <table class="tight" style="font-size:8.6pt">
+    <tr>
+      <th class="c" style="width:5%">序</th>
+      <th style="width:9%">汉译</th>
+      <th style="width:15%">梵语</th>
+      <th style="width:14%">巴利语</th>
+      <th style="width:14%">藏语</th>
+      <th>汉译异名 / 备注</th>
+    </tr>
+    <tr><td class="c">1</td><td>无明</td><td>avidyā</td><td>avijjā</td><td>ma rig pa</td><td>痴、无明支；「明」之反</td></tr>
+    <tr><td class="c">2</td><td>行</td><td>saṃskāra</td><td>saṅkhāra</td><td>'du byed</td><td>业、造作、行蕴之「行」；三行</td></tr>
+    <tr><td class="c">3</td><td>识</td><td>vijñāna</td><td>viññāṇa</td><td>rnam par shes pa</td><td>识身、六识身；唯识作本识</td></tr>
+    <tr><td class="c">4</td><td>名色</td><td>nāmarūpa</td><td>nāmarūpa</td><td>ming dang gzugs</td><td>名色支；名＝四无色阴</td></tr>
+    <tr><td class="c">5</td><td>六入</td><td>ṣaḍāyatana</td><td>saḷāyatana</td><td>skye mched drug</td><td>六入处、六处、六内处</td></tr>
+    <tr><td class="c">6</td><td>触</td><td>sparśa</td><td>phassa</td><td>reg pa</td><td>六触身；三事和合</td></tr>
+    <tr><td class="c">7</td><td>受</td><td>vedanā</td><td>vedanā</td><td>tshor ba</td><td>三受；受蕴</td></tr>
+    <tr><td class="c">8</td><td>爱</td><td>tṛṣṇā</td><td>taṇhā</td><td>sred pa</td><td>三爱、六爱身；「渴」</td></tr>
+    <tr><td class="c">9</td><td>取</td><td>upādāna</td><td>upādāna</td><td>len pa</td><td>四取；亦作「燃料」</td></tr>
+    <tr><td class="c">10</td><td>有</td><td>bhava</td><td>bhava</td><td>srid pa</td><td>三有；业有、生有</td></tr>
+    <tr><td class="c">11</td><td>生</td><td>jāti</td><td>jāti</td><td>skye ba</td><td>受生；得蕴界入、得命根</td></tr>
+    <tr><td class="c">12</td><td>老死</td><td>jarā-maraṇa</td><td>jarā-maraṇa</td><td>rga shi</td><td>老死支；经中并附忧悲恼苦</td></tr>
+  </table>
+  <div class="tcap">表 3　藏译依通行转写，取其与梵巴对照之便；异名仅列常见者。</div>
+
+  <h3 class="sec">附录二　延伸阅读</h3>
+
+  <table class="tight" style="font-size:8.8pt">
+    <tr><th style="width:34%">书目</th><th style="width:20%">作者 / 译者</th><th>适读</th></tr>
+    <tr><td>《杂阿含经》卷十二</td><td>求那跋陀罗译</td><td>源头，必读。298 经可先看。</td></tr>
+    <tr><td>《阿毗达磨俱舍论》卷九</td><td>世亲造，玄奘译</td><td>三世两重与惑业苦三道的最清晰表述。</td></tr>
+    <tr><td>《清净道论》第十七品</td><td>觉音造，叶均译</td><td>南传最详尽的缘起注疏，三时二十行相。</td></tr>
+    <tr><td>《成唯识论》卷八</td><td>护法等造，玄奘译</td><td>识支通本识、能引所引的判摄。</td></tr>
+    <tr><td>《中论》〈观因缘品〉〈观四谛品〉</td><td>龙树造，鸠摩罗什译</td><td>缘起性空的正理。</td></tr>
+    <tr><td>《摩诃止观》卷七上</td><td>智顗说，灌顶记</td><td>三世破断常、二世破我、一念破性。</td></tr>
+    <tr><td>《菩提道次第广论》〈共中士道〉</td><td>宗喀巴造，法尊译</td><td>藏传对诸家解释的清理与取舍。</td></tr>
+    <tr><td>In the Buddha's Words（中译《佛陀的话》）</td><td>Bhikkhu Bodhi</td><td>巴利文献的现代整理，导论极佳。</td></tr>
+    <tr><td>The Heart of the Buddha's Teaching</td><td>Thích Nhất Hạnh</td><td>相即与「受是转折点」的现代讲法。</td></tr>
+  </table>
+
+  <h3 class="sec">附录三　术语简表</h3>
+
+  <table class="tight" style="font-size:8.8pt">
+    <tr><th style="width:22%">术语</th><th style="width:24%">原语</th><th>释义</th></tr>
+    <tr><td>缘起</td><td>pratītyasamutpāda</td><td>依待诸缘而共同生起。指法则本身。</td></tr>
+    <tr><td>缘生</td><td>pratītyasamutpanna</td><td>依缘已生之法，即现象、果。</td></tr>
+    <tr><td>无始</td><td>anādi</td><td>无第一开端。非「不知道从何时起」，而是「不可有第一因」。</td></tr>
+    <tr><td>分位缘起</td><td>avayava-paṭiccasamuppāda</td><td>以一期生命的分段说十二支。</td></tr>
+    <tr><td>刹那缘起</td><td>khaṇika-paṭiccasamuppāda</td><td>以一念之中十二支俱起说缘起。</td></tr>
+    <tr><td>结生识</td><td>paṭisandhi-viññāṇa</td><td>一期寿终、次期初起那一刹那的识。</td></tr>
+    <tr><td>有支</td><td>bhavaṅga / aṅga</td><td>「支」为分位、环节。十二有支即十二环节。</td></tr>
+    <tr><td>四取</td><td>catvāry upādānāni</td><td>欲取、见取、戒禁取、我语取。</td></tr>
+    <tr><td>三道</td><td>—</td><td>惑、业、苦。十二支的三重归类。</td></tr>
+    <tr><td>二箭</td><td>—</td><td>身受（第一箭）与心受（第二箭）。凡夫中二箭，圣者中一箭。</td></tr>
+  </table>
+
+  <div class="hr"></div>
+
+  <p class="ind" style="text-align:center; text-indent:0; font-family:'STKaiti','KaiTi',serif; font-size:11.5pt; color:#4b443b; line-height:2.2;">
+    此有故彼有，此起故彼起；<br>
+    此无故彼无，此灭故彼灭。
+  </p>
+  <p style="text-align:center; text-indent:0; font-size:9pt; color:#7d7466; font-family:'Noto Sans SC',sans-serif; letter-spacing:.16em;">— 全 篇 终 —</p>
+
+</div>
+
+</div>
+</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+<footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
+</body>
+</html>

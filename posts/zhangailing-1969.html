@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>张爱玲 1969 哈佛演讲 · 完整版 · 一丁的文字簿</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="../index.html">一丁的文字簿<span class="dot">.</span></a><nav><a href="../index.html" class="on">文 章</a><a href="../books.html">书 架</a><a href="../about.html">关 于</a></nav></div></header>
+<style>
+  :root{
+    --paper:#faf8f5; --ink:#221f1c; --ink-soft:#4a453e; --ink-faint:#7c766d;
+    --rule:#ddd6cb; --accent:#8c2f28; --en-bg:#f4f1ea;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,"Times New Roman",Georgia,serif;
+    line-height:1.85;font-size:16.5px;
+  }
+  .wrap{max-width:840px;margin:0 auto;padding:56px 40px 80px;}
+
+  header{border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:30px;}
+  .kicker{font-size:12.5px;letter-spacing:.32em;color:var(--accent);margin-bottom:14px;}
+  h1{font-size:36px;line-height:1.28;margin:0 0 10px;font-weight:700;}
+  .sub-en{font-family:Georgia,serif;font-style:italic;font-size:17px;color:var(--ink-soft);margin:0 0 6px;}
+  .sub-cn{font-size:15px;color:var(--ink-soft);margin:0;}
+
+  h2{font-size:22px;margin:50px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--ink);letter-spacing:.02em;}
+  h2 .num{color:var(--accent);margin-right:10px;font-family:Georgia,serif;}
+  .lead{font-size:15px;color:var(--ink-soft);margin:14px 0 24px;}
+  p{margin:0 0 15px;text-align:justify;}
+
+  .box{border:1px solid var(--rule);background:#fff;padding:18px 22px;margin:24px 0;font-size:14.5px;}
+  .box.crit{border-left:4px solid var(--accent);background:#fbf3f2;}
+  .box.warn{border-left:4px solid #b8860b;background:#fdfaf1;}
+  .box.path{border-left:4px solid #3f6b52;background:#f3f8f5;}
+  .box h4{margin:0 0 10px;font-size:14px;letter-spacing:.1em;color:var(--accent);}
+  .box.warn h4{color:#8a6410;}
+  .box.path h4{color:#3f6b52;}
+  .box p{margin:0 0 10px;}
+  .box p:last-child{margin-bottom:0;}
+  .box ol,.box ul{margin:0;padding-left:20px;}
+  .box li{margin-bottom:8px;}
+  .box li:last-child{margin-bottom:0;}
+  .box code{font-family:Georgia,serif;font-size:13px;background:var(--en-bg);padding:1px 5px;}
+
+  .card{border:1px solid var(--rule);background:#fff;padding:20px 24px;margin:28px 0;}
+  .card h3{margin:0 0 14px;font-size:13px;letter-spacing:.22em;color:var(--accent);border-bottom:1px solid var(--rule);padding-bottom:9px;}
+  dl.facts{margin:0;display:grid;grid-template-columns:118px 1fr;row-gap:9px;column-gap:14px;font-size:14.5px;}
+  dl.facts dt{color:var(--ink-faint);}
+  dl.facts dd{margin:0;}
+  dl.facts dd a{color:var(--accent);word-break:break-all;}
+
+  /* 对照条目 */
+  .seg{border-left:3px solid var(--accent);background:#fff;padding:18px 22px 14px;margin:0 0 22px;}
+  .seg-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap;}
+  .tc{font-family:Georgia,serif;font-size:12px;color:#fff;background:var(--accent);padding:2px 9px;border-radius:2px;white-space:nowrap;}
+  .seg-title{font-size:15px;font-weight:700;}
+  .en{font-family:Georgia,"Times New Roman",serif;background:var(--en-bg);border:1px solid var(--rule);
+      padding:14px 18px;margin:0 0 12px;font-size:15.5px;line-height:1.78;color:#1c1a17;}
+  .en::before{content:"英文原文";display:block;font-family:"Noto Serif SC",serif;font-size:11.5px;letter-spacing:.2em;color:var(--ink-faint);margin-bottom:7px;}
+  .cn{margin:0;font-size:16px;}
+  .cn::before{content:"中译";display:block;font-size:11.5px;letter-spacing:.2em;color:var(--accent);margin-bottom:7px;font-weight:700;}
+  .note{font-size:13.5px;color:var(--ink-faint);border-top:1px dotted var(--rule);margin-top:12px;padding-top:9px;line-height:1.7;}
+  .note b{color:var(--ink-soft);}
+
+  /* 全文详述 */
+  .chapter{margin:34px 0 8px;padding:9px 14px;background:var(--ink);color:#fff;font-size:14.5px;letter-spacing:.08em;}
+  .chapter span{font-family:Georgia,serif;color:#e8c9c5;margin-right:10px;font-size:13px;}
+  .blk{display:grid;grid-template-columns:52px 1fr;gap:0 16px;padding:14px 0;border-bottom:1px dotted var(--rule);}
+  .blk:last-of-type{border-bottom:none;}
+  .blk .no{font-family:Georgia,serif;font-size:13px;color:var(--accent);padding-top:3px;}
+  .blk .bd{font-size:15.5px;}
+  .blk .bd b{display:block;font-size:15.5px;margin-bottom:4px;color:var(--ink);}
+  .blk .bd span{font-size:15px;color:var(--ink-soft);}
+  .quote{font-family:Georgia,serif;font-style:italic;color:var(--accent);}
+
+  .qa{border-top:1px dotted var(--rule);padding-top:14px;margin-top:6px;font-size:14.5px;}
+  .qa .q{font-weight:700;margin:0 0 5px;}
+  .qa .a{margin:0 0 14px;color:var(--ink-soft);}
+  .qa .a:last-child{margin-bottom:0;}
+
+  footer{margin-top:56px;padding-top:20px;border-top:2px solid var(--ink);font-size:13px;color:var(--ink-faint);line-height:1.8;}
+  footer b{color:var(--ink-soft);}
+  footer a{color:var(--accent);word-break:break-all;}
+  .sig{margin-top:18px;font-family:Georgia,serif;font-style:italic;font-size:13px;color:var(--ink-faint);}
+
+  @page{size:A4;margin:18mm 16mm;}
+  @media print{
+    body{background:#fff;font-size:11pt;}
+    .wrap{max-width:none;padding:0;}
+    .blk,.seg,.card,.box{break-inside:avoid;page-break-inside:avoid;}
+    h2,.chapter{break-after:avoid;page-break-after:avoid;}
+    a{color:var(--ink);text-decoration:none;}
+  }
+</style><main class="article"><div class="head"><div class="meta">2026-10-25 · 人物传记</div><h1>张爱玲 1969 哈佛演讲 · 完整版</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+<div class="wrap">
+
+<header>
+  <div class="kicker">COMPLETE EDITION · 1969</div>
+  <h1>张爱玲 1969 哈佛演讲 · 完整版</h1>
+  <p class="sub-en">Chinese Translation: A Vehicle of Cultural Influence</p>
+  <p class="sub-cn">中文翻译：文化影响的载体 · 1969 年 4 月 1 日 · 哈佛大学拉德克利夫研究院</p>
+</header>
+
+<div class="box crit">
+  <h4>关于「完整」的说明 · 请先读这一段</h4>
+  <p>本册已尽最大可能呈现这场演讲的<b>全部内容</b>，但有两处边界必须说清楚：</p>
+  <ol>
+    <li><b>英文逐字全文不能整篇复制。</b>讲稿由 Christopher Lee 整理编辑，2015 年首刊于 <i>PMLA</i> 130.2，页 488–499，版权 © 2015 Estate of Eileen Chang 及 MLA，仍在保护期内。本册只收录可核实时间码的<b>录音逐字片段</b>（第二章），不作全文转载。</li>
+    <li><b>中文译文也不能整篇复制。</b>坊间流传的中译由郑远涛先生翻译，收于《张爱玲往来书信集》上册《纸短情长》第 190–199 页（2020 年出版），同样在版权保护期内，网络上的转载多为未授权版本。</li>
+  </ol>
+  <p>因此，第三章的中文全篇是<b>本册据讲稿内容独立重写的逐段详述</b>，覆盖自开场至结语的每一个论点，无删节、无跳段，但表述属本书自己的语言，不是任何既有译本的文本。若你需要逐字引文，请循第四章的四条路径获取授权文本——其中最省事的是买一本《纸短情长》（中译全文十页）。</p>
+</div>
+
+<div class="card">
+  <h3>档 案 信 息</h3>
+  <dl class="facts">
+    <dt>演讲日期</dt><dd>1969 年 4 月 1 日</dd>
+    <dt>地点</dt><dd>哈佛大学拉德克利夫研究院（Radcliffe Institute）</dd>
+    <dt>题目</dt><dd>Chinese Translation: A Vehicle of Cultural Influence</dd>
+    <dt>讲稿性质</dt><dd>1966–1969 年间多次演讲的同一份无题打字稿；1969-03-05 曾在纽约州立大学奥尔巴尼分校讲过，4 月 1 日在拉德克利夫讲的是<b>修订版</b></dd>
+    <dt>时长</dt><dd>约 72–73 分钟（主持人开场 · 宣读讲稿约 37 分钟 · 现场问答）</dd>
+    <dt>收藏机构</dt><dd>哈佛拉德克利夫研究院 施莱辛格图书馆；打字稿原件藏南加州大学（USC）</dd>
+    <dt>著录姓氏</dt><dd>Reyher（其夫赖雅之姓）；馆藏号 RA.T-106_nd_Reyher</dd>
+    <dt>录音直链</dt><dd><a href="https://mps.lib.harvard.edu/sds/audio/503996508">mps.lib.harvard.edu/sds/audio/503996508</a></dd>
+    <dt>英文定本</dt><dd><i>PMLA</i> 130.2 (2015), 488–499 · DOI 10.1632/pmla.2015.130.2.488</dd>
+    <dt>中文定本</dt><dd>郑远涛译，《纸短情长》（2020）上册，页 190–199</dd>
+  </dl>
+</div>
+
+<h2><span class="num">壹</span>可核实的英文原文 · 六段</h2>
+<p class="lead">
+  以下为录音转录稿（Reyher.ts）中的逐字原文，经虚词 p-articles 依官方音档整理，标注时间码，可对照录音回听。
+  中译由本册据英文原文译出。需要说明的是：哈佛馆藏只有英文（书面讲稿手稿＋问答即兴口语），不存在张爱玲亲笔的中文稿。
+</p>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">06:36–07:12</span><span class="seg-title">林纾：铜镜中的倒影</span></div>
+  <div class="en">It was translated by Lin Shu, a classical stylist who did not know English, collaborated with a Mr. Wei, who read it out to him in Chinese. They were a prolific team, with lots of imitators. Dickens, Walter Scott, <i>The Arabian Nights</i>, <i>The Vicar of Wakefield</i>, Hawthorne, <i>The Scarlet Letter</i>, and Sherlock Holmes became household words. All in classical Chinese, like a reflection in a bronze mirror.</div>
+  <p class="cn">这部作品由林纾翻译。他是位古文大家，却不懂英文；他与一位魏先生合作，由魏先生把原文用中文念给他听。二人搭档多产，仿效者甚众。狄更斯、司各特、《天方夜谭》、《威克菲尔德的牧师》、霍桑、《红字》，乃至福尔摩斯，都成了家喻户晓的名字。全都以文言译出，宛如铜镜里的一重倒影。</p>
+  <p class="note"><b>注：</b>「铜镜中的倒影」是她对林译最著名的一句评语——看得见轮廓，却失了真色。林纾一生译西洋小说百余种，全凭他人口述，自己不通外文。</p>
+</div>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">07:14–07:41</span><span class="seg-title">阿瑟·韦利：狄更斯变得更好了</span></div>
+  <div class="en">No less an authority than Arthur Waley praised Lin Shu highly as a translator, especially of Dickens, in his Notes on Translation, <i>Atlantic Monthly</i>, November 1958. &ldquo;Dickens inevitably becomes a rather different and to my mind a better writer. All the over-elaboration, the overstatement and uncurbed garrulity disappear,&rdquo; said Waley.</div>
+  <p class="cn">连阿瑟·韦利这样的权威，都对林纾的翻译推崇备至，尤其是他译的狄更斯。韦利在 1958 年 11 月《大西洋月刊》的〈翻译札记〉中写道：「狄更斯不可避免地变成了另一个作家，而在我看来，还是一位更好的作家。那种过度铺陈、言过其实、收不住的絮叨，全都消失了。」</p>
+  <p class="note"><b>注：</b>韦利是二十世纪最重要的汉学家兼日本文学英译者（《源氏物语》译者）。一句「更好的作家」，道出翻译最吊诡处：不忠实的译本，有时竟在艺术上胜出。</p>
+</div>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">07:44–08:13</span><span class="seg-title">「改良」的大卫·科波菲尔</span></div>
+  <div class="en">The improved <i>David Copperfield</i> was the best known of the Lin-translated fiction, as they were called, regardless of the author. Its popularity, against the traumatic national experience, was a reaching out as well as escape. Commercially, at least, this was the golden age of Chinese translation, although, strictly speaking, it was not translation.</div>
+  <p class="cn">经过「改良」的《大卫·科波菲尔》，是所谓「林译小说」中最著名的一部——无论原作者是谁，人们都这样称呼它们。在国族饱受创伤的背景下，这类作品的流行既是一种向外探求，也是一种逃避。至少从商业角度看，那是中国翻译的黄金时代，尽管严格说来，那并不算翻译。</p>
+  <p class="note"><b>注：</b>「向外探求，也是逃避」——她从不把翻译当作纯粹的语言行为，她看见的是一代人在乱世里借他人故事喘息。</p>
+</div>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">12:37–12:47</span><span class="seg-title">旧衣裳之喻</span></div>
+  <div class="en">We need a literature that&rsquo;s more relevant to our life. The old things are there, as good as ever, but like old clothes, no longer fit.</div>
+  <p class="cn">我们需要一种与我们的生活更切近的文学。旧的东西还在，还和从前一样好；只是像旧衣服，已经不合身了。</p>
+  <p class="note"><b>注：</b>整场演讲流传最广的一句。她并非主张抛弃旧文学——衣服没有坏，只是身子变了。同一逻辑也适用于翻译：不是原作不好，而是语境已经不同。</p>
+</div>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">15:59–16:32</span><span class="seg-title">中国戏曲与西方戏剧</span></div>
+  <div class="en">But it&rsquo;s not necessarily bad taste to admire surprise and an electrifying curtain, even if it&rsquo;s dated. The curtain was a theatrical prop unknown in China, its dramatic possibilities unexplored. Chinese opera is a composite art: drama, music, dancing and acrobatics combined. There is no starkly focused dramatic climax. You have to have a thing before you can go beyond it.</div>
+  <p class="cn">不过，即便那一套已经过时，欣赏惊奇的效果和令人震撼的落幕，也未必就是趣味低下。幕布在中国戏曲里原是一件陌生的舞台装置，其戏剧上的可能性尚未得到探索。中国戏曲是一门综合艺术：戏剧、音乐、舞蹈与杂技熔于一炉，没有那种鲜明而集中的戏剧高潮。你总得先拥有一样东西，然后才谈得上超越它。</p>
+  <p class="note"><b>注：</b>此处为宋春舫辩护。宋见易卜生、萧伯纳的问题剧在中国舞台失利，转而推重法国「佳构剧」，被毛姆讥为过时。她却说：中国人得先把「幕布」这一件东西拿到手里，才可能走出自己的路。</p>
+</div>
+
+<div class="seg">
+  <div class="seg-head"><span class="tc">23:43–24:10</span><span class="seg-title">马克思可以，弗洛伊德不行</span></div>
+  <div class="en">Marx was all right, but not Freud. Positive values, not ambiguity or cynicism. Squalor and negativeness savored of &ldquo;foreign countries have bedbugs too.&rdquo; That ruled out much of modern Western literature, leaving mainly the great Russians, the only nineteenth-century writers whose stature has grown, if anything, in our time.</div>
+  <p class="cn">马克思无妨，弗洛伊德却不行。要正面的价值，不要暧昧与犬儒。写污秽困顿、写消极面，听上去就像是在说「外国也有臭虫」。这就把现代西方文学的很大一部分排除在外，留下来的主要是俄国的那些大家——十九世纪作家中，唯独他们的声望到了我们这个时代不降反升。</p>
+  <p class="note"><b>注：</b>「外国也有臭虫」是当时讥讽之语，指拿外国的问题替中国的弊病开脱。选什么、不选什么，从来不由文学趣味单独决定。这也是整篇演讲最锋利的一层：翻译是一种筛选机制，背后是权力。</p>
+</div>
+
+<h2><span class="num">贰</span>全文逐段详述（中文）</h2>
+<p class="lead">
+  依讲稿顺序，自开场至结语，共四十二个论点，无删节。此为本册据讲稿内容独立重写，
+  属内容层面的完整还原，非任何既有译本的文本。段落编号可对照录音回听。
+</p>
+
+<div class="chapter"><span>PART I</span>一、起兴：一本书送出去，并不等于文化影响</div>
+
+<div class="blk"><div class="no">01</div><div class="bd"><b>毛庆臻的奇策</b><span>十九世纪初一份中文期刊上，学者毛庆臻抨击《红楼梦》暗中诲淫，表彰一位潘君出资搜购焚毁，并吁请永远禁绝。此书后来遭禁多年，效果不彰。于是他问：「然散播何能止息？」——不如把这些淫书聚起来移送海外，「以答其鸦烟流毒之意」。你会发现，他以为书一运到海外就能祸延番邦，仿佛世界上并没有翻译这回事。</span></div></div>
+<div class="blk"><div class="no">02</div><div class="bd"><b>中国已经孤立太久</b><span>满清皇帝淡化自己的异族出身，也确已汉化；有些官方文书仍是满汉双语，但到那时无非是个形式。从梵语翻译佛典，造就了唯一一类意义重大的中文译著，事隔一千年，早已被汉语完全吸纳——那一次翻译完成得如此彻底，以至于人们已不觉得它们是翻译。</span></div></div>
+<div class="blk"><div class="no">03</div><div class="bd"><b>从坚船利炮到推翻帝制</b><span>十九世纪中叶鸦片战争之后，洋人进犯与开发谋利的压力越来越大，国内亟需改良，起先限于军械，所谓「坚船利炮」；但朝政腐败，连这一点都没有希望。改革者进而要求君主立宪，后来干脆要推翻帝制。</span></div></div>
+
+<div class="chapter"><span>PART II</span>二、严复与林纾：文言包装的西方</div>
+
+<div class="blk"><div class="no">04</div><div class="bd"><b>严复：达尔文听上去像孔子</b><span>本世纪初年，严复翻译了亚当·斯密、约翰·斯图亚特·密尔、赫伯特·斯宾塞、托马斯·赫胥黎，行文一律用古雅的文言，读者众多。达尔文的自然选择学说变成「物竞天择」，听着相当像孔子的话。「西哲有言」是时人为文的常用语，所征引的句子大概比美国人写的「孔子说」更有凭据。</span></div></div>
+<div class="blk"><div class="no">05</div><div class="bd"><b>「最伟大的西方作家」哈葛德</b><span>大约在第一次世界大战快结束的时候，有个中国批评家抱怨：根据迻译作品之数量，莱德·哈葛德一定是最伟大的西方作家。她自己遇见 Rider Haggard 这名字时，也没醒悟他就是哈葛德。她没看过由其幻想小说改编的电影《她》，却用中文读过他一部较次要的作品，题为《烟水愁城录》。</span></div></div>
+<div class="blk"><div class="no">06</div><div class="bd"><b>《烟水愁城录》讲了什么</b><span>三个英国人与一个祖鲁族战士穿越地球中心，从另一边出来，进入一个颇像墨西哥或秘鲁的国家，统治者是两位年轻貌美的女王——姊妹俩，好姊妹金头发，坏姊妹黑头发。两人双双爱上金发的亨利，不惜发动内战争夺他。坏姊妹战败，像埃及艳后一样自杀而终。</span></div></div>
+<div class="blk"><div class="no">07</div><div class="bd"><b>林纾：铜镜中的倒影</b><span>（对应 06:36–07:12 逐字原文）译者是林纾，他文言出众但是不懂英文，与一个魏君合作，由魏用中文将原著口述出来。他们这团队硕果累累，效仿者很多。狄更斯、沃尔特·司各特爵士、《天方夜谭》、《威克菲德的牧师》、霍桑的《红字》与夏洛克·福尔摩斯——「福尔摩斯」一名风行全国，家喻户晓——全是文言，仿佛一面铜镜中的倒影。</span></div></div>
+<div class="blk"><div class="no">08</div><div class="bd"><b>韦利：狄更斯更胜一筹</b><span>（对应 07:14–07:41 逐字原文）林纾的译笔，尤其是他翻译的狄更斯，不乏译坛泰斗赞美。亚瑟·威利在 1958 年 11 月号《大西洋月刊》的〈翻译笔记〉中写道：「狄更斯难免成了一个不大一样的作家，在我看来更胜一筹，过于繁复、夸大其辞与喋喋不休的毛病均不复再见。」</span></div></div>
+<div class="blk"><div class="no">09</div><div class="bd"><b>改良的《大卫·科波菲尔》</b><span>（对应 07:44–08:13 逐字原文）我看过「改良」的《大卫·科波菲尔》。在不论作者、笼统称为「林译小说」的种种书里，这一部也许最有名。当时的读者饱受国难之痛，这些小说风行一时不仅是逃避，更是向外的探寻。至少在销路上，当时是中文翻译的黄金时代，尽管严格说来它并非翻译。</span></div></div>
+<div class="blk"><div class="no">10</div><div class="bd"><b>侦探「拂袖而去」</b><span>有位批评家从一个侦探故事里摘出一段：侦探生气了，「拂袖而去」——这个文言词语指中国古装的广袖，含怒离去时大袖一甩是很自然的姿态。这批评家纳罕：也不知侦探穿的可是牛津学生的学袍。</span></div></div>
+<div class="blk"><div class="no">11</div><div class="bd"><b>林译十年，适逢白话出世</b><span>林译小说的十年，适逢白话文学出世，它可以用头号杂志《新青年》来分期：从一九一五直到二〇年。一九二一年后《新青年》转向马克思主义，逐渐门庭稀落。最初那五年激起了公众巨大的反响，原先那种将外语译成一种死语言、多少属于二重翻译的笨拙实践，自此绝迹。</span></div></div>
+
+<div class="chapter"><span>PART III</span>三、五四：个人主义、家族制度与旧衣裳</div>
+
+<div class="blk"><div class="no">12</div><div class="bd"><b>输入最上乘的西洋著作</b><span>人们后来将白话文学运动与一九一九年的五四爱国运动联系起来。帝制覆亡后，整个军阀时代中国长年处于危急状态，这时期开始大量输入最上乘的西洋著作。</span></div></div>
+<div class="blk"><div class="no">13</div><div class="bd"><b>胡适的个人主义</b><span>自一九一五年起，《新青年》译介了托尔斯泰、马克思、伯特兰·罗素与哲学家约翰·杜威，出版过一期易卜生专号，因为五四的领袖人物胡适博士相信，一种健康的个人主义，能够矫正在宋明理学支配下过度发展、以至于夺去许多基本人权的家庭制度。</span></div></div>
+<div class="blk"><div class="no">14</div><div class="bd"><b>自由恋爱与离婚</b><span>不难理解在年轻人心中，头等大事是自由恋爱结婚的权利；若已被迫盲婚而夫妻不睦，则在意可否离婚。乐观地看，个人责任会随着个人权利来临。一旦自我扎实了，男子就会重视人格的整全，多于供养一大家人的责任——<b>文化移植的关键尽在于此</b>，对于中国是这样，对于当今新兴的民族国家也是一样。重点是构建民族意识。</span></div></div>
+<div class="blk"><div class="no">15</div><div class="bd"><b>教科书里的白话译作</b><span>最早用白话翻译的短篇小说在我们的教科书中反复出现，人人都学了五六遍：阿尔封斯·都德的《最后一课》；还有一篇也关于普鲁士和法国的战争，作者我想是莫泊桑，讲一个陆军老上尉在窗前敬礼，到头来发觉那是敌军进入巴黎。普法战争在我们童年里是个庞然大物，一场大战。居后的热门篇目为安徒生的《卖火柴的小女孩》与莫泊桑的《项链》。西洋文学的功用在于扶持稚嫩的新文学，帮助它成长。</span></div></div>
+<div class="blk"><div class="no">16</div><div class="bd"><b>为什么一个文学遗产值得自豪的国家，要抛弃过去从头再来？</b><span>因为盛衰各有其时，犹如某一时期的艺术越过高峰后。中国有过好几个高峰，一般而言发生在不同的领域里。到本世纪，像胡适博士说的，时下的小说题材无非官员与妓女，不然就是不官而官、非妓而妓的人。写歌妓与恩客的小说盛行，题材也扩展到上流欢场及幕后的权贵秘辛。</span></div></div>
+<div class="blk"><div class="no">17</div><div class="bd"><b>旧衣裳</b><span>（对应 12:37–12:47 逐字原文）我们需要一种更贴近自己人生的文学。老东西还在，优美如昔，但是已经仿佛旧衣一般不再称身了。</span></div></div>
+<div class="blk"><div class="no">18</div><div class="bd"><b>「干吗自拆门墙？」</b><span>一直有人说：为什么不能像日本那样在上面添加？其实在中国西化之初，口号正是「中学为体，西学为用」——底子是中国的，但采用西洋的技术。<b>它没有成功。</b>中国本身几乎自成一个大陆，人口众多，历史的重量又大，无比的惯性养成了一种自满与优越感，以至于只可能吸收一点皮毛。</span></div></div>
+
+<div class="chapter"><span>PART IV</span>四、毛姆在中国：辜鸿铭与宋春舫</div>
+
+<div class="blk"><div class="no">19</div><div class="bd"><b>《中国屏风》里的两篇速写</b><span>萨默塞特·毛姆一九二〇年到访中国，一九二二年出版《中国屏风》（<i>On a Chinese Screen</i>），集内有两篇速写记录他与未指名道姓的中国学者的谈话，今日回顾，这些文字不止于显现了时代的脾性。「哲学家」大家知道是辜鸿铭博士——毛姆此行遇见的白人和中国人当中，唯独他一人令毛姆刮目相看。「戏剧学者」现在被认出是北京大学的宋春舫教授。</span></div></div>
+<div class="blk"><div class="no">20</div><div class="bd"><b>宋春舫与司克里布</b><span>宋通晓多国外语，曾在日内瓦、巴黎、柏林、维也纳学习，写过一部法文书谈论中国戏剧。毛姆写道：「留学经历使他对司克里布有可惊的热忱，甚至于倡议将其作品当作典范来复兴中国戏剧。」宋教授抛开採象征手法的中国戏曲，想要「佳构剧」、情节逆转、换幕。他对于白里欧剧本《Les Avariés》的赞赏更叫毛姆大倒胃口——此剧英文改编版称 <i>Damaged Goods</i>，本世纪初在英美上演极为成功，以《梅毒》为题译成中文。「我以为这是欧洲继司克里布之后最出色的舞台剧……您要知道我们的学生对社会学问题兴趣浓厚。」他见到易卜生与萧伯纳的问题剧在中国舞台上失利之后，于一九二一年写道：「吾屡读西欧名家剧本，实未有若司氏之著作之切合我国人之心理者。」全为了赢得中国观众，令国家改变。</span></div></div>
+<div class="blk"><div class="no">21</div><div class="bd"><b>先拥有，才谈得上扬弃</b><span>（对应 15:59–16:32 逐字原文）但是在我看来，即使情节逆转与动人心魄的换幕过时了，欣赏它们也不一定就是没品味。幕布作为舞台用具在中国前所未有，其戏剧潜力尚待探索。中国戏曲是一种综合艺术，将戏剧、音乐、舞蹈与杂技共冶一炉，没有纯粹而集中的戏剧高潮。<b>你得先拥有一样东西才谈得到扬弃它。</b></span></div></div>
+<div class="blk"><div class="no">22</div><div class="bd"><b>曹禺与「超前二十年」</b><span>一般公认，我们三十年代末期写作的剧作家曹禺受过尤金·奥尼尔的影响。研究中国戏剧的美国人近年发现，他也受过司克里布流派的影响。看来这是一个不可避免的发展阶段，只是宋教授超前时代将近二十年。一九二〇年文明戏刚从日本引进的时候，里面有大量的临场发挥，滔滔不绝评议时事，掌声如雷，打断了演出——当年的世态可想而知。你也许会说：<span class="quote">Well, if they prefer their message this way.</span></span></div></div>
+<div class="blk"><div class="no">23</div><div class="bd"><b>辜鸿铭的逸事</b><span>毛姆专程去了一趟西南方的成都会见他。辜鸿铭在柏林、牛津研读过德英两国的文学与哲学，用英文写作，落笔有卡莱尔与马修·阿诺德的风格；林语堂对他翻译的儒家经典推崇备至。不过他出名大半由于个性张扬、逸事多多：他抽鸦片，特立独行地保留着辫子，表示忠于已经灭亡的朝代。有一回在电影院里，邻座两个洋人忍俊不禁，显然正在说他——他便故意挠痒，唾在地上又抠鼻孔，然后用牛津腔英语和同伴谈起一个学问高深的话题。</span></div></div>
+<div class="blk"><div class="no">24</div><div class="bd"><b>茶壶与茶杯</b><span>另一次他在洋人面前回护多妻制度，指着桌上的一套茶具道：「是一个茶壶配许多茶杯，不是一个茶杯配许多茶壶。」有人也将这个故事归到外交官顾维钧名下。</span></div></div>
+<div class="blk"><div class="no">25</div><div class="bd"><b>「你们还有什么优势？」</b><span>他向毛姆博学地谈论英国哲学家休谟和贝克莱，谈到他们对神学的退让，一切最终终归都证明着儒家的优越性。提起才归国的留学生们如何毁坏世界上最古老的文明，他怨怼起来：「你们将可怕的发明强加于我们……将来黄种人能够造出跟白种人一样好的枪，枪法也练得一样好的时候，你们还有什么优势？」——这是本能的反击，不是哲人的言语。这话现在还是听着耳熟。</span></div></div>
+<div class="blk"><div class="no">26</div><div class="bd"><b>毛姆不希望中国改变</b><span>毛姆的态度能够代表甚至今天的西方知识分子：他敬重民族的自尊，敬重对西方财势概不动心的隐士。他不希望中国改变——这国家神秘、可爱又美好，还是像十八世纪耶稣会士来华时深深为之震撼的初见一样。现在北京又一次变作紫禁城，更有助于保全这种想象。</span></div></div>
+
+<div class="chapter"><span>PART V</span>五、五四的收成：《小说月报》十一年</div>
+
+<div class="blk"><div class="no">27</div><div class="bd"><b>从一九二一到三二年</b><span>西化的下一阶段是五四的收成，可以用头号杂志《小说月报》来分期。在它依旧繁荣的一九三二年，出版者商务印书馆在淞沪抗战期间被日军炸弹击中，以恰当的方式结束了这个时期。</span></div></div>
+<div class="blk"><div class="no">28</div><div class="bd"><b>雪莱与没有的鸟</b><span>当时仿佛新发现了西方一般，样样清新，孩童似的生机旺盛，言必称雪莱——英年早逝的金发诗人，溺亡于他钟情的大海；云雀、夜莺——中国没有的鸟。西方对东方或非洲的蚕食固然引起愤慨，但是一般人相信西方在它们国内是好的，公平、体面、前进。叫人注意西方社会弊病的态度被形容为「外国也有臭虫」，是替我们自身缺点找借口。</span></div></div>
+<div class="blk"><div class="no">29</div><div class="bd"><b>不拘一格的书目</b><span>我们最著名的作家最早写成的短篇小说大多发表于《小说月报》，但它也将大量篇幅奉献给十九、二十世纪西洋作家的译介，尤其是俄国人与东欧人，因为编辑们相信中国与这些受压迫的国家类似，能够学习它们的经验。书目不拘一格：希腊神话、萧伯纳的《武器与人》、奥斯卡·王尔德的《莎乐美》。日本作家菊池宽与芥川龙之介都为人熟知，颇有影响，尤其芥川——他的短篇小说被改编成了电影《罗生门》。</span></div></div>
+
+<div class="chapter"><span>PART VI</span>六、转向：战争、左翼与俄国的胜利</div>
+
+<div class="blk"><div class="no">30</div><div class="bd"><b>空气的改变</b><span>日军步步紧逼带来了空气的改变。政府一味隐忍引起民众的愤懑，而终于跟日本爆发战事之后，头几年只有苏俄一国施援，因此很多人怨恨西方与国际联盟——这些，再加上经济大萧条与各国知识分子转向左翼，种种外因使政治倾向性的文学逐渐变成一九三二年后的主流。</span></div></div>
+<div class="blk"><div class="no">31</div><div class="bd"><b>《红与黑》激不起涟漪</b><span>介绍过的西方作家当中，俄国人一枝独秀。司汤达的《红与黑》出了译本，毫无涟漪；同样的还有荷马史诗、古希腊戏剧家、但丁、莎士比亚、弥尔顿、波德莱尔与萧伯纳、汉姆生的《饥饿》，以及辛克莱·路易斯的《大街》——可是读起来很乏味，译者并不努力再现它的风格；想像以基本英语写出的辛克莱·路易斯吧。哈代、德莱塞、斯坦贝克与奥尼尔反响稍好。竞争本来有限。</span></div></div>
+<div class="blk"><div class="no">32</div><div class="bd"><b>马克思可以，弗洛伊德不行</b><span>（对应 23:43–24:10 逐字原文）新文学是改革运动的一部分，改革者已经担着伤风败俗的罪名，选译什么书得格外谨慎。马克思无妨，弗洛伊德不妥。价值观必须积极，道德模糊或犬儒主义的不要。暴露污秽与态度消极的东西暗示「外国也有臭虫」。这就剔除了很大一部分西方现代文学，而主要留下俄罗斯文学的巨人；在我们的时代，声誉有增无减的十九世纪作家只有他们。</span></div></div>
+<div class="blk"><div class="no">33</div><div class="bd"><b>穿现代洋装的易卜生</b><span>易卜生的剧本里，只有《玩偶之家》留存下来，中国每一所女校排演毕业剧，它都是首选；不然就是王尔德的《少奶奶的扇子》，通常认为它过于大胆了一点。有趣的是两出戏都穿现代洋装来演。《茶花女》也是一样，我记得看见她穿一袭露背的夜礼服。扮演西洋古装的戏服很难找到，不过事实上这三出戏的情境在中国都是当代的。<b>时间在那边滞后了。</b></span></div></div>
+<div class="blk"><div class="no">34</div><div class="bd"><b>战后的保留剧目</b><span>日军进犯激起群情汹涌，爱国剧在严肃剧场里大为兴盛，都是些关于抵御外侮的历史传奇。公众厌倦历史剧以后，战后剧院里有限的总共八九个保留剧目包含四部外国作品——《呼啸山庄》、果戈理的《钦差大臣》、高尔基的《底层》、安德列耶夫的《一个挨耳光的人》，其中三部从俄国作品改编。</span></div></div>
+<div class="blk"><div class="no">35</div><div class="bd"><b>为什么是俄国</b><span>俄国作品风行的原因被归结为社会结构的相似性，譬如官僚体系，《钦差大臣》长盛不衰便是这缘故。但是关注沙俄还有一个更深层的原因：它是过去的、消逝的，与老中国一样地死了，而且终结得更为凶暴。它的优雅既怀旧又安慰，连激进的左派也能够安全地欣赏。</span></div></div>
+<div class="blk"><div class="no">36</div><div class="bd"><b>外国的《红楼梦》</b><span>正如有人把圣诞节唤作「外国冬至」，《战争与和平》也被称为外国《红楼梦》——跟我们的《红楼梦》一样是鸿篇巨制，有众多迷人的女角，性情各异。但是屠格涅夫才是最受偏爱的作家，远远超过其他人。就连陀思妥耶夫斯基，大众口味也不觉得他太沉重。当然还有高尔基，而果戈理除了《钦差大臣》始终水土不服。史达林主义在电影中影响力最强。一些苏俄短篇小说得到翻译，大多是讽刺故事。诗人叶赛宁取代了雪莱的地位——青年自杀，也和雪莱一样是金头发。中国三十年间有个诗人用李金发这名字写作，我不知是否与此有关。</span></div></div>
+<div class="blk"><div class="no">37</div><div class="bd"><b>傅东华与《飘》</b><span>随着西方书籍的译介逐渐凋零，只剩下文坛小说出版英汉对照教科书还有利可图了。这种书错误百出，常遭学校禁用，有《金银岛》《织工马南传》等等。健笔的译者傅东华翻译了《飘》，第一本影响深远的美国书，一九四二年改编成话剧，背景设定在军阀交战的时期，也演过很久。前几年我还在一种台湾出版物上看到「像郝思嘉说的：『我今天不要想这事了。且等明天再想吧。』」同一位译者还翻译了《永远的琥珀》，不那么成功。《瑞普·凡·温克尔》里的一行著名文字使他广为人知——他将「（一七）七六年的英雄」翻成「七十六烈士」。还有这个名句，我就不清楚是谁的责任了：宴会上某人「举起一片烤面包」。</span></div></div>
+<div class="blk"><div class="no">38</div><div class="bd"><b>双重标准</b><span>但是跟苏俄一样，对待过去的文学有一套双重标准。五十年代初曾经有消息，说要安排一位优秀的译者翻译巴尔扎克全集——当时看来中国就快要成为西方经典的一方沃土。就像在苏俄，纯然由于读物匮乏，这些书依旧有人在看、有人在喜欢，生命力如故，而不像它们在外面的世界那样享有可疑的不朽地位——我们通常只等着它们拍成电影。</span></div></div>
+
+<div class="chapter"><span>PART VII</span>七、科举、白话与「西方影响如油与水」</div>
+
+<div class="blk"><div class="no">39</div><div class="bd"><b>科举被废除的代价</b><span>任何一个新兴民族国家的现代化都会有不幸的一面，但是中国人的痛切之情格外深刻，因为在过去那个将科举用作社会晋升阶梯的年代，教育的开销不算大。功成名就的人会出资兴办乡校，让同族的男丁免费读书；乡村教师的酬劳往往以实物抵偿。说起来任何农家子弟都有可能官至宰相。在总共四级的考试中——从县治举行的初级直到京城举行的最高一级——考生们都要写格律严谨的诗和引经据典的官样文章，这种知识训练曾经束缚中国人的头脑长达千百年之久。科举是一项武断的智力测验，但还算公平，有一套精密的制度来预防营私舞弊，比如考生姓名密封着，考官们并不知晓。本世纪初，作为必要改革的一部分，这套制度被废除了。但新式学校、大学以及国外大学的学费都那么高昂，阶级便不断自我延续。</span></div></div>
+<div class="blk"><div class="no">40</div><div class="bd"><b>直译与意译之争</b><span>三十年代的左翼作家推崇直译文体，文字冗长、沉重、难以阅读。林语堂一派则更喜欢意译。</span></div></div>
+<div class="blk"><div class="no">41</div><div class="bd"><b>作为社会记录的中国现代文学</b><span>对于世界其他地方来说，中国现代文学的价值主要在于它作为社会记录的意义，其中最优秀的作品，以愤怒和自我厌恶为特点。但这种特点同样无法吸引西方读者——因为在西方人看来，无论是现在的中国还是过去的中国，貌似都无不妥。这就是中西文学交流如此有限的原因之一。至于中国过去的文学，林语堂花了许多工夫介绍散文，不过最精彩的东西是诗与长篇小说。中国诗歌的翻译品质比不上日本俳句，有些人声称它的真髓始终没有译出。</span></div></div>
+<div class="blk"><div class="no">42</div><div class="bd"><b>《红楼梦》与中国古典小说的未竟之路（结语）</b><span>中国长篇小说的发展之路与西方小说大相径庭，它在西方人眼中可能显得太外在化，也铺展得太薄。《红楼梦》集中国长篇小说之大成，作者终生屡易其稿，缓慢地锤炼这部惊人地现代化而且错综复杂的作品——当时理查森的《帕梅拉》在英国刚发表——他卒年不满五十，书未写完，被人续上与他毫不相干的最后三分之一，令作品贬值。《红楼梦》远远走在时代之前，当时无人读透，经此挫折，中国古典小说始终没有彻底复元。学校里只教文言文与西方作品，但缺少现代中国文学作为纽带，一切不知怎的，好像与别的事物——尤其是生活——都不再相干了。时下的逃避主义文学空洞而幼稚。西方影响如同油与水一般截然分开，尽管有些中国台湾本省作家仍旧显出日本的影响。翻译选材偏重挑选素来有声望的人：哲学家杜威（台湾依然将他奉若神明）、伯特兰·罗素、一部美国诗选、美国文学评论——那美国诗选甚至还有一种盗印本。香港有人翻译了亨利·詹姆斯的两个中篇小说《黛丝·米勒》与《螺丝在拧紧》，前言指出黛丝·米勒既是《了不起的盖茨比》中黛西的原型……港台卷入了美国化的图景，却再没有五四时期那种不问得失的探索热忱。<b>想象力需要空间、距离与宽松的环境。东西方究竟能否相遇？西方若能像唐朝的中国那样自信地拿来，或可打破僵局。</b></span></div></div>
+
+<h2><span class="num">叁</span>获取逐字全文的四条路径</h2>
+
+<div class="box path">
+  <h4>按「最容易到手」排序</h4>
+  <ol>
+    <li><b>中文全文（最省事）：买一本书。</b> 郑远涛译《中文翻译的文化影响力》，收于《张爱玲往来书信集》上册《纸短情长》<b>第 190–199 页</b>，2020 年出版。全书十页，是唯一获得授权的中文全译本。</li>
+    <li><b>英文全文：走图书馆。</b> <i>PMLA</i> 130.2 (2015), pp. 488–499，DOI <code>10.1632/pmla.2015.130.2.488</code>。高校图书馆一般有 Cambridge Core 或 JSTOR 机构权限，可免费下载 PDF；无权限时 Cambridge 提供单篇付费购买。</li>
+    <li><b>免费且合法：读配套研究。</b> Christopher Lee, "Translation in Distraction: On Eileen Chang's 'Chinese Translation: A Vehicle of Cultural Influence'", <i>Journal of Modern Literature in Chinese</i> 14.1 (2017): 65–87 —— <b>开放获取</b>，岭南大学机构库：<a href="https://commons.ln.edu.hk/jmlc/vol14/iss1/3">commons.ln.edu.hk/jmlc/vol14/iss1/3</a>。文中大量引用讲稿原文并逐节概述，是理解全文最好的免费入口。</li>
+    <li><b>中文考释：期刊论文。</b> 李贵成〈「翻译与 E—W 关系」——张爱玲演讲稿《中文翻译的文化影响力》考释〉，《现代中文学刊》2022 年第 5 期。CNKI / 维普可查，是中文学界对这篇讲稿最系统的疏解。</li>
+  </ol>
+  <p style="margin-top:12px;">另：打字稿原件（含张爱玲手写修改）藏南加州大学（USC）张爱玲档案，USC 的张爱玲数字展览曾展示相关影像；未经整理的手稿本身不宜作为引用底本，仍以 PMLA 整理本为准。</p>
+</div>
+
+<h2><span class="num">肆</span>勘误与存疑</h2>
+<div class="box warn">
+  <h4>两句疯传却并非出自此演讲</h4>
+  <ul>
+    <li><b>「文人该是园里的一棵树」</b>——出自张爱玲 1944 年散文《写什么》（收入《流言》），并非本次演讲。</li>
+    <li><b>「离开了中国现代文学之后，生活里的一切都失去了意义」</b>——系后世读者结合其生平的发挥与文学化重写，非演讲原文。</li>
+  </ul>
+  <p style="margin-top:12px;">录音走红后，社交平台上出现大量「张爱玲说」的转引，相当一部分来自她的小说与散文，与 1969 年这场演讲无关。引用时请核对出处。</p>
+</div>
+
+<div class="box crit">
+  <h4>附录：现场问答（民间听译，未获任何官方核实）</h4>
+  <p>录音第三部分为现场问答，属即兴脱稿口语，音质磨损严重、底噪与电流声明显，多处难以听辨。以下为中文互联网流传的民间听译整理，准确性未获任何官方或学术机构背书，<b>仅供线索参考，不宜作为引文使用</b>。</p>
+  <div class="qa">
+    <p class="q">问：翻译《海上花列传》最大的障碍是什么？</p>
+    <p class="a">答：最大困难是对话。全书大量吴语，不是方言猎奇，而是人物说话的方式，决定人物的性格。译成标准英文，那种话留三分的味道就没了；写成方言英语，又显得滑稽。晚清上海长三堂子的一套礼仪人情，是一个完整的微型社会，西方读者没有参照，很容易套入对妓女的既有想象，完全误解人物关系。</p>
+
+    <p class="q">问：《红楼梦》后四十回怎么看？袭人、蒋玉菡、宝玉原本会如何发展？</p>
+    <p class="a">答：我倾向于认为，后四十回保留了曹雪芹一部分残稿，但经过大量改动。脂批提示宝玉落魄后曾得袭人夫妇接济——这不是背叛，是人世的不得已。曹雪芹对袭人没有简单的褒贬，中国古典小说的高明正在于此：人物是灰色的，不做评判。这种态度最难翻译。</p>
+
+    <p class="q">问：五四时期大量翻译西方小说，对中文本身造成了什么改变？</p>
+    <p class="a">答：白话本身就是翻译催生出来的。译西方长篇小说需要长句、需要心理描写，文言不够用，于是译者创造出白话。代价是早期译文中大量欧化句式，层层嵌套，有时生硬，脱离中国人说话的习惯，要等后来的作家慢慢消化，白话才成熟。</p>
+
+    <p class="q">问：中国现代文学英译，最大的误读来源是什么？</p>
+    <p class="a">答：东方主义。西方读者预先有一套想象：神秘、苦难、古老。译者有时为迎合期待而放大这一面。反过来，中国人读西方小说也会用自己的观念去套。误读是双向的，不可避免，但译者应当警惕。</p>
+
+    <p class="q">问：翻译能弥合文化隔阂吗？</p>
+    <p class="a">答：翻译可以搭桥，但不能消除隔阂。隔阂来自完全不同的历史经验。最好的翻译，是让读者意识到这是另一种文明的思维方式，而不是把它改得和我们一模一样。</p>
+  </div>
+</div>
+
+<footer>
+  <p><b>资料来源</b>　哈佛大学施莱辛格图书馆馆藏录音（RA.T-106_nd_Reyher，2025 年数字化，直链 mps.lib.harvard.edu/sds/audio/503996508）· 虚词 p-articles《聽得見張愛玲！哈佛館藏流出 57 年前演講錄音》（2026-10-20，英文逐字节录与时间码整理）· 柴静〈张爱玲录音如何发掘？〉（chaijing.substack.com/p/767）· 微信公众号「霸权棱镜」「桂林一蓝」相关整理（2026-10-22/23）· 《明报》《联合早报》《星洲日报》报道（2026 年 10 月）· Eileen Chang, &ldquo;Chinese Translation: A Vehicle of Cultural Influence,&rdquo; ed. Christopher Lee, <i>PMLA</i> 130.2 (2015): 488–499（讲稿定本，本册未转载其正文）。</p>
+  <p><b>延伸阅读</b>　Christopher Lee, &ldquo;Translation in Distraction&rdquo;, <i>Journal of Modern Literature in Chinese</i> 14.1 (2017): 65–87（开放获取）· 李贵成〈「翻译与 E—W 关系」——张爱玲演讲稿《中文翻译的文化影响力》考释〉，《现代中文学刊》2022 年第 5 期。</p>
+  <p><b>版权与校勘声明</b>　张爱玲演讲英文定本 &copy; 2015 Estate of Eileen Chang；整理与注释 &copy; 2015 Christopher Lee；中译 &copy; 郑远涛。本册第二章英文片段来自录音转录整理稿，非 PMLA 正文逐字转载，其中译由本册据英文译出；第三章中文全篇为本册据讲稿内容独立重写的内容详述，不替代亦不复制任何既有译本；附录问答为民间听译，可靠性存疑。录音使用请遵守哈佛施莱辛格图书馆条款。本册仅供阅读与研究参考。</p>
+  <p class="sig">Eileen Chang, Radcliffe Institute, 1 April 1969 — &ldquo;You have to have a thing before you can go beyond it.&rdquo;</p>
+</footer>
+
+</div>
+</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+<footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
+</body>
+</html>

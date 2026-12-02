@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>湘黔滇旅行团影像目录册 · 一丁的文字簿</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="../index.html">一丁的文字簿<span class="dot">.</span></a><nav><a href="../index.html" class="on">文 章</a><a href="../books.html">书 架</a><a href="../about.html">关 于</a></nav></div></header>
+<style>
+:root {
+  --bg: #f5f1e8;
+  --paper: #fdfaf2;
+  --ink: #2b2018;
+  --ink-soft: #5a4a3a;
+  --gold: #8b7355;
+  --red: #8b3a3a;
+  --blue: #3a5a7a;
+  --green: #4a6b3a;
+  --border: #d4c9b8;
+  --shadow: rgba(43,32,24,0.12);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: var(--bg);
+  font-family: "Noto Serif SC", "SimSun", "宋体", serif;
+  color: var(--ink);
+  line-height: 1.8;
+  padding: 0;
+}
+.cover {
+  background: linear-gradient(135deg, #3a2a1a 0%, #5a3a2a 50%, #3a2a1a 100%);
+  color: #f5f1e8;
+  padding: 80px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cover::before {
+  content: '';
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 5 L35 25 L55 25 L40 38 L45 58 L30 47 L15 58 L20 38 L5 25 L25 25 Z' fill='%23ffffff' opacity='0.03'/%3E%3C/svg%3E");
+}
+.cover-inner { position: relative; z-index:1; }
+.cover h1 {
+  font-size: 2.8em;
+  letter-spacing: 0.3em;
+  margin-bottom: 10px;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+.cover .subtitle {
+  font-size: 1.3em;
+  letter-spacing: 0.15em;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+.cover .meta {
+  font-size: 0.95em;
+  opacity: 0.6;
+  margin-top: 40px;
+  line-height: 2;
+}
+.cover .divider {
+  width: 200px;
+  height: 1px;
+  background: rgba(245,241,232,0.4);
+  margin: 20px auto;
+}
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 50px 30px;
+}
+.intro {
+  background: var(--paper);
+  border-radius: 8px;
+  padding: 40px;
+  margin-bottom: 50px;
+  box-shadow: 0 2px 12px var(--shadow);
+  border: 1px solid var(--border);
+}
+.intro h2 {
+  font-size: 1.5em;
+  color: var(--red);
+  border-left: 4px solid var(--red);
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+.intro p {
+  margin-bottom: 12px;
+  text-indent: 2em;
+  font-size: 0.95em;
+  color: var(--ink-soft);
+}
+.intro .note {
+  background: #f9f3e8;
+  border: 1px dashed var(--gold);
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-top: 20px;
+  font-size: 0.88em;
+  color: var(--ink-soft);
+}
+.section {
+  margin-bottom: 50px;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.section-num {
+  background: var(--red);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1em;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+.section-title {
+  font-size: 1.4em;
+  color: var(--ink);
+  font-weight: 700;
+}
+.section-title small {
+  font-size: 0.6em;
+  color: var(--ink-soft);
+  font-weight: normal;
+  margin-left: 10px;
+}
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.photo-card {
+  background: var(--paper);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--shadow);
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.photo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px var(--shadow);
+}
+.photo-placeholder {
+  background: linear-gradient(135deg, #e8dcc8 0%, #d4c4a8 100%);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.photo-placeholder .icon {
+  font-size: 2.5em;
+  opacity: 0.3;
+}
+.photo-placeholder .stamp {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(139,58,58,0.8);
+  color: #fff;
+  font-size: 0.65em;
+  padding: 2px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+}
+.photo-placeholder .date {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(43,32,24,0.7);
+  color: #f5f1e8;
+  font-size: 0.7em;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+.photo-info {
+  padding: 15px;
+}
+.photo-info .title {
+  font-size: 1em;
+  font-weight: bold;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.photo-info .desc {
+  font-size: 0.82em;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+.photo-info .source {
+  font-size: 0.72em;
+  color: var(--gold);
+  border-top: 1px dashed var(--border);
+  padding-top: 6px;
+}
+.photo-info .source strong {
+  color: var(--red);
+}
+.collection-info {
+  background: #f0ebe0;
+  border-radius: 8px;
+  padding: 25px 30px;
+  margin-bottom: 30px;
+  border: 1px solid var(--border);
+}
+.collection-info h3 {
+  font-size: 1.1em;
+  color: var(--ink);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.collection-info h3 .badge {
+  background: var(--blue);
+  color: #fff;
+  font-size: 0.6em;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-weight: normal;
+}
+.collection-info p {
+  font-size: 0.85em;
+  color: var(--ink-soft);
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+.collection-info .stat {
+  display: flex;
+  gap: 30px;
+  margin-top: 12px;
+}
+.collection-info .stat-item {
+  text-align: center;
+}
+.collection-info .stat-item .num {
+  font-size: 1.8em;
+  color: var(--red);
+  font-weight: bold;
+}
+.collection-info .stat-item .label {
+  font-size: 0.75em;
+  color: var(--ink-soft);
+}
+.footer {
+  background: #2b2018;
+  color: #d4c9b8;
+  padding: 40px 30px;
+  text-align: center;
+  margin-top: 50px;
+}
+.footer p {
+  font-size: 0.85em;
+  line-height: 2;
+  opacity: 0.7;
+}
+.footer .quote {
+  font-style: italic;
+  margin: 15px 0;
+  font-size: 0.9em;
+  opacity: 0.5;
+}
+.legend {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  font-size: 0.8em;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+@media (max-width: 600px) {
+  .cover h1 { font-size: 1.8em; }
+  .container { padding: 20px 15px; }
+  .photo-grid { grid-template-columns: 1fr; }
+  .intro { padding: 20px; }
+}
+</style><main class="article"><div class="head"><div class="meta">2026-08-03 · 影像与图谱</div><h1>湘黔滇旅行团影像目录册</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+
+<div class="cover">
+  <div class="cover-inner">
+    <h1>湘黔滇旅行团</h1>
+    <div class="divider"></div>
+    <div class="subtitle">影 像 目 录 册</div>
+    <p style="font-size:0.9em; opacity:0.7; margin-top:10px;">1938 · 长沙—昆明 · 历时68天 · 行程1671公里</p>
+    <div class="meta">
+      本册整理已知历史影像记录，按主题分类编目<br>
+      标注拍摄者、场景描述及现存出处<br>
+      所列照片均有史料依据，未使用AI生成图像
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- 前言 -->
+<div class="intro">
+  <h2>编者说明</h2>
+  <p>1938年2月至4月，湘黔滇旅行团从长沙步行至昆明，历时68天，行程1671公里。途中仅极少数师生携带相机，现存照片数量有限。本册根据公开史料整理已知的历史照片记录，按主题分为六个专辑，每张照片标注拍摄者（如可考）、场景描述及现存出处。</p>
+  <p>本册不是照片原件展示，而是一份影像史料索引。原始照片分藏于西南联大博物馆、南开大学档案馆、北京大学档案馆、清华大学校史馆等机构。</p>
+  <div class="note">
+    <strong>说明：</strong>本目录册中的照片占位图仅为视觉排版示意，非历史照片原件。所有照片条目的文字描述均基于公开新闻报道、学术著作及档案资料整理，条目下方标注来源出处。如需查阅原件，请前往相关馆藏机构。
+  </div>
+</div>
+
+<!-- 馆藏概览 -->
+<div class="collection-info">
+  <h3>已知主要馆藏 <span class="badge">三处</span></h3>
+  <p><strong>1. 南开大学档案馆</strong> — 李珍焕教授生前保存的67张照片，2009年由其养女经韩永康代为整理捐赠。这批照片首次公布于世，用镜头记录了旅行团赴昆明的全过程，具有极高的历史收藏价值。</p>
+  <p><strong>2. 张寄谦编纂《中国教育史上的一次创举：西南联合大学湘黔滇旅行团记实》</strong> — 含201幅图片，名为"真实的纪录"，包括18个小分队各分队团体照以及旅途全程照片。另含十余万字的杨式德、余道南、董奋从未发表过的日记手稿。</p>
+  <p><strong>3. 云南师范大学西南联大博物馆</strong> — 100多幅珍贵历史照片的专题展览《教育史上的长征——湘黔滇旅行团图片纪实》，2017年7月7日起正式对外展出。</p>
+  <div class="stat">
+    <div class="stat-item">
+      <div class="num">67</div>
+      <div class="label">李珍焕藏照片</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">201</div>
+      <div class="label">张寄谦编图片</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">100+</div>
+      <div class="label">联大博物馆藏</div>
+    </div>
+  </div>
+</div>
+
+<!-- 第一辑：出发 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">一</div>
+    <div class="section-title">辞别长沙 <small>1938年2月19日—20日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.2.19</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">长沙临时大学开拔仪式</div>
+        <div class="desc">1938年2月19日下午，长沙临时大学操场举行旅行团开拔仪式。全体团员身穿土黄色咔叽布军服，打绑腿，穿草鞋，斜挎水壶、干粮袋，背湖南菲菲伞。教师身着便装。黄师岳中将主持仪式。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏 · 张寄谦编《中国教育史上的一次创举》收录</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.2.20</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">湘江启航·小火轮拖木船</div>
+        <div class="desc">2月20日，一艘小火轮拖着两条大木船，载着全体人员从湘江出发，直下洞庭。师生在船上眺望两岸。此为旅行团最早的水路影像之一。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片之一 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1937.10</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">长沙临时大学校舍前教师合影</div>
+        <div class="desc">1937年10月，南开大学部分教师在长沙临时大学校舍前合影。左三为杨石先，左五为黄钰生，左六为方显廷，左七为陈序经，左八为蒋硕民。此照虽非旅行团出发时拍摄，但为同行教师出发前的珍贵合影。</div>
+        <div class="source"><strong>出处：</strong>南开大学官网 · 张寄谦编收录</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 第二辑：湘北水路 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">二</div>
+    <div class="section-title">湘江·洞庭·沅水 <small>2月20日—27日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.2.22</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">益阳登岸·舍舟开始徒步</div>
+        <div class="desc">2月22日，旅行团在益阳附近登岸，开始徒步。照片记录了师生们从小火轮及木船跳上河岸的场景，背后是浩渺的湘江水。这是"步行"真正的起点。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片之一 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.2.27</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">常德至桃源·沅江乘船</div>
+        <div class="desc">旅行团从常德乘船至桃源。师生在沅江船上，两岸风光入画。此后在桃源再次上岸步行，翻山越岭，晓行夜宿。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》图片辑</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 第三辑：湘西行军 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">三</div>
+    <div class="section-title">湘西风雪行军路 <small>2月27日—3月16日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3.06</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">沅陵风雪·困留七日</div>
+        <div class="desc">3月初旅行团抵达沅陵，遭大风雪困留一周。团员们穿着棉大衣在雪中行走，有的在龙兴讲寺参观。闻一多在给父母的信中记述了"在农舍地上铺稻草过宿，往往与鸡鸭犬豕同堂而卧"。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏 · 李珍焕藏照片</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">湘西山路·二列纵队行军</div>
+        <div class="desc">旅行团以标准军队行军方式，两路纵队沿道路两侧齐头并进。照片显示师生们在湘西山路行军，一侧山坡，一侧深谷。"掉下去准只能拾起一把骨头"——团员如此形容湘西险路。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》图片辑</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">沿途烧柴做饭·野炊</div>
+        <div class="desc">旅行团沿途烧柴做饭的场景。师生在路边或宿营地架起柴火，用搪瓷饭碗进食。每日六时起床，吞干饭两碗，中午打尖（干粮饮水），晚七时晚餐。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片之一 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3.14</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">芷江→晃县·大雪后改车行</div>
+        <div class="desc">因湘西大雪后山路险峻，旅行团从沅陵至晃县段改乘汽车。照片记录了师生在敞篷卡车上颠簸穿行湘西山路的场景。3月16日抵达晃县后恢复徒步。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》图片辑</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 第四辑：贵州风物 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">四</div>
+    <div class="section-title">黔东苗寨至黔中春光 <small>3月17日—4月9日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3.17</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">玉屏·入贵州</div>
+        <div class="desc">3月17日，旅行团经鲇鱼堡进入贵州境内。照片记录了师生进入"地无三尺平，天无三日晴"的贵州。玉屏以箫笛闻名，师生在此短暂休整。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3.25</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">炉山（凯里）·苗寨芦笙联欢</div>
+        <div class="desc">3月25日旅行团到达贵州炉山（今凯里），访问苗寨。次日举行汉苗联欢会，苗族群众吹芦笙跳舞欢迎。李继侗教授舞兴大发，跳了一曲华尔兹；黄师岳舞手杖助兴；曾昭抡与苗族群众斗酒，大醉而归。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》图片辑</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3.30</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">贵阳·休整五日</div>
+        <div class="desc">3月30日旅行团抵达贵阳，休整至4月3日。师生们游览黔灵山，拍照留念。有团员去照像馆合影。黄钰生与南开旅行团员在贵州盘县有合影（见下辑）。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.3</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">镇远鹅翅膀桥·行军照</div>
+        <div class="desc">旅行团成员徒步经过贵州镇远鹅翅膀桥。这是流传最广的湘黔滇旅行团行军照片之一，多次出现在新华社报道及联大博物馆展览中。师生以二列纵队通过石桥。</div>
+        <div class="source"><strong>出处：</strong>新华社翻拍 · 西南联大博物馆展览用图</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 第五辑：黔西险路 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">五</div>
+    <div class="section-title">盘江天险与二十四拐 <small>4月6日—18日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.11</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">渡盘江·铁索桥断·乘小木舟</div>
+        <div class="desc">4月11日，旅行团行至盘江，因铁索桥垮断，冒险乘小木舟渡江。水流湍急，惊险万状。照片记录了师生在江边等待渡江及乘小舟横渡的场景。恰逢台儿庄捷报传来，全团振奋。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片之一 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.14</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">二十四拐盘山公路</div>
+        <div class="desc">4月14日，旅行团离开安南（今晴隆）西行，沿著名的"二十四拐"盘山公路抵达普安。照片记录了师生在蜿蜒山路上的行军场景，山势陡峭，公路如蛇。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》图片辑</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.09</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">黄果树瀑布·关索岭</div>
+        <div class="desc">4月9日前后，旅行团经过黄果树瀑布和关索岭。师生们被"气势雄伟的黄果树瀑布"震撼，在此拍照留念。这是全程中自然风光最壮丽的路段之一。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.16</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">盘县·黄钰生与南开团员合影</div>
+        <div class="desc">1938年4月，黄钰生（右一）与南开大学全体旅行团员于贵州盘县合影。黄钰生担任旅行团指导委员会主席，腰缠全团数万元经费，自嘲"腰缠万贯下西南"。此为旅途中最重要的师生合影之一。</div>
+        <div class="source"><strong>出处：</strong>南开大学官网</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 第六辑：抵达昆明 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">六</div>
+    <div class="section-title">入滇·抵达昆明 <small>4月18日—28日</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.18</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">胜境关·入云南</div>
+        <div class="desc">4月18日，旅行团过胜境关进入云南。照片记录了师生在滇黔交界处的行军场景。此后经曲靖、沾益、大板桥向昆明进发。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.28</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">昆明入城式·拓东路欢迎</div>
+        <div class="desc">4月28日，旅行团300余人从大板桥出发，行20里至距昆明4公里的贤园，由东门入城。在拓东路受到清华大学校长梅贻琦、北大校长蒋梦麟等欢迎，教授夫人献花篮。有人用爱尔兰民歌填词祝贺。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏 · 张寄谦编收录</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.28</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">圆通寺·全团雨中合影</div>
+        <div class="desc">旅行团在圆通寺集中，梅贻琦致欢迎词，全体点名后，黄师岳将全团花名册交给梅贻琦。随后全团师生在雨中合影纪念。这是旅行团抵达昆明后最重要的一张合影。</div>
+        <div class="source"><strong>出处：</strong>西南联大博物馆藏 · 李珍焕藏照片</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">校领导与辅导团成员留影</div>
+        <div class="desc">1938年，西南联大校领导与湘黔滇旅行团辅导团成员留影。前排左一为黄钰生。辅导团由11名教师组成：黄钰生、李继侗、曾昭抡、袁复礼、闻一多、李嘉言、王钟山、郭海峰、吴征镒、许维遹、毛应斗。</div>
+        <div class="source"><strong>出处：</strong>南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938.4.28</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">慰劳大会·横幅合影</div>
+        <div class="desc">4月28日（或25日），旅行团抵达昆明。图中横幅写着"国立西南联合大学慰劳湘黔滇旅行团"。师生在横幅下列队合影，许多人面带风尘但精神饱满。</div>
+        <div class="source"><strong>出处：</strong>李珍焕藏67张照片之一 · 南开大学档案馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder">
+        <span class="icon">📷</span>
+        <span class="stamp">已知存世</span>
+        <span class="date">1938</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">18个小分队团体照</div>
+        <div class="desc">旅行团分为18个小分队行军，张寄谦编纂的图片集中收录了各分队的团体照。每张照片记录了一个小分队全体成员在途中的合影，是考证团员身份的重要影像资料。</div>
+        <div class="source"><strong>出处：</strong>张寄谦编《中国教育史上的一次创举》"真实的纪录"图片辑</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 补充：闻一多沿途速写 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">七</div>
+    <div class="section-title">闻一多沿途速写与采风 <small>非照片，但为重要影像记录</small></div>
+  </div>
+  <div class="photo-grid">
+    <div class="photo-card">
+      <div class="photo-placeholder" style="background: linear-gradient(135deg, #e8e0d0 0%, #d0c0a0 100%);">
+        <span class="icon" style="font-size:2em; opacity:0.25;">✏️</span>
+        <span class="stamp">速写/文字</span>
+        <span class="date">1938.3</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">湘西村舍·速写采风</div>
+        <div class="desc">闻一多被祖国壮丽河山震撼，沿途创作了不少速写。经过湘西时，他不顾旅途劳顿，一到宿营地就带着几名年轻学生走家串户，采风问俗。在破旧村舍里，留下他与乡亲们促膝长谈的身影。</div>
+        <div class="source"><strong>出处：</strong>闻一多家书及回忆文章 · 西南联大博物馆</div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-placeholder" style="background: linear-gradient(135deg, #e8e0d0 0%, #d0c0a0 100%);">
+        <span class="icon" style="font-size:2em; opacity:0.25;">✏️</span>
+        <span class="stamp">速写/文字</span>
+        <span class="date">1938.3.06</span>
+      </div>
+      <div class="photo-info">
+        <div class="title">沅陵家书·行军记述</div>
+        <div class="desc">1938年3月6日，闻一多在沅陵辰阳驿给父母写信，详述途中饮食起居："每日六时起床，草草盥漱，即进早餐，在不能下咽之状况下必须吞干饭两碗……前五日皆在农舍地上铺稻草过宿，往往与鸡鸭犬豕同堂而卧。"此信为最生动的行军文字影像。</div>
+        <div class="source"><strong>出处：</strong>闻一多家书原文 · 《闻一多全集》</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 摄影者考证 -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">附</div>
+    <div class="section-title">摄影者与相机考证</div>
+  </div>
+  <div class="collection-info">
+    <h3>已知携带相机者 <span class="badge">考证</span></h3>
+    <p><strong>曾昭抡</strong> — 北大化学系教授，旅行团辅导委员会成员。据多方记载，曾昭抡带了一台相机，是沿途拍照最多的人之一。他走路一丝不苟，每遇上下坡必沿公路走之字形，被评为"全团走路最多的团员"。</p>
+    <p><strong>李珍焕</strong> — 北大数学系学生，1935年入学。他保存了67张珍贵照片，记录了旅行团赴昆明全过程。这批照片2009年由其养女捐赠给南开大学，是现存最完整的私人影像收藏。</p>
+    <p><strong>其他可能携带相机者</strong> — 据杨式德日记和向长清文章，旅行团中有数名学生携带了小型相机，但姓名难以一一考证。部分照片的拍摄者已不可考。</p>
+    <p><strong>闻一多</strong> — 未携带相机，但以速写画笔记录沿途风物，采风问俗，其文字和速写是另一形式的"影像"。</p>
+  </div>
+</div>
+
+<!-- 统计 -->
+<div class="collection-info">
+  <h3>本册统计</h3>
+  <div class="stat">
+    <div class="stat-item">
+      <div class="num">6</div>
+      <div class="label">主题专辑</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">22</div>
+      <div class="label">已编目影像条目</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">3</div>
+      <div class="label">主要馆藏来源</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">68</div>
+      <div class="label">行程天数</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  <p>湘黔滇旅行团影像目录册 · 2026年编</p>
+  <div class="quote">"诸君走了这么多的路，更多地认识了我们的内地，我们的农村，我们的国家。"<br>—— 朱自清</div>
+  <p>本册为影像史料索引，非照片原件展示<br>原始照片分藏于西南联大博物馆、南开大学档案馆等机构<br>如需查阅原件，请联系相关馆藏机构</p>
+</div>
+
+</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+<footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # 一丁的文字簿
 
-个人博客（纯静态站点，无构建步骤）。
+个人博客（纯静态站点，无构建步骤）。参考 jamesclear.com 的版式：首页按分类列文章，另有"书架"推荐页。
 
 GitHub 仓库：https://github.com/oneding/yiding-blog
 
@@ -19,6 +19,5 @@ GitHub 仓库：https://github.com/oneding/yiding-blog
 
 本仓库只放构建产物（纯静态 HTML），生成脚本与 markdown 源文留在本机工作区，不随仓库发布。
 
-1. 在工作区按 `maugham1919/part*.md` 的约定写好 markdown（`# 书名`、`## ——副标题`、`> 题记`、`## 第X章`、`:: 考辨卡片` 等语法）。
-2. 打开本机 `blog/build_blog.py`，在 `ARTICLES` 列表里加一条（slug、日期、tag、md 路径），**放在列表最前面**（首页按此顺序排列，新文章在前）。
-3. 运行 `python blog/build_blog.py`，把重新生成的 `blog/site/` 内容提交并推送，Vercel 会自动重新部署。
+1. 新写 md：按 `maugham1919/part*.md` 的约定（`# 书名`、`## ——副标题`、`> 题记`、`## 第X章`、`:: 考辨卡片`），加入 `build_blog.py` 的 `MD_ARTICLES`；已有成品 HTML 则加入 `RAW_POSTS`（图片需内嵌 base64，文件自包含）。
+2. 运行 `python blog/build_blog.py`，把重新生成的 `blog/site/` 提交并推送，Vercel 会自动重新部署。

@@ -388,7 +388,7 @@ h2.sec-h:first-child{margin-top:0}
   html.pdfmode body{background:transparent!important}
   html.pdfmode .sheet{background:transparent!important;box-shadow:none!important}
 }
-</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>大江东去——苏东坡作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>大江东去——苏东坡作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article><div class="rawdoc">
 <div class="progress" id="bar"></div>
 <aside class="sidebar" id="sidebar"><div class="sb-head">目　录</div><ul class="sb-list"><li class="s-pre"><a href="#pub-note">出版说明</a></li><li class="s-pre"><a href="#preface">序：一路往南，一路做大</a></li><li class="s-part"><a href="#part1">第一编　其人：眉山苏轼</a></li><li class="s-1"><a href="#bio1">一、眉山：三苏出蜀</a></li><li class="s-1"><a href="#bio2">二、凤翔：初入仕途与第一次别离</a></li><li class="s-1"><a href="#bio3">三、熙宁：与王安石的时代之争</a></li><li class="s-1"><a href="#bio4">四、杭州、密州、徐州、湖州：八年外任</a></li><li class="s-1"><a href="#bio5">五、乌台诗案：一百三十天的死囚</a></li><li class="s-1"><a href="#bio6">六、黄州：东坡居士的五年</a></li><li class="s-1"><a href="#bio7">七、元祐：还朝、争斗与再出</a></li><li class="s-1"><a href="#bio8">八、绍圣：惠州与儋州</a></li><li class="s-1"><a href="#bio9">九、北归：问汝平生功业</a></li><li class="s-1"><a href="#bio10">十、苏轼其人：诗、词、文、书、画</a></li><li class="s-1"><a href="#chron">苏轼大事年表</a></li><li class="s-part"><a href="#part2">第二编　出蜀与凤翔</a></li><li class="s-part"><a href="#part3">第三编　熙宁外任：通判杭州</a></li><li class="s-part"><a href="#part4">第四编　密州·徐州·湖州</a></li><li class="s-part"><a href="#part5">第五编　乌台诗案与黄州</a></li><li class="s-part"><a href="#part6">第六编　元祐还朝与再守杭州</a></li><li class="s-part"><a href="#part7">第七编　惠州·儋州·北归</a></li><li class="s-part"><a href="#doubt">附录一　存疑辨正</a></li><li class="s-part"><a href="#corp">附录二　苏轼作品总目</a></li><li class="s-part"><a href="#catalog">附录三　未收作品举要</a></li><li class="s-part"><a href="#frag">附录四　名句辑录</a></li><li class="s-part"><a href="#refs">附录五　主要参考书目</a></li><li class="s-part"><a href="#allw">附录六　本书所选一百件作品总表</a></li><li class="s-part"><a href="#epilogue">结语：大江东去</a></li></ul></aside>
 <div class="fabs">
@@ -441,7 +441,48 @@ h2.sec-h:first-child{margin-top:0}
   }
 })();
 </script>
-</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+</div><script>
+(function(){
+  if(/[?&]pdfv=1/.test(location.search)){ document.documentElement.classList.add('pdfmode'); }
+  if(/[?&]only=front/.test(location.search)){
+    var el=document.getElementById('part1');
+    while(el){ var nx=el.nextElementSibling; el.parentNode.removeChild(el); el=nx; }
+  }
+  var bar=document.getElementById('bar'), sb=document.getElementById('sidebar');
+  document.getElementById('tocBtn').onclick=function(){ sb.classList.toggle('open'); };
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement;
+    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';
+  });
+  document.getElementById('printBtn').onclick=function(){
+    toast('即将打开打印窗口 → 目标选择「另存为 PDF」，并勾选「背景图形」');
+    setTimeout(function(){ window.print(); },420);
+  };
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.sb-list a')){ sb.classList.remove('open'); }
+  });
+  var links=[].slice.call(document.querySelectorAll('.sb-list a'));
+  var map={};
+  links.forEach(function(a){ var id=a.getAttribute('href').slice(1); if(id){(map[id]=map[id]||[]).push(a);} });
+  var targets=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          (map[en.target.id]||[]).forEach(function(a){a.classList.add('active');});
+        }
+      });
+    },{rootMargin:'-15% 0px -75% 0px'});
+    targets.forEach(function(t){io.observe(t);});
+  }
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(window.__tt);window.__tt=setTimeout(function(){t.classList.remove('show');},3400);
+  }
+})();
+</script></article><a class="back" href="../index.html">← 返回文章列表</a></main>
 <footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
 </body>
 </html>

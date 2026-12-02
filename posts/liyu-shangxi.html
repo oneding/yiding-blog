@@ -387,7 +387,7 @@ h2.sec-h:first-child{margin-top:0}
   html.pdfmode body{background:transparent!important}
   html.pdfmode .sheet{background:transparent!important;box-shadow:none!important}
 }
-</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>一江春水向东流——南唐后主李煜作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>一江春水向东流——南唐后主李煜作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article><div class="rawdoc">
 <div class="progress" id="bar"></div>
 <aside class="sidebar" id="sidebar"><div class="sb-head">目　录</div><ul class="sb-list"><li class="s-pre"><a href="#pub-note">出版说明</a></li><li class="s-pre"><a href="#preface">序：一个不该做皇帝的人</a></li><li class="s-part"><a href="#part1">第一编　其人：南唐后主李煜</a></li><li class="s-1"><a href="#bio1">一、七夕而生，重瞳之子</a></li><li class="s-1"><a href="#bio2">二、二十五岁，仓促即位的国主</a></li><li class="s-1"><a href="#bio3">三、十年苟安，一步步退到悬崖</a></li><li class="s-1"><a href="#bio4">四、金陵城破：四十年来家国</a></li><li class="s-1"><a href="#bio5">五、汴京三年：违命侯与陇西郡公</a></li><li class="s-1"><a href="#bio6">六、死于七夕：一江春水向东流</a></li><li class="s-1"><a href="#bio7">七、李煜其人：词人、书家、画者与信徒</a></li><li class="s-1"><a href="#chron">南唐后主李煜大事年表</a></li><li class="s-part"><a href="#part2">第二编　其词（上）：江南岁月</a></li><li class="s-part"><a href="#part3">第二编　其词（下）：汴京囚居</a></li><li class="s-part"><a href="#part4">第三编　诗与文</a></li><li class="s-1"><a href="#frag">附：残句辑佚</a></li><li class="s-part"><a href="#part5">第四编　存疑辨正</a></li><li class="s-part"><a href="#appx1">附录一　李煜作品总目</a></li><li class="s-part"><a href="#appx2">附录二　主要参考书目</a></li><li class="s-part"><a href="#epilogue">结语：一江春水向东流</a></li></ul></aside>
 <div class="fabs">
@@ -440,7 +440,48 @@ h2.sec-h:first-child{margin-top:0}
   }
 })();
 </script>
-</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+</div><script>
+(function(){
+  if(/[?&]pdfv=1/.test(location.search)){ document.documentElement.classList.add('pdfmode'); }
+  if(/[?&]only=front/.test(location.search)){
+    var el=document.getElementById('part1');
+    while(el){ var nx=el.nextElementSibling; el.parentNode.removeChild(el); el=nx; }
+  }
+  var bar=document.getElementById('bar'), sb=document.getElementById('sidebar');
+  document.getElementById('tocBtn').onclick=function(){ sb.classList.toggle('open'); };
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement;
+    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';
+  });
+  document.getElementById('printBtn').onclick=function(){
+    toast('即将打开打印窗口 → 目标选择「另存为 PDF」，并勾选「背景图形」');
+    setTimeout(function(){ window.print(); },420);
+  };
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.sb-list a')){ sb.classList.remove('open'); }
+  });
+  var links=[].slice.call(document.querySelectorAll('.sb-list a'));
+  var map={};
+  links.forEach(function(a){ var id=a.getAttribute('href').slice(1); if(id){(map[id]=map[id]||[]).push(a);} });
+  var targets=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          (map[en.target.id]||[]).forEach(function(a){a.classList.add('active');});
+        }
+      });
+    },{rootMargin:'-15% 0px -75% 0px'});
+    targets.forEach(function(t){io.observe(t);});
+  }
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(window.__tt);window.__tt=setTimeout(function(){t.classList.remove('show');},3400);
+  }
+})();
+</script></article><a class="back" href="../index.html">← 返回文章列表</a></main>
 <footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
 </body>
 </html>

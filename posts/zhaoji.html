@@ -388,7 +388,7 @@ h2.sec-h:first-child{margin-top:0}
   html.pdfmode body{background:transparent!important}
   html.pdfmode .sheet{background:transparent!important;box-shadow:none!important}
 }
-</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>瑞鹤无声——宋徽宗赵佶作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article>
+</style><main class="article"><div class="head"><div class="meta">2026-10-06 · 作品赏析</div><h1>瑞鹤无声——宋徽宗赵佶作品赏析（图文典藏版）</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article><div class="rawdoc">
 <div class="progress" id="bar"></div>
 <aside class="sidebar" id="sidebar"><div class="sb-head">目　录</div><ul class="sb-list"><li class="s-pre"><a href="#pub-note">出版说明</a></li><li class="s-pre"><a href="#preface">序：群鹤飞来之后的十四年</a></li><li class="s-part"><a href="#part1">第一编　其人：端王赵佶</a></li><li class="s-1"><a href="#bio1">一、生于元丰：神宗的第十一子</a></li><li class="s-1"><a href="#bio2">二、端王：一个不打算当皇帝的王爷</a></li><li class="s-1"><a href="#bio3">三、元符三年的那场争立</a></li><li class="s-1"><a href="#bio4">四、崇宁：党人碑与花石纲</a></li><li class="s-1"><a href="#bio5">五、大观政和：道君皇帝的诞生</a></li><li class="s-1"><a href="#bio6">六、艮岳：一座把帝国压垮的假山</a></li><li class="s-1"><a href="#bio7">七、宣和：海上之盟与最后的豪赌</a></li><li class="s-1"><a href="#bio8">八、靖康：从艮岳到五国城</a></li><li class="s-1"><a href="#bio9">九、五国城：最后八年</a></li><li class="s-1"><a href="#bio10">十、瘦金体：一个人的书法</a></li><li class="s-1"><a href="#bio11">十一、画：工笔与水墨的两副面孔</a></li><li class="s-1"><a href="#bio12">十二、词：十七首背后的两种嗓子</a></li><li class="s-1"><a href="#bio13">十三、《宣和书谱》与《宣和画谱》</a></li><li class="s-1"><a href="#bio14">十四、他到底是怎样一个人</a></li><li class="s-1"><a href="#chron">宋徽宗大事年表</a></li><li class="s-part"><a href="#part2">第二编　汴京词笔</a></li><li class="s-part"><a href="#part3">第三编　宣和御题</a></li><li class="s-part"><a href="#part4">第四编　宫苑清供</a></li><li class="s-part"><a href="#part5">第五编　北狩绝唱</a></li><li class="s-part"><a href="#doubt">附录一　存疑辨正</a></li><li class="s-part"><a href="#corp">附录二　宋徽宗存世作品梳理</a></li><li class="s-part"><a href="#catalog">附录三　未收作品举要</a></li><li class="s-part"><a href="#frag">附录四　名句辑录</a></li><li class="s-part"><a href="#refs">附录五　主要参考书目</a></li><li class="s-part"><a href="#allw">附录六　本书所选五十件作品总表</a></li><li class="s-part"><a href="#epilogue">结语：白纸黑字</a></li></ul></aside>
 <div class="fabs">
@@ -441,7 +441,48 @@ h2.sec-h:first-child{margin-top:0}
   }
 })();
 </script>
-</article><a class="back" href="../index.html">← 返回文章列表</a></main>
+</div><script>
+(function(){
+  if(/[?&]pdfv=1/.test(location.search)){ document.documentElement.classList.add('pdfmode'); }
+  if(/[?&]only=front/.test(location.search)){
+    var el=document.getElementById('part1');
+    while(el){ var nx=el.nextElementSibling; el.parentNode.removeChild(el); el=nx; }
+  }
+  var bar=document.getElementById('bar'), sb=document.getElementById('sidebar');
+  document.getElementById('tocBtn').onclick=function(){ sb.classList.toggle('open'); };
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement;
+    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+'%';
+  });
+  document.getElementById('printBtn').onclick=function(){
+    toast('即将打开打印窗口 → 目标选择「另存为 PDF」，并勾选「背景图形」');
+    setTimeout(function(){ window.print(); },420);
+  };
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.sb-list a')){ sb.classList.remove('open'); }
+  });
+  var links=[].slice.call(document.querySelectorAll('.sb-list a'));
+  var map={};
+  links.forEach(function(a){ var id=a.getAttribute('href').slice(1); if(id){(map[id]=map[id]||[]).push(a);} });
+  var targets=Object.keys(map).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          (map[en.target.id]||[]).forEach(function(a){a.classList.add('active');});
+        }
+      });
+    },{rootMargin:'-15% 0px -75% 0px'});
+    targets.forEach(function(t){io.observe(t);});
+  }
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;t.classList.add('show');
+    clearTimeout(window.__tt);window.__tt=setTimeout(function(){t.classList.remove('show');},3400);
+  }
+})();
+</script></article><a class="back" href="../index.html">← 返回文章列表</a></main>
 <footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
 </body>
 </html>

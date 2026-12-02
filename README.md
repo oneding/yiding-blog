@@ -2,6 +2,8 @@
 
 个人博客（纯静态站点，无构建步骤）。
 
+GitHub 仓库：https://github.com/oneding/yiding-blog
+
 ## 本地预览
 
 直接用浏览器打开 `index.html`，或：

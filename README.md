@@ -1,6 +1,6 @@
 # 一丁的文字簿
 
-个人博客（纯静态站点，无构建步骤）。参考 jamesclear.com 的版式：首页按分类列文章，另有"书架"推荐页。
+个人博客（纯静态站点，无构建步骤）。参考 jamesclear.com 的版式：首页按分类列文章，另有"书架"推荐页与"案例集"页。
 
 GitHub 仓库：https://github.com/oneding/yiding-blog
 

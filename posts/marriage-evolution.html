@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>婚姻的起源与演化——从原始群到一夫一妻制 · 一丁的文字簿</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div class="in"><a class="logo" href="../index.html">一丁的文字簿<span class="dot">.</span></a><nav><a href="../index.html" class="on">文 章</a><a href="../books.html">书 架</a><a href="../cases.html">案 例</a><a href="../about.html">关 于</a></nav></div></header>
+<style>
+.rawdoc{font-size:17px;line-height:1.95;color:var(--ink)}
+.rawdoc p{text-indent:0 !important;text-align:justify;margin:0 0 18px}
+.rawdoc strong{font-weight:700;color:var(--ink)}
+.rawdoc em{font-style:normal;color:var(--red);font-weight:600}
+.rawdoc a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(140,43,38,.3)}
+.rawdoc a:hover{border-bottom-color:var(--red)}
+.rawdoc .sec-head{display:flex;align-items:baseline;gap:12px;margin:56px 0 6px}
+.rawdoc .sec-num{font-size:13px;color:var(--red);font-weight:700;letter-spacing:.18em}
+.rawdoc h2{font-size:23px;margin:0;letter-spacing:.05em;padding-bottom:10px;border-bottom:1px solid var(--line);position:relative;font-weight:700;line-height:1.4}
+.rawdoc h2::before{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:3px;background:var(--red)}
+.rawdoc .sec-lead{font-size:15.5px;color:var(--ink2);margin:10px 0 24px;padding-bottom:16px;border-bottom:1px dotted var(--line)}
+.rawdoc h3{font-size:19px;margin:36px 0 14px;padding-left:14px;border-left:3px solid var(--gold);line-height:1.5;font-weight:700;letter-spacing:.04em}
+.rawdoc h3::before{display:none}
+.rawdoc h4{font-size:16px;margin:20px 0 8px;color:var(--red);font-weight:700}
+.rawdoc ul,.rawdoc ol.body-list{padding-left:1.3em;margin:0 0 18px}
+.rawdoc li{margin-bottom:9px;line-height:1.9}
+.rawdoc .lead-p{font-size:17.5px;line-height:2}
+.rawdoc .abstract{background:var(--paper2);border:1px solid var(--line);border-top:3px solid var(--red);padding:22px 24px;margin:24px 0}
+.rawdoc .abstract h3{margin:0 0 12px;font-size:18px;border:0;padding:0;color:var(--red)}
+.rawdoc .abstract ol{margin:0;padding-left:1.3em}
+.rawdoc .abstract li{margin-bottom:10px;font-size:15.5px;line-height:1.85}
+.rawdoc .callout{background:rgba(140,43,38,.05);border-left:3px solid var(--red);padding:16px 20px;margin:22px 0;font-size:15.5px}
+.rawdoc .callout .label,.rawdoc .debate .label{display:block;font-size:12px;letter-spacing:.16em;font-weight:700;color:var(--red);margin-bottom:6px}
+.rawdoc .debate{background:rgba(168,134,60,.08);border-left:3px solid var(--gold);padding:16px 20px;margin:22px 0;font-size:15.5px}
+.rawdoc .debate .label{color:var(--gold)}
+.rawdoc .quote{font-size:17px;line-height:1.95;border-left:2px solid var(--gold);padding:6px 0 6px 20px;margin:22px 0;color:var(--ink2)}
+.rawdoc .quote cite{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-style:normal}
+.rawdoc .figure{background:var(--paper2);border:1px solid var(--line);padding:20px 22px 14px;margin:26px 0}
+.rawdoc .figure .fig-title{font-size:16px;font-weight:700;margin-bottom:4px;color:var(--red)}
+.rawdoc .figure .fig-sub{font-size:13px;color:var(--ink2);margin-bottom:16px}
+.rawdoc .figure figcaption{font-size:12.5px;color:var(--ink2);margin-top:14px;line-height:1.7;border-top:1px solid var(--line);padding-top:10px}
+.rawdoc .grid2,.rawdoc .grid3{display:grid;grid-template-columns:1fr;gap:12px;margin:20px 0}
+.rawdoc .card{background:var(--paper);border:1px solid var(--line);padding:15px 18px}
+.rawdoc .card .cm{font-size:11.5px;letter-spacing:.12em;color:var(--gold);font-weight:700;margin-bottom:5px}
+.rawdoc .card .ct{font-size:16px;font-weight:700;margin-bottom:6px;color:var(--red)}
+.rawdoc .card p{font-size:14.5px;line-height:1.8;margin:0;color:var(--ink2)}
+.rawdoc table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px}
+.rawdoc th,.rawdoc td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;line-height:1.75}
+.rawdoc th{background:var(--paper2);color:var(--red);font-weight:700}
+.rawdoc tbody tr:nth-child(even){background:rgba(245,240,228,.45)}
+.rawdoc .stat-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0}
+.rawdoc .stat{background:var(--paper2);border:1px solid var(--line);padding:13px 10px;text-align:center}
+.rawdoc .stat .v{font-size:23px;font-weight:700;color:var(--red);line-height:1.3}
+.rawdoc .stat .l{font-size:12.5px;color:var(--ink2);margin-top:4px;line-height:1.55}
+.rawdoc .bar-row{display:grid;grid-template-columns:80px 1fr 96px;align-items:center;gap:10px;margin-bottom:11px;font-size:13px}
+.rawdoc .bar-track{background:#e8e0cf;height:20px;border-radius:2px;overflow:hidden}
+.rawdoc .bar-fill{height:100%;background:var(--red);display:flex;align-items:center;padding-left:7px;color:#fff;font-size:11px;font-weight:700}
+.rawdoc .bar-fill.t2{background:var(--gold)}
+.rawdoc .bar-val{text-align:right;color:var(--ink2);font-size:12.5px}
+.rawdoc .pill{display:inline-block;padding:1px 8px;border-radius:12px;font-size:11px;font-weight:700;background:rgba(168,134,60,.15);color:var(--gold);margin-left:4px}
+.rawdoc .refs{font-size:14px;color:var(--ink2)}
+.rawdoc .refs li{margin-bottom:10px;line-height:1.8}
+.rawdoc .refs .src{color:var(--ink2);font-size:12.5px}
+.rawdoc .b-tl{border-left:2px solid var(--line);margin:0 0 4px 8px;padding-left:20px}
+.rawdoc .b-tl-i{position:relative;margin-bottom:18px}
+.rawdoc .b-tl-i:last-child{margin-bottom:0}
+.rawdoc .b-tl-n{position:absolute;left:-31px;top:2px;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-size:11px;text-align:center;line-height:20px;font-weight:700}
+.rawdoc .b-tl-h{font-size:16px;font-weight:700;color:var(--ink)}
+.rawdoc .b-tl-h em{font-size:12.5px;color:var(--ink2);font-weight:400;margin-left:8px}
+.rawdoc .b-tl-m{font-size:14px;color:var(--ink2);margin-top:2px;line-height:1.75}
+.rawdoc .b-tl-t{font-size:12.5px;color:var(--gold);margin-top:2px}
+.rawdoc .b-drv-grid{display:grid;grid-template-columns:1fr;gap:9px}
+.rawdoc .b-drv-c{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--red);padding:11px 14px;font-size:14px;color:var(--ink2);line-height:1.7}
+.rawdoc .b-drv-c span{display:block;font-weight:700;color:var(--ink);margin-bottom:2px;font-size:14.5px}
+.rawdoc .b-drv-c .b-d2{border-left-color:var(--gold)}
+.rawdoc .b-drv-c .b-d3{border-left-color:var(--red)}
+.rawdoc .b-drv-c .b-d1{border-left-color:var(--red)}
+.rawdoc .b-drv-a{text-align:center;font-size:12.5px;color:var(--gold);letter-spacing:.08em;margin:12px 0}
+.rawdoc .b-drv-core{background:var(--red);color:#fff;padding:16px 18px;text-align:center;font-weight:700;font-size:15.5px;line-height:1.7}
+.rawdoc .b-drv-core small{display:block;font-size:12px;font-weight:400;margin-top:6px;opacity:.9}
+.rawdoc .b-drv-foot{background:rgba(168,134,60,.1);border:1px solid var(--line);padding:12px 16px;text-align:center;font-size:13.5px;color:var(--ink2)}
+</style><main class="article"><div class="head"><div class="meta">2026-12-25 · 历史纪实</div><h1>婚姻的起源与演化——从原始群到一夫一妻制</h1></div><style>.rawdoc p{text-indent:2em;text-align:justify}</style><article><div class="rawdoc">
+<div class="rawdoc">
+
+<!-- ================= 导读 ================= -->
+<section id="s0">
+  <div class="sec-head"><span class="sec-num">00</span><h2>导读与核心结论</h2></div>
+  <p class="sec-lead">先把一个最容易误入的念头放掉：婚姻不是"爱情的古老外壳"，也不是从"混乱"走向"文明"的单线进步史。</p>
+
+  <p class="lead-p">如果把人类历史压缩成一句话：<strong>婚姻是一套把「性、生育、劳动、财产与亲属联盟」打包成可预期秩序的社会技术。</strong>它既扎根于灵长类的配对本能与合作育幼，又反复被生产方式、剩余产品、继承焦虑、国家法律和宗教伦理重新塑形。今天被视为"天经地义"的一夫一妻制，在时间长河里其实是相当晚近、且需要强力规范才得以维持的一种制度安排。</p>
+
+  <div class="abstract">
+    <h3>五个核心判断</h3>
+    <ol>
+      <li><strong>婚姻不是生物本能，而是文化制度。</strong>人类兼有"长期配对纽带"与"多偶倾向"两套演化遗产；究竟落实为哪种婚姻形态，主要由生态与经济结构决定。</li>
+      <li><strong>外婚制早于氏族，母系制真实存在但并非普遍必经。</strong>2025 年《Nature》对山东傅家遗址的古 DNA 研究，首次以分子遗传学实证了 4750 年前的两个母系氏族；但"母系→父系"的单线序列在当代考古学中已被修正为多路径模型。</li>
+      <li><strong>父权制与一夫一妻制的真正转折点，是剩余产品与私有继承。</strong>当土地、牲畜、工具与身份可以积累并传给后代，"确认生父"就从生物学问题变成了法律与性规训问题。</li>
+      <li><strong>一夫一妻制最初不是"女性解放"，而是"男性之间的平等契约"。</strong>它以限制优势男性的多妻特权换取阶层内稳定，长期同时伴随对女性贞节、财产权与人身权的约束；直到近代女权、工业化与法律改革，才逐步转向平等伴侣关系。</li>
+      <li><strong>它之所以扩散全球，靠的是群体竞争优势与制度强制，而非本性。</strong>跨文化统计显示约 85% 的已知社会曾允许一夫多妻，而规范性一夫一妻通过降低男性竞争、提高父投资和家庭稳定，在群际竞争中胜出，并由宗教与国家法固化。</li>
+    </ol>
+  </div>
+
+  <div class="callout">
+    <span class="label">概念澄清 · 四个不能混用的词</span>
+    <strong>性关系</strong>（mating）是生物行为；<strong>婚姻</strong>（marriage）是被社会或法律承认的配偶契约与权利分配；<strong>家庭</strong>（family/household）是共同居住、生产与抚育的单位；<strong>配偶制</strong>（marriage system）是允许配偶数量的规范（单偶、一夫多妻、一妻多夫、群婚等）。二者不必重合：允许一夫多妻的社会里，绝大多数人事实上仍是一夫一妻；形式一夫一妻的社会里，也可能长期存在妾、情妇与事实多偶。
+  </div>
+</section>
+
+<!-- ================= 时间轴 ================= -->
+<section id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><h2>演化总览：一条时间轴</h2></div>
+  <p class="sec-lead">以下年代为大致区间，且各地差异极大；"阶段"是分析模型，不是全球统一发生的先后次序。</p>
+
+  <div class="figure">
+    <div class="fig-title">人类婚姻与家庭形态的宏观演化</div>
+    <div class="fig-sub">按宏观阶段纵向排列，每阶段标注关键技术与制度变量</div>
+    <div class="b-tl">
+<div class="b-tl-i"><span class="b-tl-n">1</span><div><div class="b-tl-h">原始游团 <em>~300万–1万年前</em></div><div class="b-tl-m">配对纽带＋灵活结合 · 外婚制萌芽 · 无私产</div><div class="b-tl-t">驱动：合作育幼</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">2</span><div><div class="b-tl-h">母系氏族 <em>~1万–4500年前（局部）</em></div><div class="b-tl-m">锄耕 · 母居 · 对偶婚 · 子女归母系 · 舅权</div><div class="b-tl-t">驱动：定居／女性锄耕</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">3</span><div><div class="b-tl-h">父系转向 <em>~5000–2000年前</em></div><div class="b-tl-m">犁耕 · 畜牧 · 剩余产品 · 私有继承 · 父居 · 贞节</div><div class="b-tl-t">驱动：犁耕／牲畜／金属</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">4</span><div><div class="b-tl-h">早期文明 <em>约公元前3000–公元500年</em></div><div class="b-tl-m">宗法／罗马法／教会法 · 一夫一妻多妾与多妻并存</div><div class="b-tl-t">驱动：城市／文字／法典</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">5</span><div><div class="b-tl-h">规范单偶制 <em>16–19世纪</em></div><div class="b-tl-m">宗教＋国家法强制 · 禁止重婚 · 不可离异</div><div class="b-tl-t">驱动：教会／民族国家</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">6</span><div><div class="b-tl-h">现代平等婚姻 <em>20世纪</em></div><div class="b-tl-m">婚姻自由 · 男女平等 · 避孕 · 女权 · 民法典</div><div class="b-tl-t">驱动：工业化／避孕药</div></div></div>
+<div class="b-tl-i"><span class="b-tl-n">7</span><div><div class="b-tl-h">当代 <em>21世纪</em></div><div class="b-tl-m">晚婚 · 去制度化 · 多元家庭形态</div><div class="b-tl-t">驱动：城市化／个体化</div></div></div>
+</div>
+    <figcaption>说明：母系氏族并非所有文明的必经阶段；一夫多妻与一夫一妻在数千年文明史中长期并存，且"法律允许"与"事实实行"要分开看。</figcaption>
+  </div>
+</section>
+
+<!-- ================= 第一章 ================= -->
+<section id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><h2>一、起点：灵长类遗产与原始游团</h2></div>
+  <p class="sec-lead">人类不是从"自由乱交"起步，也不是天生"从一而终"。我们的起点是一套矛盾而富有弹性的混合遗产。</p>
+
+  <h3>1. 我们继承了两套相反的冲动</h3>
+  <p>把人类与近亲灵长类对照，会立刻看到一张不那么"浪漫"的图谱：黑猩猩与倭黑猩猩多为多雄多雌的混交群体，父权不确定；大猩猩是一雄多雌的后宫制；而长臂猿等小型猿类则接近严格单偶。人类落在中间地带——<strong>既有形成长期配对纽带（pair bond）的生理基础，又保留着雄性争取额外配偶的演化倾向</strong>。</p>
+  <p>人类之所以独特，关键在于<em>合作育幼（cooperative breeding）</em>：人类婴儿出生时极度早熟无助、哺乳期长、学习期漫长，单个母亲难以独自抚养至独立。母亲需要父亲、祖父母、兄姐乃至整个群体的持续投入。在这种选择压力下，稳定的异性协作关系被强烈奖励；同时，女性隐蔽排卵与可能的多重交配策略，也让绝对的父权确认在漫长史前时代难以实现。于是，"结伴"与"多偶"长期共存，直到文化制度介入裁决。</p>
+
+  <div class="grid3">
+    <div class="card"><div class="cm">生物底层</div><div class="ct">配对纽带</div><p>催产素、加压素与奖赏系统支持长期依恋；父亲投资显著提高后代存活率。</p></div>
+    <div class="card"><div class="cm">生物底层</div><div class="ct">适度多偶倾向</div><p>雄性在资源与地位差异下仍倾向扩大配偶数；这不是"道德缺陷"，而是演化遗留。</p></div>
+    <div class="card"><div class="cm">社会发明</div><div class="ct">外婚制</div><p>禁止族内婚配，把性转化为群体之间的联盟与交换，是婚姻成为"制度"的第一步。</p></div>
+  </div>
+
+  <h3>2. 外婚制：婚姻第一次成为"政治"</h3>
+  <p>在游团（band）与氏族层面，最具革命性的发明不是"结婚仪式"，而是<strong>外婚制（exogamy）</strong>：禁止与本群体内部成员婚配。它同时解决了三个问题：其一，降低近亲繁殖的遗传风险；其二，把两个原本陌生的血缘群体联结为姻亲，形成互助、共享资源与调解冲突的通道；其三，把男性之间的性竞争从群体内部导流到外部，减少内耗。列维-斯特劳斯的"联盟理论"进一步指出，婚姻本质上是<em>女性作为交换物在群体间流动的互惠体系</em>——这一表述带有结构主义的冷峻，却精准点出了早期婚姻与"爱情"几乎无关。</p>
+
+  <h3>3. 原始游团里到底有没有"婚姻"？</h3>
+  <p>对现存的狩猎采集群体（如昆申人、哈扎人、因纽特人等）的民族志观察显示：结合关系普遍灵活、非正式，配偶可随季节、资源与协商而变动；没有仪式化的"所有权转移"，也没有稳定的家庭私有财产；孩子往往由母亲及其身边的多位成年照料者共同抚养，生父身份的社会意义远不如后世。资源共有、平均分配、极少可继承的财富，使"独占一个配偶并传给后代"既无必要、也无可能。</p>
+
+  <div class="debate">
+    <span class="label">学术争议 · "群婚／乱婚"是事实还是推论？</span>
+    19 世纪摩尔根在《古代社会》中，依据夏威夷式亲属称谓推断人类经历过"血缘婚""普那路亚群婚"等阶段，恩格斯在《家庭、私有制和国家的起源》中继承了这一框架。但 20 世纪以来，博厄斯学派、罗维（Robert Lowie）等人类学家指出：<strong>亲属称谓可以反映分类逻辑，不能反推出历史上的实际性关系</strong>；把民族志中的个别案例排成全人类必经的进化阶梯，属于单线进化论的先验构造。今天的共识是：早期结合高度灵活，但"群婚"作为严格制度阶段并未被实证。
+  </div>
+</section>
+
+<!-- ================= 第二章 ================= -->
+<section id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><h2>二、母系氏族：知母不知父</h2></div>
+  <p class="sec-lead">母系社会曾长期是教科书里的"必经阶段"，也曾被质疑为纯理论虚构。2025 年，古 DNA 给出了第一个硬证据。</p>
+
+  <h3>1. 为什么母系组织会在定居农业早期出现</h3>
+  <p>母系氏族（matriclan）指<strong>按母系血缘界定成员资格、财产与葬地，子女归属母亲所在氏族</strong>的组织形态。它的可行性来自几项具体的生计条件：</p>
+  <ul>
+    <li><strong>血缘确定性不对称：</strong>在相对稳定但父权尚未制度化的条件下，"谁生的孩子"可由分娩直接确认，"谁是生父"无法确证。母系是唯一可靠的谱系骨架。</li>
+    <li><strong>女性在早期锄耕农业中的核心生产地位：</strong>块茎、谷物种植与采集、家务加工多由女性承担，女性掌握主要食物供给与生产工具，形成经济上的自立与话语权。</li>
+    <li><strong>母居制（matrilocality）的协作收益：</strong>女性留在出生的村落，与母亲、姐妹、外祖母共同劳作与育儿；男性婚后"外来"，群体内部的资源竞争与代际冲突较低。</li>
+    <li><strong>外婚制与氏族边界：</strong>两个母系氏族互相通婚而各自延续，婚姻成为联结氏族的纽带，却不拆分任何一个氏族的财产与人口。</li>
+  </ul>
+  <p>相应地，婚姻形态多为<strong>对偶婚</strong>（一男一女相对稳定但结合松散，双方可解除，子女仍属母系），或更松散的"访问婚"；男性对子女的责任常由<em>母舅（母亲的兄弟）</em>而非生父承担，人类学称为"舅权（avunculate）"。中国西南摩梭人的走婚常被拿来类比，但需谨慎：它是当代活态社会，不能等同于史前母系制的完整复刻。</p>
+
+  <h3>2. 决定性的实证：山东广饶傅家遗址</h3>
+  <p>长期以来，国际学界对"史前是否存在母系社会"存有重大分歧：此前已发表的全部古 DNA 结果几乎都指向父系组织，母系遗传学线索最早只追溯到欧洲铁器时代。2025 年 6 月 4 日，《Nature》刊发了北京大学与山东省文物考古研究院等团队的成果，分析了距今约 4750–4500 年（公元前 2750–2500 年）大汶口文化晚期<strong>傅家遗址</strong>南北两处墓地的 60 例人骨全基因组，给出了迄今最清晰的答案：</p>
+
+  <div class="stat-row">
+    <div class="stat"><div class="v">60 例</div><div class="l">全基因组样本<br>北区 14 / 南区 46</div></div>
+    <div class="stat"><div class="v">M8a3</div><div class="l">北区线粒体单倍型<br>14 例完全一致</div></div>
+    <div class="stat"><div class="v">95.65%</div><div class="l">南区属 D5b1b<br>44/46 例且序列一致</div></div>
+    <div class="stat"><div class="v">≥250 年</div><div class="l">母系埋葬规则<br>被严格延续的时间</div></div>
+  </div>
+
+  <p>与母系的高度单一形成尖锐反差的是<strong>父系的高度混杂</strong>：南区 10 名男性分属 6 种 Y 染色体单倍型，北区 3 名男性分属 3 种不同单倍型，且相同单倍型在南北两区均有分布。这意味着男性来自不同父系、婚后进入或往来于两个氏族，而所有成员无论男女都葬于自己出生时所属的母系墓地。研究还发现跨墓地的二级亲缘关系，以及大量四至六级亲缘网络，证明两个母系氏族长期稳定通婚共存；南区超过 35% 的二次葬个体被迁回本氏族墓地，与当地一次葬者共享完全相同的 mtDNA，进一步坐实了严格的母系认同。</p>
+
+  <div class="callout">
+    <span class="label">为什么这项发现如此重要</span>
+    它是<strong>全球首次以分子人类学与遗传学证据确证史前母系社会组织</strong>，把基于亲属称谓与雕像、女性随葬品的"假说"，推进为可检验的遗传学事实，也为摩尔根、恩格斯 19 世纪提出的母系社会理论提供了来自东方的直接实证。但它证明的是<em>「母系组织真实存在过」</em>，而不是<em>「所有社会都必经母系阶段」</em>——这两句话必须分开。
+  </div>
+
+  <h3>3. 中国考古学的解释转向</h3>
+  <p>20 世纪中国史前研究长期以"母系氏族—父系氏族—部落联盟"为解释框架：1963 年《西安半坡》报告据聚落布局与墓葬，将仰韶文化早期定为"母系氏族公社繁荣期"；姜寨遗址的房屋分组与合葬墓被用于论证对偶家庭与母系家族；1974 年大汶口墓地报告则因大墓以男性为主、出现男女合葬且男性随葬品更丰，提出父权加强、母权制瓦解。</p>
+  <p>但近年研究已明显反思这一单线图式。中国社会科学院考古研究所李新伟指出：面对红山牛河梁、良渚大墓等刷新认知的发现，<strong>"母系—父系—部落联盟"这种以血缘为核心的简单序列，已难以描述复杂的史前社会演变</strong>；学界更多引入塞维斯"游团—部落—酋邦—国家"与弗雷德"平等—等级—阶层—国家"等框架，并期待更多古 DNA 证据来判定母系社会在中国史前是否为普遍现象、稳定核心家庭何时出现。</p>
+
+  <div class="debate">
+    <span class="label">必须区分：母系 ≠ 母权</span>
+    "母系（matrilineal）"指血统与财产按母方传递；"母权（matriarchal）"指女性掌握公共政治与支配权力。傅家遗址证明的是前者，并不能推出女性在氏族事务中拥有至高统治权。摩尔根与恩格斯笔下的母系氏族强调男女平等、氏族长由年长妇女担任，但现代人类学普遍认为：母系社会中常见的是<strong>女性掌握世系与土地、男性担任对外事务或仪式角色</strong>的权力分立，而非简单的"女人统治男人"。
+  </div>
+</section>
+
+<!-- ================= 第三章 ================= -->
+<section id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><h2>三、转折：农业、剩余与父权制</h2></div>
+  <p class="sec-lead">人类婚姻史上最深的一次断层，不是从"群"到"对偶"，而是从"无法积累"到"必须传给自己的儿子"。</p>
+
+  <h3>1. 技术变量改写了性别分工</h3>
+  <p>约公元前 3500 年以后，旧大陆陆续出现犁耕、畜力牵引、金属农具、灌溉系统与轮作。这些技术带来的不只是产量提升，更是<strong>劳动分工与体力优势的重新定价</strong>：与锄耕不同，重犁与畜力作业更依赖上肢力量与连续控制，男性成为主要田间劳动力；畜群、耕地、水渠、粮仓都是可积累、可计量、可占有的资产，且需要长期投入与防守。土地从"可迁移的共有资源"变成"不可移动的祖产"。</p>
+  <p>与此同时，马、战车、青铜与铁器把暴力专业化，军事组织与部落首领权力迅速男性化。剩余产品供养了不直接从事食物生产的祭司、工匠与武士，也产生了阶层分化。生产方式的每一次变动，都在抬高"男性在公共生产与暴力垄断中的位置"，并相应降低女性在生计中的不可替代性。</p>
+
+  <h3>2. 继承焦虑：一夫一妻制真正的发动机</h3>
+  <p>一旦出现可传的财产与身份（土地、畜群、官职、姓氏、宗庙祭祀权），一个新的问题便压倒一切：<strong>我辛苦积累的东西，究竟传给谁？</strong>在母系或母居条件下，一个男子的配偶所生子女不归于他，他的财产按母系规则会流向姐妹的子女或母亲的氏族。于是，父系谱系、父居制与对配偶性排他性的要求，作为一个彼此咬合的"制度包"一起登场：</p>
+  <ol class="body-list">
+    <li><strong>父系世系（patrilineality）：</strong>血统、姓氏、祭祀与继承按父方计算；</li>
+    <li><strong>父居制（patrilocality）：</strong>婚后女方迁入男方家庭或村落，劳动与生育成果留在父系共同体；</li>
+    <li><strong>性排他规训：</strong>以贞节、贞操、通奸惩罚、婚检与隔离（闺阁、面纱、缠足等）降低父权不确定性；</li>
+    <li><strong>婚姻交换：</strong>聘礼／彩礼与嫁妆把两个家庭缔结为联盟，同时把女性的生育与劳动正式"移交"给夫家；</li>
+    <li><strong>嫡庶与长幼秩序：</strong>用等级化的妻妾与子嗣排序，把继承冲突制度化、可控化。</li>
+  </ol>
+
+  <div class="quote">
+    一夫一妻制不是以自然条件为基础，而是以经济条件为基础，即以私有制财产战胜原始的自然生长的共有财产的胜利为基础。……母权制被推翻，乃是女性的具有世界历史意义的失败。
+    <cite>—— 弗里德里希·恩格斯《家庭、私有制和国家的起源》（1884）</cite>
+  </div>
+  <p>恩格斯的这一命题在 20 世纪被反复引用，也受到后续修正：他大体正确地抓住了<strong>"私有财产—父权—单偶"之间的结构性关联</strong>，但把摩尔根基于亲属称谓推演的"群婚阶段"当作史实，以及把各地路径压成单一序列，则已被后续考古与人类学证据修正。更准确的说法是：<em>当且仅当财产可积累、且父系继承成为核心议题时，对女性性自主的制度化约束与单偶规范才会被强力推动</em>；这并非所有社会的唯一路径，却是最具决定性的一条。</p>
+
+  <h3>3. 古 DNA 提供的另一半证据：父系谱系的胜出</h3>
+  <p>如果说傅家遗址让我们看见母系组织的实存，那么群体遗传学则让我们看见父系组织最终如何"改写"了人类基因组。多项研究发现，全球多个人群在<strong>约 3000–5000 年前出现显著的 Y 染色体有效群体规模急剧下降（"Y 染色体瓶颈"），而线粒体 DNA 所反映的女性有效群体规模却持续增长</strong>。换言之，同一时期，存活并留下后代的男性谱系数量大幅收缩，女性谱系却未同步收缩。</p>
+  <p>2024 年 4 月发表于《Nature Communications》的研究（Guyon 等）提出，单纯的暴力征服不足以解释这一格局，<strong>父系分支组织（patrilineal segmentary systems）与较高程度的一夫多妻制</strong>提供了更平和的机制：以共同父系祖先为纽带、彼此竞争土地与成员的父系氏族，在扩张与分化中形成"少数成功男性谱系留下大量后代、许多男性谱系断绝"的强筛选；一夫多妻制进一步放大这一效应。这与傅家遗址呈现的图景恰好构成前后对照——<em>母系氏族以共同线粒体维系、Y 染色体混杂；父系氏族则相反，以共同 Y 染色体维系、女性经婚配流入</em>。</p>
+
+  <div class="grid2">
+    <div class="card"><div class="cm">母系氏族（傅家模式）</div><div class="ct">线粒体单一 · Y 染色体多样</div><p>同墓地成员共享同一 mtDNA 单倍型，男性来自不同父系；随母而葬，女性留在本族，男性外来。</p></div>
+    <div class="card"><div class="cm">父系氏族（新石器后期以后）</div><div class="ct">Y 染色体单一 · 线粒体多样</div><p>同宗族共享父系 Y 染色体，女性经婚姻迁入；父居、父系继承、宗庙与姓氏随之固化。</p></div>
+  </div>
+
+  <h3>4. 观念上层建筑同步转身</h3>
+  <p>亲属组织翻转之后，宗教与意识形态紧随其后：祖先祭祀的对象由女祖先转向男祖先，宗庙、族谱、姓氏与"传宗接代"成为核心命题；神话与律法开始把女性的生育功能置于家族延续的框架内加以界定。婚姻由此不再只是两个人与两个家庭之间的安排，而升格为<em>连接生者、死者与未出生者的宇宙—伦理秩序</em>。</p>
+</section>
+
+<!-- ================= 第四章 ================= -->
+<section id="s5">
+  <div class="sec-head"><span class="sec-num">05</span><h2>四、文明时代：多妻与一夫一妻的博弈</h2></div>
+  <p class="sec-lead">进入文明社会后，婚姻制度并没有立刻统一为"一夫一妻"。它分化为几条路径，并在数千年里维持着"规范"与"事实"的双重张力。</p>
+
+  <h3>1. 先拆掉一个常见误解</h3>
+  <p>亨里奇、博伊德与里查森在 2012 年《皇家学会哲学汇刊 B》的经典综述中给出一组关键统计：<strong>人类学记录中约 85% 的已知社会允许男性娶多个妻子</strong>。但紧接着必须补上第二层事实：<em>在允许一夫多妻的社会里，绝大多数男性事实上只有一个妻子</em>。多偶需要资源、地位与供养能力作为门槛，只有少数富裕或有权势者能实际实行；在平等的小规模社会中，即便规范允许，成功男性往往也只多娶一房。</p>
+  <p>因此，讨论历史时必须区分三个层次：</p>
+  <table>
+    <thead><tr><th style="width:22%">层次</th><th style="width:38%">含义</th><th>典型表现</th></tr></thead>
+    <tbody>
+      <tr><td><strong>规范性单偶</strong></td><td>法律／宗教只承认一个合法配偶，重婚无效或入罪</td><td>罗马法、中世纪教会法、当代中国《民法典》</td></tr>
+      <tr><td><strong>事实性单偶</strong></td><td>制度允许多偶，但经济条件使多数人只能维持一夫一妻</td><td>多数狩猎采集社会、传统农耕社会平民阶层</td></tr>
+      <tr><td><strong>变相多偶／等级多偶</strong></td><td>名义一妻，另以妾、婢、情妇、外室等存在事实伴侣</td><td>中国古代"一夫一妻多妾制"、罗马帝国贵族与情妇制</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2. 三条文明路径的对照</h3>
+  <p>同样是农业文明与父权社会，不同文明给出的制度解法差别很大。以下对照不采用"先进／落后"的二元评判，而是看各自如何解决继承、联盟与秩序问题：</p>
+  <table>
+    <thead><tr><th style="width:18%">文明路径</th><th style="width:27%">核心制度设计</th><th style="width:27%">继承与女性地位</th><th>内在逻辑</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>希腊—罗马—基督教</strong></td>
+        <td>罗马法学家莫德斯丁定义"婚姻是一夫一妻的终身结合，神事和人事的共同关系"；共和晚期流行无夫权婚姻，双方合意即可成立，夫妻可协议或单方离婚；中世纪教会法以双方同意、不可离异、禁止重婚为原则</td>
+        <td>罗马法承认妻子与子女的法定继承权，无夫权婚姻下夫妻财产各自独立；教会法要求婚前列明寡妇抚养财产并保护妻女继承；但丈夫仍有家长权，离婚与性道德双重标准长期存在</td>
+        <td>城邦与帝国需要清晰的公民血统与财产边界；一夫一妻把每个成年男性的家庭责任固定下来，教会则把婚姻提升为不可解除的圣事</td>
+      </tr>
+      <tr>
+        <td><strong>中国宗法—律令</strong></td>
+        <td>周礼确立"同姓不婚"与嫡庶之别，婚姻"合两姓之好"、承宗庙、继后世；"七出""三不去"规范出妻；历代律令以妻为正、妾为侧，宋以后庶民纳妾渐宽，明律许"四十无子者纳妾"，清庶民纳妾几无限制</td>
+        <td>宗祧继承以嫡长子为核心，妻子无独立继承夫产之权，夫死无子由族中择嗣；妻改嫁不得带走夫家遗产，嫁妆亦受限制；夫妻刑责严重不对等（妻殴夫加重、夫殴妻减刑）</td>
+        <td>宗族是基层治理与赋役单位，婚姻的首要功能是延续父系祭祀与扩大宗族联盟；妾制为"广嗣"与等级身份提供弹性，却以女性人身依附为代价</td>
+      </tr>
+      <tr>
+        <td><strong>美索不达米亚／印度等</strong></td>
+        <td>《汉谟拉比法典》规定妻子无子等特殊条件下丈夫可另娶，且限制第二妻地位不得高于第一妻；《摩奴法典》把妻子、子女与奴隶并列为无独立财产者</td>
+        <td>女性财产权与人身权高度受限，寡妇殉葬等习俗在印度长期存在，至 19 世纪才被殖民当局立法禁绝</td>
+        <td>以 household（"房子"）为财产与祭祀单元，妻子的核心职能是生育合法继承人</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="debate">
+    <span class="label">史料立场提醒</span>
+    上表关于"西方自古严格一夫一妻、东方多妻堕落"的强烈对照，在部分 20 世纪中文法学与政论文章中十分常见，带有明显的时代语境与文明比较的立场色彩，<strong>不宜当作无保留的客观定论</strong>。可核验的事实是：罗马法确实较早确立规范性单偶并赋予妻子一定继承权，中国宗法确实长期实行"一夫一妻多妾"且剥夺妻子继承权；但西方同样存在广泛的婚外性、买卖婚姻、对女性的监护与限制，东方平民阶层事实上也普遍是一夫一妻。制度的"形式平等"与"实际权力"始终需要分开评估。
+  </div>
+
+  <h3>3. 一夫一妻制为什么最终胜出？</h3>
+  <p>一个反直觉的事实是：按纯粹的个体繁殖利益，富裕男性在一夫多妻制下收益更高，且贫富差距越大，多妻的演化动力越强。可历史走向恰好相反——随着财富差距扩大，规范性一夫一妻反而从欧洲扩散到全球。亨里奇等提出<strong>文化群体选择</strong>解释：不是因为单偶对某个男人"最划算"，而是因为<em>实行规范单偶的群体，在长期群际竞争中更稳定、更有积累能力</em>，于是这套规范被模仿、被强制、被内化。</p>
+
+  <div class="grid3">
+    <div class="card"><div class="cm">效应一 · 秩序</div><div class="ct">压制男性同性竞争</div><p>减少"剩余未婚男性"池，降低强奸、谋杀、伤害、抢劫与诈骗等犯罪率及人身侵害。</p></div>
+    <div class="card"><div class="cm">效应二 · 投资</div><div class="ct">从"争妻"转向"育儿"</div><p>男性精力转向父投资、储蓄与长期生产，储蓄率、子女投入和劳动生产率上升。</p></div>
+    <div class="card"><div class="cm">效应三 · 家庭</div><div class="ct">提高户内亲缘一致性</div><p>减少妻妾与异母子女间的嫉妒、内斗、忽视与虐待，缩小夫妻年龄差与生育率。</p></div>
+  </div>
+  <p>研究还指出，规范一夫一妻往往先于女性投票权与民主化出现，并伴随女性户内决策权上升、初婚年龄提高与性别不平等下降。换句话说，<strong>它最初是"男人之间缔结的和平协定"，却意外为后续女性权利的扩张铺出了制度轨道</strong>——这正是历史最耐人寻味的地方：一项以约束女性为起点设计的制度，在工业化与女权运动中被重新填充了平等的内容。</p>
+</section>
+
+<!-- ================= 第五章 ================= -->
+<section id="s6">
+  <div class="sec-head"><span class="sec-num">06</span><h2>五、近代转型：国家、工业与解放</h2></div>
+  <p class="sec-lead">把婚姻从宗族与教会的托管中取出来，交给个人与国家法，是近两三百年才完成的事。</p>
+
+  <h3>1. 民族国家以立法统一婚姻</h3>
+  <p>近代民族国家需要统一、可登记、可统计、可执行的亲属法，以厘清户籍、赋税、兵役、继承与公民身份。婚姻由此从地方习俗与宗教裁判，转为<strong>国家行政与民事法律的对象</strong>：</p>
+  <ul>
+    <li><strong>日本</strong>：1880 年法律禁止一夫多妻，作为明治维新后家族制度近代化的一环；</li>
+    <li><strong>中国</strong>：1912 年《中华民国临时约法》原则性宣示一夫一妻；1950 年 4 月 13 日通过、5 月 1 日颁布的《中华人民共和国婚姻法》第 1 条明确："废除包办强迫、男尊女卑、漠视子女利益的封建主义婚姻制度。实行男女婚姻自由、一夫一妻、男女权利平等、保护妇女和子女合法权益的新民主主义婚姻制度"；1953 年中国在立法层面正式废止多妻；</li>
+    <li><strong>印度／尼泊尔</strong>：1955 年、1963 年先后以民事立法限制或废除多妻；</li>
+    <li><strong>国际法</strong>：1979 年联合国大会通过《消除对妇女一切形式歧视公约》（CEDAW），第 16 条要求缔约国在婚姻与家庭关系上保障男女平等权利，成为全球推动婚姻平等化的重要杠杆。</li>
+  </ul>
+  <p>现行《中华人民共和国民法典》第五编"婚姻家庭"（2021 年 1 月 1 日施行）把这一框架定型：第 1041 条确立"婚姻自由、一夫一妻、男女平等"；第 1042 条禁止包办买卖婚姻、借婚姻索取财物、重婚、有配偶者与他人同居及家庭暴力；第 1046 条要求"男女双方完全自愿"；第 1055 条规定"夫妻在婚姻家庭中地位平等"；第 1077 条设三十日协议离婚冷静期。法律同时保留了对无过错方的损害赔偿与财产分割倾斜，体现国家对婚姻中弱势一方的兜底保护。</p>
+
+  <h3>2. 技术连锁：工业、城市与避孕</h3>
+  <p>比法条更深的力量来自技术与经济结构的变化：</p>
+  <table>
+    <thead><tr><th style="width:22%">技术／经济变量</th><th style="width:40%">对家庭的直接冲击</th><th>婚姻形态后果</th></tr></thead>
+    <tbody>
+      <tr><td>机器大工业与工厂制</td><td>生产离开家庭作坊，工资劳动取代家庭共同生产；核心家庭（父母＋未婚子女）比扩大家庭更适配跨地区流动</td><td>大家族、宗族对婚姻的控制力瓦解；备婚与婚后独立居住成为常态</td></tr>
+      <tr><td>女性教育与就业</td><td>女性获得独立收入与职业身份，婚姻从"生存保障"变为"可选合作"</td><td>议价能力上升，初婚年龄推迟，包办与依附性婚姻失去经济基础</td></tr>
+      <tr><td>避孕技术（隔膜、宫内节育器、口服避孕药）</td><td>把<strong>性、生育、婚姻</strong>三者首次大规模解耦</td><td>"为生育而结婚"的逻辑松动；性与亲密关系不再必然以婚姻为前提</td></tr>
+      <tr><td>公共卫生与养老金／福利国家</td><td>婴幼儿死亡率骤降、养老不再完全依赖子女</td><td>高生育率显著下降，婚姻的"保险功能"被社会保障部分替代</td></tr>
+      <tr><td>交通、通信与城市化</td><td>择偶半径从村落扩展到城市、跨省乃至跨国；个人网络松弛了熟人监督</td><td>自由恋爱成为主流，婚姻的社群约束与离婚污名下降</td></tr>
+    </tbody>
+  </table>
+
+  <h3>3. 婚姻功能的三次重心转移</h3>
+  <div class="grid3">
+    <div class="card"><div class="cm">阶段一 · 前现代</div><div class="ct">生育与联盟</div><p>婚姻是宗族延续、财产传递与群体结盟的工具，"合两姓之好"重于两个人之间的感情。</p></div>
+    <div class="card"><div class="cm">阶段二 · 工业化</div><div class="ct">经济互助与照料</div><p>核心家庭成为共同消费、抚育子女与风险分担的基本单元，男性养家／女性持家曾短暂成为典型模式。</p></div>
+    <div class="card"><div class="cm">阶段三 · 当代</div><div class="ct">亲密与自我实现</div><p>情感满足、陪伴与个人成长上升为结婚的主要理由；一旦达不到预期，退出也被视为正当。</p></div>
+  </div>
+  <p>这三次转移不是简单替代而是层层叠加：今天的一次结婚登记，同时承载着情感承诺、财产共有、医疗决策代理、子女法律推定、税务与继承安排等多重功能。正因为功能仍不可替代，婚姻才没有在"去中心化"的时代彻底消亡。</p>
+</section>
+
+<!-- ================= 第六章 ================= -->
+<section id="s7">
+  <div class="sec-head"><span class="sec-num">07</span><h2>六、当代：去制度化与再发明</h2></div>
+  <p class="sec-lead">一夫一妻制没有被推翻，但它正从"必须进入的人生轨道"，变成"可供选择的身份契约"。</p>
+
+  <h3>1. 中国的最新图景</h3>
+  <p>据民政部《2025 年民政事业发展统计公报》，2025 年全国依法办理结婚登记 <strong>676.5 万对</strong>，比上年增长 10.8%，结婚率 4.8‰；依法办理离婚手续 <strong>393.7 万对</strong>（民政部门登记离婚 274.4 万对，法院判决、调解离婚 119.4 万对），离婚率 2.8‰。25–29 岁年龄段结婚人数最多，为 499 万人，占比 36.88%，自 2013 年起连续 13 年居首。与此同时，把时间拉长看，结婚登记从 2013 年的 1346.9 万对降至 2025 年的 676.5 万对，十余年间接近腰斩；2025 年小幅回升主要受民俗年份与婚姻登记"全国通办"等便民措施带动。初婚年龄则持续后移，如上海 2025 年初婚平均年龄 29.7 岁（男 30.3 岁、女 29.1 岁）。</p>
+
+  <div class="figure">
+    <div class="fig-title">全国结婚登记对数：2013 与 2025 对比</div>
+    <div class="fig-sub">单位：万对；数据据民政部历年统计公报及公开报道</div>
+    <div class="bar-row"><span>2013 年</span><div class="bar-track"><div class="bar-fill" style="width:100%">峰值区间</div></div><span class="bar-val">1346.9 万对</span></div>
+    <div class="bar-row"><span>2024 年</span><div class="bar-track"><div class="bar-fill t2" style="width:45.6%"></div></div><span class="bar-val">约 610.6 万对</span></div>
+    <div class="bar-row"><span>2025 年</span><div class="bar-track"><div class="bar-fill" style="width:50.2%">+10.8%</div></div><span class="bar-val">676.5 万对</span></div>
+    <figcaption>2024 年数据由 2025 年 676.5 万对、同比增长 10.8% 反推（约 610.6 万对），与公开口径一致。结婚数下降既反映婚育观念变化，也有 20–40 岁适婚人口规模缩减这一"分母效应"。</figcaption>
+  </div>
+
+  <h3>2. 为什么当代人重新计算婚姻的性价比</h3>
+  <ul>
+    <li><strong>人口结构：</strong>20–40 岁适婚群体规模较十年前显著减少，是登记数下行的结构性底盘；</li>
+    <li><strong>教育与职业：</strong>高等教育扩张延长了进入劳动力市场与建立家庭的时间，晚婚成为理性选择；</li>
+    <li><strong>经济独立与成本：</strong>女性不再依赖婚姻获得生存资料；住房、婚礼、育儿与机会成本抬高，令婚姻从"必选项"变成"重资产决策"；</li>
+    <li><strong>风险意识：</strong>离婚率与财产、抚养纠纷的可见度提高，使部分人选择同居、不婚或更审慎的契约安排；</li>
+    <li><strong>观念个体化：</strong>个人自主、亲密质量与自我实现取代"到年龄就该结婚"的规范压力。</li>
+  </ul>
+
+  <h3>3. 多元化并未瓦解一夫一妻的法治主轴</h3>
+  <p>当代出现了晚婚、不婚、同居、再婚、单身生育、跨地域与跨国婚姻、同性伴侣关系（荷兰 2001 年率先合法化，中国台湾地区亦已实现婚姻平等；中国大陆现行法仍以"男女双方"为结婚主体）以及以协商为前提的非传统伴侣安排。这些变化共同指向一点：<strong>婚姻正在从一套统一的人生脚本，退回到一项可被选择、可被协商、也可被退出的法律制度</strong>。</p>
+  <p>但制度主轴依旧稳固：无论是财产共有与分割、法定继承、医疗手术签字代理、子女婚生推定，还是抚养与赡养义务，现代国家仍把最核心的民事权利与责任系于婚姻登记之上。<em>一夫一妻并未失去力量，它失去的是"唯一正当生活方式"的垄断地位</em>。</p>
+</section>
+
+<!-- ================= 第七章 ================= -->
+<section id="s8">
+  <div class="sec-head"><span class="sec-num">08</span><h2>七、总解剖：婚姻制度形成的六重原因</h2></div>
+  <p class="sec-lead">把数百万年的演化收束成一张因果图：婚姻从来不是单一原因的产物，而是多层变量层层叠加、彼此锁定的结果。</p>
+
+  <div class="figure">
+    <div class="fig-title">婚姻制度的六重驱动与形成机制</div>
+    <div class="fig-sub">六重力量并非线性接力，而是同时作用、权重随时代迁移</div>
+    <div class="b-drv">
+<div class="b-drv-grid">
+<div class="b-drv-c"><span class="b-d1">① 生物底层</span>配对纽带 · 合作育幼 · 父投资回报</div>
+<div class="b-drv-c"><span class="b-d2">② 生态与生计</span>采集狩猎 → 锄耕 → 犁耕畜牧 → 工业</div>
+<div class="b-drv-c"><span class="b-d2">③ 财产与继承 ★核心</span>剩余 → 私有 → 确认生父 → 性规训</div>
+<div class="b-drv-c"><span class="b-d3">④ 组织与联盟</span>外婚制 · 氏族／宗族 · 家国治理</div>
+<div class="b-drv-c"><span class="b-d1">⑤ 权力与性别</span>男性竞争抑制 · 父权制 · 女权反塑</div>
+<div class="b-drv-c"><span class="b-d3">⑥ 观念与技术</span>宗教伦理 · 法典 · 避孕 · 城市化</div>
+</div>
+<div class="b-drv-a">↓ 六重力量同时作用、权重随时代迁移 ↓</div>
+<div class="b-drv-core">婚姻制度：配偶规则 × 居住规则 × 继承规则 × 性规范<small>具体形态随变量组合而变：对偶婚／母系氏族／一夫一妻多妾／规范性一夫一妻／平等伴侣制</small></div>
+<div class="b-drv-a">↓ 路径依赖与反作用 ↓</div>
+<div class="b-drv-foot">亲属称谓、法律、宗教滞后保留并反塑社会，形成制度惯性</div>
+</div>
+    <figcaption>读法：前农业时代①②④主导，农业文明时代③⑤⑥主导并压制母系可能，工业与信息时代⑥⑤重新改写③与④。</figcaption>
+  </div>
+
+  <h3>形成原因逐条拆解</h3>
+  <table>
+    <thead><tr><th style="width:20%">原因</th><th style="width:36%">作用机制</th><th>历史后果</th></tr></thead>
+    <tbody>
+      <tr><td><strong>1. 生物与育幼需求</strong></td><td>人类婴幼儿高度依赖长期双亲及群体投入，稳定配对提高后代存活率</td><td>提供婚姻的"可行性底座"，但本身不决定一夫一妻</td></tr>
+      <tr><td><strong>2. 生产方式与技术</strong></td><td>采集／锄耕／犁耕／工业依次改变性别分工、劳动价值与居住方式</td><td>母系与母居在锄耕期可行；犁耕与畜牧强化男性劳动与父居</td></tr>
+      <tr><td><strong>3. 剩余产品与私有继承</strong><span class="pill">最关键</span></td><td>可积累财产催生"传给亲生子"的诉求，进而要求确认生父、限定配偶</td><td>父系制、贞节规训、聘礼嫁妆、嫡庶秩序与规范性单偶相继出现</td></tr>
+      <tr><td><strong>4. 外婚与联盟</strong></td><td>禁止内婚把性资源转化为群体间互惠、和平与政治结盟</td><td>婚姻从私人关系升级为社会结构，"合两姓之好"、门当户对</td></tr>
+      <tr><td><strong>5. 群体竞争与权力</strong></td><td>规范单偶降低未婚男性比例与同性暴力，提高储蓄与父投资，使群体在竞争中胜出</td><td>一夫一妻由"精英特权受限"扩散为普遍法律，同时长期伴随父权与性别不平等</td></tr>
+      <tr><td><strong>6. 宗教、法律与技术</strong></td><td>教会法／宗法／民族国家法典把规范固定为强制；避孕与福利国家又将其解绑</td><td>婚姻神圣化 → 法律世俗化与平等化 → 当代去制度化与多元选择</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <span class="label">三条元结论</span>
+    <strong>第一，经济基础决定"问题"，制度与观念决定"答案"。</strong>剩余产品提出了继承问题，但答案是宗法、是罗马法还是教会法，取决于各自的历史路径。<br>
+    <strong>第二，不存在"唯一正确"的婚姻形态，只存在"与特定生产方式和权力结构相匹配"的形态。</strong>母系、多妻、一夫一妻都曾在具体条件下有效运行，也都带着各自的代价。<br>
+    <strong>第三，一夫一妻制不是人性的胜利，而是竞争、妥协与制度化之后被反复重写的契约。</strong>它起初约束的是优势男性、牺牲的是女性自主；近代以来，女性借由教育、财产权、投票权与离婚权，才把这份契约逐步改写成以自愿和平等为底色的现代婚姻。今天它面临的不是存亡危机，而是又一次功能重估。
+  </div>
+</section>
+
+<!-- ================= 参考文献 ================= -->
+<section id="s9">
+  <div class="sec-head"><span class="sec-num">09</span><h2>参考文献与延伸阅读</h2></div>
+  <p class="sec-lead">按证据类型排列，便于追溯核查。</p>
+  <ol class="refs">
+    <li>Lewis H. Morgan, <em>Ancient Society</em>（《古代社会》, 1877）—— 亲属称谓与氏族演进的经典框架，单线进化论的代表，需配合现代批评阅读。</li>
+    <li>Friedrich Engels, <em>Der Ursprung der Familie, des Privateigenthums und des Staats</em>（《家庭、私有制和国家的起源》, 1884）—— 私有制、父权与一夫一妻制关系的经典论述。<span class="src">中文研读可参中国社会科学院马克思主义研究院相关导读。</span></li>
+    <li>Claude Lévi-Strauss, <em>Les Structures élémentaires de la parenté</em>（《亲属关系的基本结构》, 1949）—— 外婚制与婚姻交换理论。</li>
+    <li>Joseph Henrich, Robert Boyd &amp; Peter J. Richerson, "The puzzle of monogamous marriage", <em>Philosophical Transactions of the Royal Society B</em>, 367(1589): 657–669, 2012. DOI: 10.1098/rstb.2011.0290 —— 约 85% 社会允许一夫多妻的统计口径及规范性单偶的群体竞争优势论证。<a href="https://doi.org/10.1098/rstb.2011.0290" target="_blank" rel="noopener">原文</a></li>
+    <li>宁超、张海、黄岩谊、庞玉宏、孙波等, "Ancient DNA reveals a two-clanned matrilineal community in Neolithic China", <em>Nature</em>, 2025-06-04. DOI: 10.1038/s41586-025-09103-x —— 山东广饶傅家遗址古 DNA 实证 4750 年前双氏族母系社会。<a href="https://doi.org/10.1038/s41586-025-09103-x" target="_blank" rel="noopener">原文</a>；中文发布见 <a href="http://www.ncha.gov.cn/art/2025/6/6/art_722_196300.html" target="_blank" rel="noopener">国家文物局</a>、<a href="https://www.nsfc.gov.cn/p1/3381/2825/83714.html" target="_blank" rel="noopener">国家自然科学基金委</a>、<a href="https://www.news.cn/local/20250605/78767cd31a4b4367876d3cce50139614/c.html" target="_blank" rel="noopener">新华社</a>。</li>
+    <li>Alexandre Guyon et al., "Patrilineal segmentary systems provide a peaceful explanation for the post-Neolithic Y-chromosome bottleneck", <em>Nature Communications</em>, 15:3243, 2024 —— 父系分支体系与一夫多妻对 Y 染色体瓶颈的解释。<a href="https://www.nature.com/articles/s41467-024-47618-5" target="_blank" rel="noopener">原文</a></li>
+    <li>李新伟（中国社会科学院考古研究所），《第二个"怪圈"——苏秉琦关于马克思主义经典理论应用论述的新思考》—— 对"母系—父系—部落联盟"框架的考古学反思与酋邦等新框架引介。<a href="http://hrczh.cass.cn/sxqy/kgx/202502/t20250228_5852512.shtml" target="_blank" rel="noopener">原文</a></li>
+    <li>《马克思恩格斯国家起源理论研究述评》（《民族研究》2020 年第 1 期）—— 罗维、塞维斯、布洛克等对摩尔根／恩格斯单线进化论的批评梳理。<a href="http://hrczh.cass.cn/sxqy/zl/202502/t20250228_5851762.shtml" target="_blank" rel="noopener">原文</a></li>
+    <li>《中华人民共和国婚姻法》（1950 年）<a href="http://www.npc.gov.cn/zgrdw/npc/lfzt/rlys/2014-10/24/content_1882723.htm" target="_blank" rel="noopener">中国人大网</a>；《中华人民共和国民法典》第五编"婚姻家庭"（2021 年施行）<a href="https://www.mca.gov.cn/zt/n2980/n2981/c1662004999980004614/content.html" target="_blank" rel="noopener">民政部</a>。</li>
+    <li>民政部《2025 年民政事业发展统计公报》（2026 年 9 月 30 日公布）—— 结婚登记 676.5 万对、结婚率 4.8‰、离婚 393.7 万对、离婚率 2.8‰；<a href="https://www.mca.gov.cn/n152/n166/c1662004999980009051/content.html" target="_blank" rel="noopener">上海 2025 年婚姻登记数据</a>（初婚平均年龄 29.7 岁）。</li>
+    <li>《浅观古代东西方妇女的法律权利与地位》（中国法院网／法学研究文章）—— 用于核对《汉谟拉比法典》《摩奴法典》、唐明清律及罗马法条文，其文明比较的价值判断请审慎对待。<a href="https://bjgy.bjcourt.gov.cn/article/detail/2010/03/id/874328.shtml" target="_blank" rel="noopener">原文</a></li>
+  </ol>
+</section>
+
+</div>
+</div></article><a class="back" href="../index.html">← 返回文章列表</a></main>
+<footer class="site"><div class="in">一丁的文字簿 · 历史 · 纪实 · 随笔<br>© 2026 一丁 · 不定期更新</div></footer>
+<script src="../share_qr.js"></script>
+<script src="../share.js" defer></script>
+</body>
+</html>
